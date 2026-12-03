@@ -805,3 +805,24 @@ html.lang-ar .price-name { direction: rtl; text-align: right; }
 /* Titre « Ce qui influence le prix » en grand */
 #tarifs .section-tag[data-i18n="pricing-tag"] { font-family: "Playfair Display", serif; font-size: clamp(1.7rem, 3.2vw, 2.4rem); font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--or); margin-bottom: 28px !important; line-height: 1.2; }
 #tarifs .section-tag[data-i18n="pricing-tag"]::before, #tarifs .section-tag[data-i18n="pricing-tag"]::after { display: none; }
+
+/* Cartes agrandies au toucher (services et « Ce qui influence le prix ») */
+.service-card { cursor: zoom-in; }
+.card-zoom-hint { position: absolute; top: 12px; right: 12px; width: 26px; height: 26px; border-radius: 50%; border: 1px solid rgba(201,168,76,.5);
+  color: #c9a84c; display: none; align-items: center; justify-content: center; pointer-events: none; }
+.card-zoom-hint svg { width: 13px; height: 13px; }
+@media (max-width: 900px) { .card-zoom-hint { display: inline-flex; top: 10px; right: 10px; width: 22px; height: 22px; } .services-grid .service-card .service-name, #tarifs .service-card .service-name { padding-right: 24px; } .card-modal-box .service-name { padding-right: 30px; } }
+.card-modal { position: fixed; inset: 0; z-index: 10000; display: flex; align-items: center; justify-content: center; padding: 20px;
+  background: rgba(10,12,16,.72); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); opacity: 0; transition: opacity .2s; }
+.card-modal.open { opacity: 1; }
+.card-modal-box { position: relative; width: 100%; max-width: 520px; max-height: 85vh; overflow-y: auto; background: #1f2329; border: 1px solid #c9a84c;
+  padding: 44px 30px 34px; color: #f5f0e8; transform: translateY(12px) scale(.97); transition: transform .2s; }
+.card-modal.open .card-modal-box { transform: none; }
+.card-modal-box .service-name { font-size: 1.9rem !important; color: #fff !important; margin-bottom: 16px; }
+.card-modal-box .service-desc, .card-modal-box p { font-size: 1.08rem !important; line-height: 1.75 !important; color: rgba(245,240,232,.85) !important; }
+.card-modal-box .service-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.card-modal-box .tag { font-size: .78rem !important; padding: 7px 12px !important; color: #c9a84c !important; border-color: rgba(201,168,76,.5) !important; }
+.card-modal-box .card-zoom-hint { display: none !important; }
+.card-modal-close { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; border: 0; background: transparent; color: #c9a84c;
+  font-size: 30px; line-height: 1; cursor: pointer; }
+body.card-modal-on { overflow: hidden; }

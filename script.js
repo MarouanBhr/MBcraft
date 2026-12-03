@@ -432,3 +432,45 @@ if (contactForm) {
     label(); setPoster(); if (loaded) load();
   }, 0)));
 })();
+
+// Cartes agrandies au toucher : services et « Ce qui influence le prix »
+(function () {
+  const cards = document.querySelectorAll('.services-grid .service-card, #tarifs .service-card');
+  if (!cards.length) return;
+  const hint = '<span class="card-zoom-hint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>';
+  let modal = null, last = null;
+  const close = () => {
+    if (!modal) return;
+    modal.classList.remove('open');
+    document.body.classList.remove('card-modal-on');
+    const m = modal; modal = null;
+    setTimeout(() => m.remove(), 200);
+    if (last) last.focus({ preventScroll: true });
+  };
+  const open = card => {
+    last = card;
+    const lang = document.documentElement.lang;
+    const closeLabel = lang === 'nl' ? 'Sluiten' : lang === 'en' ? 'Close' : 'Fermer';
+    modal = document.createElement('div');
+    modal.className = 'card-modal';
+    modal.innerHTML = '<div class="card-modal-box" role="dialog" aria-modal="true"><button type="button" class="card-modal-close" aria-label="' + closeLabel + '">&times;</button></div>';
+    const box = modal.firstChild;
+    const copy = card.cloneNode(true);
+    copy.querySelectorAll('[id]').forEach(e => e.removeAttribute('id'));
+    while (copy.firstChild) box.appendChild(copy.firstChild);
+    modal.addEventListener('click', e => { if (e.target === modal || e.target.closest('.card-modal-close')) close(); });
+    document.body.appendChild(modal);
+    document.body.classList.add('card-modal-on');
+    requestAnimationFrame(() => modal.classList.add('open'));
+    box.querySelector('.card-modal-close').focus({ preventScroll: true });
+  };
+  cards.forEach(card => {
+    if (getComputedStyle(card).position === 'static') card.style.position = 'relative';
+    card.insertAdjacentHTML('beforeend', hint);
+    card.setAttribute('tabindex', '0');
+    card.setAttribute('role', 'button');
+    card.addEventListener('click', e => { if (!e.target.closest('a')) open(card); });
+    card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(card); } });
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+})();
