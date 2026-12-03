@@ -826,3 +826,19 @@ html.lang-ar .price-name { direction: rtl; text-align: right; }
 .card-modal-close { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; border: 0; background: transparent; color: #c9a84c;
   font-size: 30px; line-height: 1; cursor: pointer; }
 body.card-modal-on { overflow: hidden; }
+
+/* Vidéo : bouton pause / lecture */
+.az-video video { cursor: pointer; }
+.az-play { position: absolute; right: 18px; top: 18px; width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: rgba(20,22,26,.78); border: 1px solid rgba(201,168,76,.5); cursor: pointer; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); transition: background .2s; }
+.az-play:hover { background: rgba(201,168,76,.25); }
+.az-play svg { width: 18px; height: 18px; fill: #c9a84c; }
+.az-play .i-play, .az-video.paused .az-play .i-pause { display: none; }
+.az-video.paused .az-play .i-play { display: block; }
+.az-big-play { position: absolute; left: 50%; top: 50%; width: 84px; height: 84px; margin: -42px 0 0 -42px; border-radius: 50%; display: none;
+  align-items: center; justify-content: center; background: rgba(20,22,26,.7); border: 1px solid #c9a84c; cursor: pointer; }
+.az-big-play svg { width: 34px; height: 34px; fill: #c9a84c; margin-left: 4px; }
+.az-video.paused .az-big-play { display: flex; }
+@media (max-width: 700px) { .az-play { right: 12px; top: 12px; width: 38px; height: 38px; } .az-big-play { width: 70px; height: 70px; margin: -35px 0 0 -35px; } }
+/* Texte du bouton son lisible sur la vidéo (thème clair) */
+.az-video .az-sound { color: #f5f0e8 !important; }

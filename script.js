@@ -414,10 +414,27 @@ if (contactForm) {
     if (visible) v.play().catch(() => {});
   };
   setPoster();
+  let userPaused = false;
   const io = new IntersectionObserver(es => es.forEach(e => {
     visible = e.isIntersecting;
-    if (visible) { load(); v.play().catch(() => {}); } else v.pause();
+    if (visible) { load(); if (!userPaused) v.play().catch(() => {}); } else v.pause();
   }), { threshold: .35 });
+  // Pause / lecture : bouton ou toucher la vidéo
+  const playBtn = document.getElementById('az-play'), box = v.parentElement;
+  const syncPlay = () => {
+    box.classList.toggle('paused', userPaused);
+    const l = curLang();
+    if (playBtn) playBtn.setAttribute('aria-label', userPaused ? (l === 'nl' ? 'Afspelen' : l === 'en' ? 'Play' : 'Lecture') : 'Pause');
+  };
+  const togglePlay = () => {
+    load();
+    if (v.paused) { userPaused = false; v.play().catch(() => {}); } else { userPaused = true; v.pause(); }
+    syncPlay();
+  };
+  if (playBtn) playBtn.addEventListener('click', e => { e.stopPropagation(); togglePlay(); });
+  v.addEventListener('click', togglePlay);
+  const big = box.querySelector('.az-big-play');
+  if (big) big.addEventListener('click', togglePlay);
   io.observe(v);
   const label = () => {
     btn.querySelector('span').textContent = translations[curLang()][v.muted ? 'video-sound' : 'video-mute'];
@@ -425,7 +442,7 @@ if (contactForm) {
   };
   btn.addEventListener('click', () => {
     load(); v.muted = !v.muted;
-    if (!v.muted) { v.currentTime = 0; v.play().catch(() => {}); }
+    if (!v.muted) { v.currentTime = 0; userPaused = false; v.play().catch(() => {}); syncPlay(); }
     label();
   });
   document.querySelectorAll('.lang').forEach(el => el.addEventListener('click', () => setTimeout(() => {
