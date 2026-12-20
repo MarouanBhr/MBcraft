@@ -66,6 +66,7 @@ const translations = {
     'form-sending': 'Envoi en cours…',
     'form-fallback': 'Le formulaire est en maintenance. Appelez-nous ou envoyez un SMS au +32 4 95 94 17 06.',
     'form-success': 'Merci ! Votre demande est bien envoyée. Nous vous répondons sous 24h.',
+    'done-title': 'Message envoyé', 'done-thanks': 'Merci pour votre message et pour votre confiance.', 'done-delay': 'Nous vous répondons sous 24h, par e-mail ou par téléphone.', 'done-again': 'Envoyer un autre message',
     'form-error': 'Oups, l\'envoi n\'a pas fonctionné. Réessayez dans un instant.',
     'opt-select': 'Sélectionner...', 'opt-vitrine': 'Site vitrine', 'opt-ecom': 'Boutique e-commerce',
     'opt-portfolio': 'Portfolio / Blog', 'opt-landing': 'Landing page', 'opt-refonte': 'Refonte de site existant',
@@ -133,6 +134,7 @@ const translations = {
     'form-sending': 'Sending…',
     'form-fallback': 'The form is under maintenance. Call or text us at +32 4 95 94 17 06.',
     'form-success': 'Thank you! Your request has been sent. We\'ll get back to you within 24h.',
+    'done-title': 'Message sent', 'done-thanks': 'Thank you for your message and for your trust.', 'done-delay': 'We will get back to you within 24 hours, by email or phone.', 'done-again': 'Send another message',
     'form-error': 'Oops, sending failed. Please try again in a moment.',
     'opt-select': 'Select...', 'opt-vitrine': 'Showcase website', 'opt-ecom': 'E-commerce store',
     'opt-portfolio': 'Portfolio / Blog', 'opt-landing': 'Landing page', 'opt-refonte': 'Website redesign',
@@ -200,6 +202,7 @@ const translations = {
     'form-sending': 'Bezig met verzenden…',
     'form-fallback': 'Het formulier is in onderhoud. Bel of sms ons op +32 4 95 94 17 06.',
     'form-success': 'Bedankt! Uw aanvraag is verzonden. Wij antwoorden binnen 24u.',
+    'done-title': 'Bericht verzonden', 'done-thanks': 'Bedankt voor uw bericht en uw vertrouwen.', 'done-delay': 'Wij antwoorden binnen 24u, per e-mail of telefonisch.', 'done-again': 'Nog een bericht sturen',
     'form-error': 'Oeps, het verzenden is mislukt. Probeer het zo meteen opnieuw.',
     'opt-select': 'Selecteer...', 'opt-vitrine': 'Visitekaartjesite', 'opt-ecom': 'Webshop',
     'opt-portfolio': 'Portfolio / Blog', 'opt-landing': 'Landingspagina', 'opt-refonte': 'Redesign bestaande site',
@@ -359,6 +362,11 @@ if (contactForm) {
   const status = contactForm.querySelector('.form-status');
   const submitBtn = contactForm.querySelector('button[type="submit"]');
   const msg = key => translations[localStorage.getItem('lang') || 'fr'][key];
+  const done = document.getElementById('form-done');
+  if (done) done.querySelector('.form-done-again').addEventListener('click', () => {
+    done.hidden = true; contactForm.hidden = false;
+    contactForm.querySelector('.form-group input')?.focus();
+  });
 
   contactForm.addEventListener('submit', async e => {
     e.preventDefault();
@@ -385,9 +393,11 @@ if (contactForm) {
       });
       const json = await res.json();
       if (!json.success) throw new Error(json.message);
-      status.classList.add('is-success');
-      status.textContent = msg('form-success');
       contactForm.reset();
+      status.className = 'form-status';
+      status.textContent = '';
+      contactForm.hidden = true;
+      if (done) { done.hidden = false; done.focus(); }
     } catch (err) {
       status.classList.add('is-error');
       status.textContent = msg('form-error');
