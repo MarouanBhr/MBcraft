@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr" class="t1">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Site web pour restaurant à Bruxelles dès 199 € | MBCraft Studio</title>
+<meta name="description" content="Site web pour restaurant, café ou snack à Bruxelles : menu en ligne, réservation, Google Maps, adapté au mobile. Dès 199 €, devis gratuit.">
+<link rel="canonical" href="https://mbcraft.be/site-web-restaurant-bruxelles.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MBCraft Studio">
+<meta property="og:title" content="Site web pour restaurant à Bruxelles | MBCraft Studio">
+<meta property="og:description" content="Menu en ligne, réservation et Google Maps pour les restaurants bruxellois. Dès 199 €.">
+<meta property="og:url" content="https://mbcraft.be/site-web-restaurant-bruxelles.html">
+<meta property="og:image" content="https://mbcraft.be/img/partage-v2.jpg">
+<meta property="og:locale" content="fr_BE">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=30">
+<link rel="stylesheet" href="theme.css?v=3">
+<style>
+  /* Page Bruxelles : petits ajouts, le reste vient de style.css et theme.css */
+  #hero { min-height: 78vh; padding-top: 140px; padding-bottom: 80px; }
+  .bx-communes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 30px; }
+  .bx-text { max-width: 760px; }
+  .bx-text p { font-size: 1rem; line-height: 1.85; color: var(--texte-2); margin-bottom: 20px; }
+  .bx-text strong { color: var(--creme); font-weight: 500; }
+  .bx-faq { max-width: 860px; }
+  .bx-faq details { border-bottom: 1px solid rgba(0,0,0,.1); padding: 22px 0; }
+  .bx-faq summary { cursor: pointer; font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 700; color: var(--ink); list-style: none; display: flex; justify-content: space-between; gap: 20px; }
+  .bx-faq summary::-webkit-details-marker { display: none; }
+  .bx-faq summary::after { content: '+'; color: var(--acc); font-size: 1.5rem; line-height: 1; }
+  .bx-faq details[open] summary::after { content: '–'; }
+  .bx-faq p { margin-top: 14px; font-size: .98rem; line-height: 1.8; color: var(--ink2); }
+  .bx-cta { background: #1f2329; border: 1px solid #c9a84c; padding: 50px; text-align: center; color: #f5f0e8; margin-top: 70px; }
+  .bx-cta h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3.4vw, 2.6rem); margin-bottom: 14px; color: #f5f0e8; }
+  .bx-cta p { color: rgba(245,240,232,.75); margin-bottom: 28px; line-height: 1.7; }
+  .bx-cta .hero-cta { opacity: 1; animation: none; justify-content: center; }
+  .bx-cta .btn-outline { color: #f5f0e8; border-color: rgba(245,240,232,.4); }
+  .breadcrumb { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(245,240,232,.55); margin-bottom: 26px; }
+  .breadcrumb a { color: #c9a84c; text-decoration: none; }
+  @media (max-width: 900px) {
+    #hero { min-height: auto; padding-bottom: 60px !important; }
+    .bx-cta { padding: 32px 20px; }
+    #faq { padding: 50px 20px; }
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "MBCraft Studio",
+  "url": "https://mbcraft.be/",
+  "email": "contact@mbcraft.be",
+  "telephone": "+32495941706",
+  "image": "https://mbcraft.be/img/partage-v2.jpg",
+  "priceRange": "199 € - 790 €",
+  "address": { "@type": "PostalAddress", "addressLocality": "Bruxelles", "addressCountry": "BE" },
+  "areaServed": ["Bruxelles", "Ixelles", "Schaerbeek", "Anderlecht", "Molenbeek-Saint-Jean", "Saint-Gilles", "Etterbeek", "Uccle", "Forest", "Woluwe-Saint-Lambert", "Woluwe-Saint-Pierre", "Jette", "Evere", "Auderghem", "Saint-Josse-ten-Noode", "Koekelberg", "Ganshoren", "Berchem-Sainte-Agathe", "Watermael-Boitsfort"],
+  "sameAs": ["https://www.instagram.com/mbcraft_studio/", "https://www.tiktok.com/@mbcraft_studio", "https://www.facebook.com/profile.php?id=61596680037982"]
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="logo">MB<span>Craft</span></a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul id="nav-menu">
+    <li><a href="/#services">Services</a></li>
+    <li><a href="/#process">Méthode</a></li>
+    <li><a href="/#portfolio">Portfolio</a></li>
+    <li><a href="#tarifs">Tarifs</a></li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ── EN-TÊTE ── -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-number">MENU</div>
+  <div class="hero-content">
+    <div class="breadcrumb"><a href="/">Accueil</a> · <a href="creation-site-web-bruxelles.html">Bruxelles</a> · Restaurants</div>
+    <div class="hero-badge">Restaurants · Cafés · Snacks</div>
+    <h1 class="hero-title">Site web pour<br><em>restaurant</em><br>à Bruxelles</h1>
+    <p class="hero-desc">Votre carte en ligne, la réservation en un clic, vos horaires et l'itinéraire jusqu'à votre porte : nous créons des sites de restaurant pensés pour le téléphone, ceux qu'on consulte juste avant de choisir où manger. Dès 199 €.</p>
+    <div class="hero-cta">
+      <a href="/#quiz" class="btn btn-primary">Connaître mon prix en 30 s</a>
+      <a href="#tarifs" class="btn btn-outline">Voir les formules</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── POURQUOI ── -->
+<section id="services">
+  <div class="section-header">
+    <div>
+      <div class="section-tag">Pour les restaurateurs</div>
+      <h2 class="section-title">Un site qui<br>remplit vos tables</h2>
+    </div>
+    <p class="section-sub">Le client décide souvent en deux minutes, sur son téléphone, dans la rue ou au bureau.</p>
+  </div>
+  <div class="bx-text">
+    <p>Avant de pousser la porte, la plupart des clients regardent trois choses : <strong>la carte, les prix et les horaires.</strong> S'ils ne les trouvent pas vite, ou si la carte est une photo floue d'un menu papier, ils passent au restaurant suivant sur Google Maps.</p>
+    <p>À Bruxelles, la concurrence est forte : dans un quartier comme le centre, Saint-Gilles, Ixelles ou autour de la place Flagey, des dizaines d'adresses se disputent les mêmes recherches. Une clientèle locale, des employés qui cherchent un lunch près du bureau et des touristes qui ne parlent pas tous français : votre site doit parler à tout ce monde.</p>
+    <p>Nous créons votre site avec une carte facile à mettre à jour, un bouton de réservation ou de commande toujours visible, et les infos que Google utilise pour vous montrer aux gens du quartier. Version néerlandaise ou anglaise possible pour les touristes.</p>
+  </div>
+  <div class="services-grid" style="margin-top:50px">
+    <div class="service-card"><h3 class="service-name">Carte en ligne</h3><p class="service-desc">Plats, prix, allergènes et suggestions du moment, que vous modifiez vous-même en quelques secondes.</p><div class="service-tags"><span class="tag">Menu</span><span class="tag">Allergènes</span></div></div>
+    <div class="service-card"><h3 class="service-name">Réservation et commande</h3><p class="service-desc">Bouton réserver, lien vers votre outil de réservation ou vos plateformes de livraison, appel en un clic.</p><div class="service-tags"><span class="tag">Réservation</span><span class="tag">Livraison</span></div></div>
+    <div class="service-card"><h3 class="service-name">Trouvé dans le quartier</h3><p class="service-desc">Google Maps, horaires, photos et fiche Google reliés à votre site pour sortir sur « restaurant + commune ».</p><div class="service-tags"><span class="tag">Google Maps</span><span class="tag">SEO local</span></div></div>
+    <div class="service-card"><h3 class="service-name">Photos qui donnent faim</h3><p class="service-desc">Galerie de vos plats et de la salle, optimisée pour charger vite même en 4G.</p><div class="service-tags"><span class="tag">Galerie</span><span class="tag">Rapide</span></div></div>
+    <div class="service-card"><h3 class="service-name">Plusieurs langues</h3><p class="service-desc">Français, néerlandais, anglais : votre carte comprise par tous les clients de Bruxelles.</p><div class="service-tags"><span class="tag">FR</span><span class="tag">NL</span><span class="tag">EN</span></div></div>
+    <div class="service-card"><h3 class="service-name">Événements et privatisation</h3><p class="service-desc">Une page pour les groupes, les anniversaires ou le traiteur, avec demande de devis.</p><div class="service-tags"><span class="tag">Groupes</span><span class="tag">Traiteur</span></div></div>
+  </div>
+</section>
+
+<!-- ── FORMULES ── -->
+<section id="tarifs">
+  <div class="section-header">
+    <div>
+      <div class="section-tag">Prix clairs</div>
+      <h2 class="section-title">Nos formules<br><em style="color:var(--or);font-style:italic;">pour restaurants</em></h2>
+    </div>
+    <p class="section-sub">Essentiel suffit pour un snack ou un café. Vitrine est la formule la plus choisie pour un restaurant avec carte et réservation.</p>
+  </div>
+  <div class="price-grid">
+    <div class="price-card">
+      <div class="price-name">Essentiel</div>
+      <div class="price-compare">Au lieu de <s>399 €</s></div>
+      <div class="price-amount"><span>dès</span> 199 €</div>
+      <p class="price-desc">Une page complète : accueil, services, contact et Google Maps. Adaptée au mobile, avec formulaire de contact.</p>
+      <a href="/#contact" class="btn btn-outline price-btn">Demander un devis</a>
+    </div>
+    <div class="price-card featured">
+      <div class="price-name">Vitrine</div>
+      <div class="price-compare">Au lieu de <s>799 €</s></div>
+      <div class="price-amount"><span>dès</span> 399 €</div>
+      <p class="price-desc">Jusqu'à 5 pages, design sur mesure, référencement Google de base et formation pour modifier vos textes.</p>
+      <a href="/#contact" class="btn btn-primary price-btn">Demander un devis</a>
+    </div>
+    <div class="price-card">
+      <div class="price-name">Boutique</div>
+      <div class="price-compare">Au lieu de <s>1 490 €</s></div>
+      <div class="price-amount"><span>dès</span> 790 €</div>
+      <p class="price-desc">Boutique en ligne WooCommerce, jusqu'à 20 produits, paiement en ligne sécurisé.</p>
+      <a href="/#contact" class="btn btn-outline price-btn">Demander un devis</a>
+    </div>
+  </div>
+  <p class="price-note">Maintenance en option : 15 €/mois. Nom de domaine et hébergement non inclus.</p>
+</section>
+
+<!-- ── MÉTHODE ── -->
+<section id="process">
+  <div class="section-header">
+    <div>
+      <div class="section-tag">Comment ça se passe</div>
+      <h2 class="section-title">De l'appel<br>à la mise en ligne</h2>
+    </div>
+    <p class="section-sub">Livraison en 2 à 6 semaines selon le projet. Rendez-vous en visio, par téléphone ou sur place à Bruxelles.</p>
+  </div>
+  <div class="process-grid">
+    <div class="process-step"><div class="step-circle">1</div><h3 class="step-title">Découverte</h3><p class="step-desc">Appel gratuit pour comprendre votre commerce et vos clients.</p></div>
+    <div class="process-step"><div class="step-circle">2</div><h3 class="step-title">Devis</h3><p class="step-desc">Prix fixe, planning clair, rien de caché.</p></div>
+    <div class="process-step"><div class="step-circle">3</div><h3 class="step-title">Maquette</h3><p class="step-desc">Vous voyez votre site avant qu'il soit construit.</p></div>
+    <div class="process-step"><div class="step-circle">4</div><h3 class="step-title">Création</h3><p class="step-desc">Intégration, tests sur téléphone et ordinateur.</p></div>
+    <div class="process-step"><div class="step-circle">5</div><h3 class="step-title">Mise en ligne</h3><p class="step-desc">Formation et 30 jours de support inclus.</p></div>
+  </div>
+</section>
+
+<!-- ── RÉALISATIONS ── -->
+<section id="portfolio">
+  <div class="section-header">
+    <div>
+      <div class="section-tag">Réalisations</div>
+      <h2 class="section-title">Quelques<br>projets</h2>
+    </div>
+    <p class="section-sub">Des sites vitrines aux applications avec réservation.</p>
+  </div>
+  <div class="portfolio-grid">
+    <a class="portfolio-item" href="/">
+      <img src="img/realisation-mbcraft.jpg" alt="Site MBCraft Studio" class="portfolio-img" loading="lazy">
+      <div class="portfolio-overlay"><div class="portfolio-type">Site vitrine · 3D</div><div class="portfolio-name">MBCraft Studio</div></div>
+    </a>
+    <a class="portfolio-item" href="demos/gymmaster/index.html" target="_blank" rel="noopener">
+      <img src="img/projet-gymmaster.jpg" alt="GymMaster, application web de salle de sport" class="portfolio-img" style="object-position:center top" loading="lazy">
+      <div class="portfolio-overlay"><div class="portfolio-type">Application web · Réservations</div><div class="portfolio-name">GymMaster</div></div>
+    </a>
+  </div>
+</section>
+
+<!-- ── FAQ + CONTACT ── -->
+<section id="contact">
+  <div class="section-header">
+    <div>
+      <div class="section-tag">Questions fréquentes</div>
+      <h2 class="section-title">Vos questions</h2>
+    </div>
+    <p class="section-sub">Une autre question ? Écrivez-nous, nous répondons sous 24 h.</p>
+  </div>
+  <div class="bx-faq">
+    <details>
+      <summary>Combien coûte un site pour un restaurant ?</summary>
+      <p>Une page complète avec carte, horaires et Google Maps commence à 199 €. Un site Vitrine jusqu'à 5 pages (carte, galerie, réservation, événements, contact) commence à 399 €. Vous recevez un devis fixe avant de commencer.</p>
+    </details>
+    <details>
+      <summary>Est-ce que je peux changer ma carte moi-même ?</summary>
+      <p>Oui. La carte est prévue pour être modifiée facilement : un plat, un prix ou la suggestion du jour se changent en quelques secondes. La formation est incluse avec la formule Vitrine.</p>
+    </details>
+    <details>
+      <summary>Pouvez-vous ajouter la réservation en ligne ?</summary>
+      <p>Oui. Nous pouvons relier le site à l'outil de réservation que vous utilisez déjà, ou ajouter un bouton qui appelle ou envoie un WhatsApp au restaurant. Le choix dépend de votre façon de travailler.</p>
+    </details>
+    <details>
+      <summary>Et mes plateformes de livraison ?</summary>
+      <p>Nous ajoutons des boutons vers vos pages de livraison pour que les clients commandent là où vous êtes déjà présent. Si vous voulez la commande en ligne directement sur votre site, c'est possible avec la formule Boutique.</p>
+    </details>
+    <details>
+      <summary>Mon restaurant n'est pas à Bruxelles-Ville, ça marche aussi ?</summary>
+      <p>Oui, nous travaillons dans les 19 communes : Ixelles, Saint-Gilles, Schaerbeek, Etterbeek, Uccle, Anderlecht et les autres. Le site est pensé pour sortir sur les recherches de votre commune.</p>
+    </details>
+  </div>
+
+  <div class="bx-cta">
+    <h2>Remplissez plus de tables</h2>
+    <p>Faites le quiz pour connaître la formule qui vous convient, ou écrivez-nous directement.<br>
+      contact@mbcraft.be · +32 4 95 94 17 06</p>
+    <div class="hero-cta">
+      <a href="/#quiz" class="btn btn-primary">Faire le quiz (30 s)</a>
+      <a href="/#contact" class="btn btn-outline">Demander un devis</a>
+      <a href="https://wa.me/32495941706" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 MBCraft Studio — Sites web pour restaurants à Bruxelles</p>
+  <div class="footer-links">
+    <a href="/">Accueil</a>
+    <a href="creation-site-web-bruxelles.html">Création site web Bruxelles</a>
+    <a href="mentions-legales.html">Mentions légales</a>
+    <a href="politique-confidentialite.html">Politique de confidentialité</a>
+  </div>
+</footer>
+
+<script>
+{
+  const b = document.getElementById('hamburger'), m = document.getElementById('nav-menu');
+  b.addEventListener('click', () => {
+    const o = m.classList.toggle('open');
+    b.classList.toggle('open', o);
+    document.body.classList.toggle('menu-open', o);
+  });
+  m.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    m.classList.remove('open'); b.classList.remove('open'); document.body.classList.remove('menu-open');
+  }));
+}
+</script>
+<script data-goatcounter="https://mbcraft.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
