@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>MBCraft – Carte de fidélité</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--fond:#f4efe6;--noir:#161616;--vert:#173c37;--clair:#f8f4ec;--gris:#6d6a64}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-snap-type:y mandatory}
+body{font-family:"DM Sans",Arial,sans-serif;background:var(--fond);color:var(--noir)}
+section{min-height:100svh;scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:40px 20px;text-align:center}
+section:nth-child(even){background:#ebe4d8}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:700;line-height:1.15}
+h1{font-size:40px}
+h2{font-size:30px;max-width:320px}
+.num{font-size:15px;color:var(--gris);font-weight:500}
+.sous{font-size:18px;color:var(--gris);max-width:300px}
+
+/* téléphone */
+.tel{width:250px;height:500px;border:10px solid var(--noir);border-radius:40px;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+.tel:before{content:"";position:absolute;top:8px;left:50%;width:70px;height:18px;margin-left:-35px;background:var(--noir);border-radius:10px}
+.tel.sombre{background:#20262b}
+
+/* carte de fidélité */
+.carte{width:100%;background:var(--vert);color:var(--clair);border-radius:14px;padding:16px;text-align:left}
+.carte .haut{display:flex;justify-content:space-between;align-items:baseline}
+.marque{font-family:"Playfair Display",Georgia,serif;font-size:22px;letter-spacing:2px}
+.carte .lab{font-size:11px;opacity:.75}
+.carte .compte{font-size:18px;font-weight:700;white-space:nowrap}
+.carte .marque{font-size:18px;letter-spacing:1px}
+.tampons{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0}
+.t{aspect-ratio:1;border-radius:50%;border:1.5px dashed #f8f4ec80}
+.t.on{background:var(--clair);border:0;position:relative}
+.t.on:after{content:"M";position:absolute;inset:0;display:grid;place-items:center;font-family:"Playfair Display",Georgia,serif;color:var(--vert);font-size:14px}
+.t.nouveau{outline:3px solid #e8c27a;outline-offset:2px}
+.qr{width:96px;height:96px;margin:4px auto 0;background:#fff;border-radius:8px;padding:8px}
+.qr svg{width:100%;height:100%;display:block}
+.cadeau{background:var(--clair);color:var(--vert);border-radius:10px;padding:10px;text-align:center;font-weight:700;font-size:15px;margin-top:4px}
+
+/* bouton ajouter */
+.ajout{margin-top:18px;background:var(--noir);color:#fff;border-radius:10px;padding:12px 14px;font-size:14px;font-weight:500;width:100%}
+.ok{font-size:13px;color:var(--gris);margin-top:10px}
+
+/* chevalet QR */
+.chevalet{width:220px;background:#fff;border:2px solid var(--noir);border-radius:10px;padding:22px 18px 18px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.chevalet .marque{color:var(--vert)}
+.chevalet .qr{width:140px;height:140px;padding:0;margin:0}
+.chevalet p{font-size:15px;font-weight:500}
+.pied{width:260px;height:10px;background:var(--noir);border-radius:5px;margin-top:-18px}
+
+/* notification */
+.heure{color:#fff;font-size:56px;font-weight:400;margin-top:-90px}
+.date{color:#ffffffb3;font-size:14px;margin-bottom:40px}
+.notif{width:100%;background:#ffffffe6;border-radius:16px;padding:12px;text-align:left;display:flex;gap:10px}
+.notif .ic{flex:none;width:36px;height:36px;border-radius:8px;background:var(--vert);color:var(--clair);display:grid;place-items:center;font-family:"Playfair Display",Georgia,serif}
+.notif b{font-size:13px}
+.notif p{font-size:13px;color:#333}
+
+
+/* liste fin */
+.liste{display:flex;flex-direction:column;gap:14px;width:100%;max-width:320px}
+.liste div{background:#fff;border-radius:12px;padding:18px;font-size:18px;font-weight:500;text-align:left;border-left:6px solid var(--vert)}
+.contact{font-size:18px;line-height:1.7}
+.contact a{color:var(--vert);font-weight:700;text-decoration:none}
+.mb{font-family:"Playfair Display",Georgia,serif;font-size:26px}
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section>
+  <h1>Carte de fidélité</h1>
+  <div class="tel">
+    <div class="carte">
+      <div class="haut"><span class="marque">MBCRAFT</span><span class="compte">6 / 10</span></div>
+      <div class="tampons">
+        <i class="t on"></i><i class="t on"></i><i class="t on"></i><i class="t on"></i><i class="t on"></i>
+        <i class="t on"></i><i class="t"></i><i class="t"></i><i class="t"></i><i class="t"></i>
+      </div>
+      <div class="qr"><svg viewBox="0 0 21 21" class="qrsvg"></svg></div>
+    </div>
+  </div>
+  <p class="sous">Dans le téléphone de vos clients.</p>
+</section>
+
+<!-- 2 -->
+<section>
+  <span class="num">1</span>
+  <h2>Le client scanne le QR</h2>
+  <div class="chevalet">
+    <span class="marque">MBCRAFT</span>
+    <div class="qr"><svg viewBox="0 0 21 21" class="qrsvg"></svg></div>
+    <p>Votre carte fidélité</p>
+  </div>
+  <div class="pied"></div>
+  <p class="sous">Sur la table ou à la caisse.</p>
+</section>
+
+<!-- 3 -->
+<section>
+  <span class="num">2</span>
+  <h2>La carte s'ajoute dans son téléphone</h2>
+  <div class="tel">
+    <div class="carte">
+      <div class="haut"><span class="marque">MBCRAFT</span><span class="compte">0 / 10</span></div>
+      <div class="tampons">
+        <i class="t"></i><i class="t"></i><i class="t"></i><i class="t"></i><i class="t"></i>
+        <i class="t"></i><i class="t"></i><i class="t"></i><i class="t"></i><i class="t"></i>
+      </div>
+    </div>
+    <div class="ajout">Ajouter au téléphone</div>
+    <p class="ok">iPhone et Android</p>
+  </div>
+  <p class="sous">Pas d'application à télécharger.</p>
+</section>
+
+<!-- 4 -->
+<section>
+  <span class="num">3</span>
+  <h2>Un tampon à chaque passage</h2>
+  <div class="tel">
+    <div class="carte">
+      <div class="haut"><span class="marque">MBCRAFT</span><span class="compte">3 / 10</span></div>
+      <div class="tampons">
+        <i class="t on"></i><i class="t on"></i><i class="t on nouveau"></i><i class="t"></i><i class="t"></i>
+        <i class="t"></i><i class="t"></i><i class="t"></i><i class="t"></i><i class="t"></i>
+      </div>
+      <div class="cadeau">+1 tampon</div>
+    </div>
+  </div>
+  <p class="sous">Votre équipe scanne la carte. 5 secondes.</p>
+</section>
+
+<!-- 5 -->
+<section>
+  <span class="num">4</span>
+  <h2>Carte pleine = un cadeau</h2>
+  <div class="tel">
+    <div class="carte">
+      <div class="haut"><span class="marque">MBCRAFT</span><span class="compte">10 / 10</span></div>
+      <div class="tampons">
+        <i class="t on"></i><i class="t on"></i><i class="t on"></i><i class="t on"></i><i class="t on"></i>
+        <i class="t on"></i><i class="t on"></i><i class="t on"></i><i class="t on"></i><i class="t on"></i>
+      </div>
+      <div class="cadeau">Dessert offert</div>
+    </div>
+  </div>
+  <p class="sous">Vous choisissez le cadeau.</p>
+</section>
+
+<!-- 6 -->
+<section>
+  <span class="num">5</span>
+  <h2>Vous prévenez vos clients</h2>
+  <div class="tel sombre">
+    <div class="heure">18:30</div>
+    <div class="date">vendredi</div>
+    <div class="notif">
+      <span class="ic">M</span>
+      <div><b>MBCRAFT</b><p>Nouveau plat du chef ce week-end.</p></div>
+    </div>
+  </div>
+  <p class="sous">Un message, directement sur leur téléphone.</p>
+</section>
+
+<!-- 7 -->
+<section>
+  <h2>Je m'occupe de tout</h2>
+  <div class="liste">
+    <div>La carte à vos couleurs</div>
+    <div>Le QR pour la table et la caisse</div>
+    <div>Je montre à votre équipe</div>
+  </div>
+  <div class="contact">
+    <div class="mb">MBCraft</div>
+    Marouan<br>
+    <a href="tel:+32495941706">0495 94 17 06</a><br>
+    <a href="mailto:contact@mbcraft.be">contact@mbcraft.be</a>
+  </div>
+</section>
+
+<script>
+// Faux QR décoratif (ne se scanne pas)
+(function(){
+  var n=21,s=7,r='',seed=11;
+  function rnd(){seed=(seed*9301+49297)%233280;return seed/233280}
+  function coin(x,y){return '<rect x="'+x+'" y="'+y+'" width="7" height="7"/><rect x="'+(x+1)+'" y="'+(y+1)+'" width="5" height="5" fill="#fff"/><rect x="'+(x+2)+'" y="'+(y+2)+'" width="3" height="3"/>'}
+  r+=coin(0,0)+coin(14,0)+coin(0,14);
+  for(var y=0;y<n;y++)for(var x=0;x<n;x++){
+    if((x<8&&y<8)||(x>12&&y<8)||(x<8&&y>12))continue;
+    if(rnd()>.52)r+='<rect x="'+x+'" y="'+y+'" width="1" height="1"/>';
+  }
+  document.querySelectorAll('.qrsvg').forEach(function(el){el.innerHTML='<g fill="#161616">'+r+'</g>'});
+})();
+</script>
+</body>
+</html>
