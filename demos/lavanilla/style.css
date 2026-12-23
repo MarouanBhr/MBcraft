@@ -1,0 +1,132 @@
+:root{--creme:#fff1c7;--creme2:#f5e8c1;--brun:#3d1700;--brun2:#6b4a33;--blanc:#fffaf0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",Arial,sans-serif;background:var(--blanc);color:var(--brun);line-height:1.5}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:600;line-height:1.2}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.btn{display:inline-block;margin-top:18px;padding:11px 20px;border:1px solid var(--brun);border-radius:4px;text-decoration:none;font-weight:500}
+.btn.plein{background:var(--brun);color:var(--creme)}
+
+/* en-tête */
+.top{background:var(--creme);position:sticky;top:0;z-index:10;border-bottom:1px solid #3d170022}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.top .logo img{height:46px;width:auto}
+.top nav{display:flex;gap:26px;font-weight:500}
+.top nav a{text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+.top nav a.ici{border-bottom-color:var(--brun)}
+.burger{display:none;background:none;border:0;font:inherit;font-weight:500;color:var(--brun);cursor:pointer;padding:8px 0}
+
+/* grande photo accueil */
+.hero{position:relative;height:78vh;min-height:460px;max-height:760px;background:var(--brun)}
+.hero picture,.hero img{width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:#0000004d}
+.hero .txt{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px;color:#fff;text-align:center}
+.hero h1{font-size:46px}
+.hero p{font-size:18px;margin-top:6px}
+.hero .btn{border-color:#fff;color:#fff}
+
+/* bandeau des autres pages */
+.bandeau{position:relative;height:300px;background:var(--brun)}
+.bandeau img{width:100%;height:100%;object-fit:cover}
+.bandeau:after{content:"";position:absolute;inset:0;background:#00000059}
+.bandeau h1{position:absolute;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;color:#fff;font-size:42px;text-align:center;padding:20px}
+
+/* présentation */
+.histoire{padding:70px 0 0;text-align:center}
+.histoire h2{font-size:32px;max-width:720px;margin:0 auto 16px}
+.histoire p{max-width:640px;margin:0 auto 8px;font-size:17px;color:var(--brun2)}
+.famille{max-width:640px;margin:36px auto 0;padding:28px 24px;background:var(--creme);border-radius:6px;text-align:center}
+.famille h3{font-size:24px;margin-bottom:8px}
+.famille p{margin:0;color:var(--brun)}
+
+/* coups de cœur */
+.coeur{padding:50px 0 70px}
+.titre{font-size:32px;text-align:center;margin-bottom:28px}
+.grille{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.plat img{aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:var(--creme2)}
+.plat h3{font-size:19px;margin-top:12px}
+.plat p{font-size:14px;color:var(--brun2)}
+.plat .prix{font-weight:700;color:var(--brun);margin-top:4px}
+
+/* blocs alternés */
+.bloc{display:grid;grid-template-columns:1fr 1fr;min-height:480px}
+.bloc img{width:100%;height:100%;object-fit:cover;background:var(--creme2)}
+.bloc .txt{background:var(--creme);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:50px 8%}
+.bloc.inv .txt{order:-1;background:var(--creme2)}
+.bloc h2{font-size:34px;margin-bottom:6px}
+.bloc .leg{margin-bottom:12px;color:var(--brun2)}
+.bloc .info{font-weight:700;margin-bottom:18px}
+.bloc ul{list-style:none;width:100%}
+.bloc li{padding:8px 0;border-bottom:1px solid #3d170022}
+.bloc li b{display:block}
+.bloc li span{font-size:14px;color:var(--brun2)}
+.bloc .note{font-style:italic;font-size:14px;margin-top:14px;color:var(--brun2)}
+
+/* bande infos accueil */
+.pratique{padding:70px 0;text-align:center}
+.pratique .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:10px}
+.pratique .cols div{background:var(--creme);border-radius:6px;padding:26px 18px}
+.pratique h3{font-size:21px;margin-bottom:6px}
+
+/* carte à onglets */
+.carte{padding:60px 0 80px}
+.onglets{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:34px}
+.onglets button{font:inherit;font-weight:500;background:none;border:1px solid var(--brun);color:var(--brun);padding:9px 16px;border-radius:4px;cursor:pointer}
+.onglets button.on{background:var(--brun);color:var(--creme)}
+.panneau{display:none;max-width:760px;margin:0 auto}
+.panneau.on{display:block}
+.cat{margin-bottom:34px}
+.cat-t{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--brun);padding-bottom:6px;margin-bottom:10px}
+.cat-t h3{font-size:22px}
+.cat-t span,.l span{font-weight:700;white-space:nowrap}
+.note{font-style:italic;font-size:14px;color:var(--brun2);margin-bottom:8px}
+.l{display:flex;justify-content:space-between;gap:16px;padding:6px 0}
+.l b{font-weight:700}
+.l p{font-size:14px;color:var(--brun2)}
+
+/* page histoire */
+.recit{padding:70px 0;text-align:center}
+.recit p{max-width:640px;margin:0 auto 10px;font-size:18px}
+.photos3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:70px}
+.photos3 img{aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+
+/* page contact */
+.contact{padding:70px 0}
+.contact .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.contact .cols div{background:var(--creme);border-radius:6px;padding:30px 22px;text-align:center}
+.contact h2{font-size:24px;margin-bottom:8px}
+
+/* pied de page */
+footer{background:var(--brun);color:var(--creme);padding:60px 0 24px}
+footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+footer h3{font-size:20px;margin-bottom:10px}
+footer a{color:var(--creme)}
+footer ul{list-style:none}
+footer li{margin-bottom:4px}
+footer .logo-pied{width:140px;height:auto}
+footer .copy{text-align:center;font-size:13px;color:#fff1c799;margin-top:40px}
+
+@media(max-width:800px){
+  .burger{display:block}
+  .top nav{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--creme);border-bottom:1px solid #3d170022}
+  .top nav.ouvert{display:flex}
+  .top nav a{padding:14px 20px;border-bottom:1px solid #3d170014}
+  .top nav a.ici{border-bottom-color:#3d170014;font-weight:700}
+  .hero{height:70vh}
+  .hero h1{font-size:36px}
+  .bandeau{height:220px}
+  .bandeau h1{font-size:32px}
+  .histoire h2{font-size:26px}
+  .grille{grid-template-columns:1fr 1fr;gap:14px}
+  .bloc{grid-template-columns:1fr}
+  .bloc img{height:320px}
+  .bloc.inv .txt{order:0}
+  .bloc .txt{padding:36px 20px}
+  .pratique .cols,.contact .cols,footer .cols{grid-template-columns:1fr}
+  footer{text-align:center}
+  footer .logo-pied{margin:0 auto}
+  .photos3{grid-template-columns:1fr 1fr}
+  .photos3 img:last-child{display:none}
+}

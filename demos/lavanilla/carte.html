@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>La carte – La Vanilla Anderlecht</title>
+<link rel="icon" href="img/logo-brun.png">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="img/logo-brun.png" alt="La Vanilla"></a>
+    <button class="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="index.html">Accueil</a>
+      <a href="carte.html" class="ici">La carte</a>
+      <a href="histoire.html">Notre histoire</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="bandeau">
+  <img src="img/bandeau-carte.webp" alt="">
+  <h1>La carte</h1>
+</section>
+
+<section class="carte">
+  <div class="wrap">
+    <div class="onglets">
+      <button class="on" data-p="p1">Petit-déjeuner</button>
+      <button data-p="p2">Brunch &amp; Ftors</button>
+      <button data-p="p3">Crêpes &amp; Pancakes</button>
+      <button data-p="p4">Boissons</button>
+      <button data-p="p5">Desserts &amp; Extras</button>
+    </div>
+
+    <!-- PETIT-DÉJEUNER -->
+    <div class="panneau on" id="p1">
+      <div class="cat">
+        <div class="cat-t"><h3>Petit-déjeuner marocain</h3></div>
+        <div class="l"><div><b>Msemen</b><p>Servi avec beurre, miel, confiture ou amlou</p></div><span>3,00 €</span></div>
+        <div class="l"><div><b>Harcha</b><p>Servie avec beurre, miel, confiture ou amlou</p></div><span>3,00 €</span></div>
+        <div class="l"><div><b>Baghrir</b><p>Servi avec beurre, miel, confiture ou amlou</p></div><span>3,00 €</span></div>
+        <div class="l"><div><b>Baghrir à l’amlou et aux fruits secs</b><p>Amlou, amandes, noix, miel</p></div><span>7,00 €</span></div>
+        <div class="l"><div><b>Œuf à la marocaine</b><p>Œuf, tomates, épices marocaines, pain</p></div><span>5,50 €</span></div>
+        <div class="l"><div><b>Œuf au plat</b></div><span>3,50 €</span></div>
+        <div class="l"><div><b>Œuf brouillé</b></div><span>4,00 €</span></div>
+        <div class="l"><div><b>Omelette nature</b></div><span>4,50 €</span></div>
+        <div class="l"><div><b>Omelette au fromage</b></div><span>5,50 €</span></div>
+        <div class="l"><div><b>Omelette complète</b><p>Fromage, dinde</p></div><span>6,50 €</span></div>
+      </div>
+      <div class="cat">
+        <div class="cat-t"><h3>Croques et toasts</h3></div>
+        <div class="l"><div><b>Toast fromage</b><p>Pain toasté, fromage</p></div><span>3,00 €</span></div>
+        <div class="l"><div><b>Toast fromage dinde</b><p>Pain toasté, fromage, dinde</p></div><span>3,50 €</span></div>
+        <div class="l"><div><b>Croque-monsieur</b><p>Pain toasté, Gouda, omelette</p></div><span>4,50 €</span></div>
+        <div class="l"><div><b>Croque-madame</b><p>Pain toasté, Gouda, salami de dinde fumé, œuf au plat</p></div><span>5,50 €</span></div>
+      </div>
+      <div class="cat">
+        <div class="cat-t"><h3>Viennoiseries</h3></div>
+        <div class="l"><div><b>Croissant</b></div><span>1,00 €</span></div>
+        <div class="l"><div><b>Pain au chocolat</b></div><span>1,00 €</span></div>
+        <div class="l"><div><b>Noix de pécan</b></div><span>1,00 €</span></div>
+      </div>
+      <div class="cat">
+        <div class="cat-t"><h3>Boissons chaudes</h3></div>
+        <div class="l"><div><b>Espresso</b></div><span>2,50 €</span></div>
+        <div class="l"><div><b>Café</b></div><span>3,00 €</span></div>
+        <div class="l"><div><b>Cappuccino</b></div><span>3,50 €</span></div>
+        <div class="l"><div><b>Latte</b></div><span>3,50 €</span></div>
+        <div class="l"><div><b>Chocolat chaud</b></div><span>3,50 €</span></div>
+        <div class="l"><div><b>Thé marocain à la menthe</b></div><span>3,00 €</span></div>
+        <div class="l"><div><b>Thé M3acheb</b></div><span>3,50 €</span></div>
+        <p class="note">Lait végétal : +0,50 €</p>
+      </div>
+    </div>
+
+    <!-- BRUNCH & FTORS -->
+    <div class="panneau" id="p2">
+      <p class="note" style="text-align:center;font-weight:700;font-style:normal;margin-bottom:24px">Horaires : 7h à 16h</p>
+      <div class="cat">
+        <div class="cat-t"><h3>Formules petit-déjeuner / Ftors</h3><span>10,50 €</span></div>
+        <p class="note">Petite douceur du jour incluse dans toutes les formules petit-déjeuner.</p>
+        <div class="l"><div><b>Le Marocain</b><p>Msemen, œuf à la tomate et aux épices marocaines, fromage, olives, amlou, miel, thé marocain ou café</p></div></div>
+        <div class="l"><div><b>Le Beldi</b><p>Baghrir, msemen, harcha, amlou, miel, beurre, confiture, thé marocain ou café</p></div></div>
+        <div class="l"><div><b>Croque Madame</b><p>Pain toasté, Gouda, salami de dinde fumé, œuf au plat, petite salade, thé ou café</p></div></div>
+        <div class="l"><div><b>Dutch Breakfast</b><p>Pain complet toasté, Gouda, jambon de dinde, œuf au plat, beurre et confiture, café ou thé</p></div></div>
+      </div>
+      <div class="cat">
+        <div class="cat-t"><h3>Green Brunch</h3><span>10,50 €</span></div>
+        <div class="l"><div><b>Skyr, fruits rouges, miel et granola</b><p>Jus d’orange et petite douceur du jour inclus</p></div></div>
+        <div class="l"><div><b>Toast tomate &amp; avocat</b><p>Tomate cerise, avocat, ciboulette, balsamique</p></div></div>
+        <div class="l"><div><b>Toast avocat &amp; œuf</b><p>Avocat, ciboulette, œuf brouillé, dinde</p></div></div>
+      </div>
+      <div class="cat">
+        <div class="cat-t"><h3>Brunch Fassi</h3><span>10,50 €</span></div>
+        <div class="l"><div><b>Khlii &amp; atay</b><p>Thé marocain, jus d’orange et une petite douceur au choix : baghrir, msemen ou harcha</p></div></div>
+        <div class="l"><div><b>Accompagnements au choix</b><p>Amlou, chocolat, beurre, miel ou confiture</p></div></div>
+      </div>
+    </div>
+
+    <!-- CRÊPES & PANCAKES -->
+    <div class="panneau" id="p3">
+      <div class="cat">
+        <div class="cat-t"><h3>Crêpes</h3><span>9,00 €</span></div>
+        <div class="l"><div><b>La Vanilla</b><p>Nutella, fraise, Bueno, chantilly</p></div></div>
+        <div class="l"><div><b>La Beldi</b><p>Amlou, miel, amandes, noix, banane, chantilly</p></div></div>
+        <div class="l"><div><b>Bueno</b><p>Nutella, Bueno, chocolat blanc, noisettes, chantilly</p></div></div>
+        <div class="l"><div><b>Spéculoos</b><p>Spéculoos, banane, caramel au beurre salé, spéculoos croustillant, chantilly</p></div></div>
+        <div class="l"><div><b>Choco Fraise</b><p>Nutella, fraise, chocolat blanc, chantilly</p></div></div>
+        <div class="l"><div><b>Caramelo</b><p>Caramel au beurre salé, Snickers, banane, cacahuètes, chantilly</p></div></div>
+        <div class="l"><div><b>Red Kiss</b><p>Caramel au beurre salé, chocolat blanc, fraise, framboise, brésilienne</p></div></div>
+      </div>
+      <div class="cat">
+        <div class="cat-t"><h3>Crêpe à composer</h3><span>8,00 €</span></div>
+        <div class="l"><div><b>Chantilly incluse</b></div></div>
+        <div class="l"><div><b>Sauce au choix</b><p>Nutella, chocolat blanc, caramel au beurre salé, spéculoos ou pistache</p></div></div>
+        <div class="l"><div><b>Topping au choix</b><p>Bueno, Oreo, Snickers, banane, fraise ou fruits rouges</p></div></div>
+        <p class="note">Crêpe ou pancake nature : 5,00 €</p>
+        <p class="note">Topping supplémentaire : +1,00 € • Boule de glace : +1,50 €</p>
+      </div>
+      <div class="cat">
+        <div class="cat-t"><h3>Pancakes</h3><span>9,00 €</span></div>
+        <div class="l"><div><b>Vanilla Stack</b><p>Nutella, fraise, Bueno, chantilly</p></div></div>
+        <div class="l"><div><b>Oreo Crush</b><p>Nutella, Oreo, chocolat blanc, glace vanille, chantilly</p></div></div>
+        <div class="l"><div><b>Bueno Dream</b><p>Nutella, Bueno, chocolat blanc, noisettes, chantilly</p></div></div>
+        <div class="l"><div><b>Spéculoos Lover</b><p>Spéculoos, coulis de spéculoos, banane, caramel au beurre salé, spéculoos croustillant, chantilly</p></div></div>
+        <div class="l"><div><b>Berry Love</b><p>Fraises, fruits rouges, coulis de fruits rouges, chocolat blanc, chantilly</p></div></div>
+        <div class="l"><div><b>White Dream</b><p>Caramel au beurre salé, chocolat blanc, fraise, framboise, brésilienne</p></div></div>
+      </div>
+    </div>
+
+    <!-- BOISSONS -->
+    <div class="panneau" id="p4">
+      <div class="cat">
+        <div class="cat-t"><h3>Milkshakes classiques</h3><span>5,00 €</span></div>
+        <div class="l"><div><b>Kinder Bueno</b><p>Vanille, lait, Kinder Bueno</p></div></div>
+        <div class="l"><div><b>Snickers</b><p>Vanille, lait, Snickers</p></div></div>
+        <div class="l"><div><b>Vanille</b><p>Vanille, lait</p></div></div>
+        <div class="l"><div><b>Oreo</b><p>Vanille, lait, Oreo</p></div></div>
+        <div class="l"><div><b>Spéculoos</b><p>Vanille, lait, spéculoos</p></div></div>
+        <div class="l"><div><b>Fraise-banane</b><p>Fraise, banane, lait</p></div></div>
+      </div>
+      <div class="cat">
+        <div class="cat-t"><h3>Milkshakes prestige</h3><span>5,50 €</span></div>
+        <div class="l"><div><b>La Vanilla</b><p>Vanille, caramel au beurre salé, chantilly</p></div></div>
+        <div class="l"><div><b>Dark Vanilla</b><p>Moka, Oreo, vanille, chantilly</p></div></div>
+        <div class="l"><div><b>Za3za3</b><p>Avocat, fruits secs, lait</p></div></div>
+      </div>
+      <div class="cat">
+        <div class="cat-t"><h3>Smoothies et jus</h3><span>5,00 €</span></div>
+        <div class="l"><div><b>Orange pressée</b></div></div>
+        <div class="l"><div><b>Pink Dream</b><p>Orange, fraise</p></div></div>
+        <div class="l"><div><b>Hawaï</b><p>Mangue, passion, ananas, banane</p></div></div>
+        <div class="l"><div><b>Pink Sunrise</b><p>Orange, fraise, banane</p></div></div>
+        <div class="l"><div><b>Tropical Sunset</b><p>Orange, fraise, banane, mangue</p></div></div>
+      </div>
+      <div class="cat">
+        <div class="cat-t"><h3>Mojitos</h3><span>6,00 €</span></div>
+        <div class="l"><div><b>Lychee</b></div></div>
+        <div class="l"><div><b>Mangue</b></div></div>
+        <div class="l"><div><b>Fraise</b></div></div>
+        <div class="l"><div><b>Mojito Red Bull</b></div></div>
+        <div class="l"><div><b>Fruit rouge</b></div></div>
+      </div>
+      <div class="cat">
+        <div class="cat-t"><h3>Iced coffee</h3><span>6,00 €</span></div>
+        <div class="l"><div><b>Iced coffee caramel</b></div></div>
+        <div class="l"><div><b>Iced coffee noisette</b></div></div>
+        <div class="l"><div><b>Iced coffee cannelle</b></div></div>
+        <div class="l"><div><b>Iced coffee vanille</b></div></div>
+        <div class="l"><div><b>Iced coffee cinnamon roll</b></div></div>
+        <div class="l"><div><b>Iced coffee cookie</b></div></div>
+      </div>
+    </div>
+
+    <!-- DESSERTS & EXTRAS -->
+    <div class="panneau" id="p5">
+      <div class="cat">
+        <div class="cat-t"><h3>Desserts</h3></div>
+        <div class="l"><div><b>Bavarois</b><p>Vanille-framboise, trio de chocolats, chocolat 100 %, citron, forêt-noire, coco-chocolat</p></div><span>5,00 €</span></div>
+        <div class="l"><div><b>Pâtisserie du jour</b></div><span>5,00 €</span></div>
+        <div class="l"><div><b>Trompe-l’œil</b><p>Noisette • Vanille • Mangue • Framboise • Cacahuète • Citron • Pistache • Café</p></div><span>6,50 €</span></div>
+      </div>
+      <div class="cat">
+        <div class="cat-t"><h3>Extras</h3></div>
+        <div class="l"><div><b>Amlou</b></div><span>1,00 €</span></div>
+        <div class="l"><div><b>Miel</b></div><span>0,70 €</span></div>
+        <div class="l"><div><b>Confiture</b></div><span>0,70 €</span></div>
+        <div class="l"><div><b>Nutella</b></div><span>1,00 €</span></div>
+        <div class="l"><div><b>Chocolat blanc</b></div><span>1,00 €</span></div>
+        <div class="l"><div><b>Pistache</b></div><span>1,50 €</span></div>
+        <div class="l"><div><b>Fruits frais</b></div><span>1,50 €</span></div>
+        <div class="l"><div><b>Fruits secs</b></div><span>1,50 €</span></div>
+        <div class="l"><div><b>Avocat</b></div><span>1,50 €</span></div>
+        <div class="l"><div><b>Œuf supplémentaire</b></div><span>1,00 €</span></div>
+        <div class="l"><div><b>Boule de glace</b></div><span>1,50 €</span></div>
+        <div class="l"><div><b>Lait végétal</b></div><span>0,50 €</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <img class="logo-pied" src="img/logo-creme.png" alt="La Vanilla">
+      <p style="margin-top:12px">Brunchs gourmands &amp; desserts</p>
+    </div>
+    <div>
+      <h3>Adresse</h3>
+      <p>Place du Repos 1<br>1070 Anderlecht</p>
+      <h3 style="margin-top:18px">Horaires</h3>
+      <p>Lundi au vendredi<br>7h30 - 23h00</p>
+    </div>
+    <div>
+      <h3>La Vanilla</h3>
+      <ul>
+        <li><a href="carte.html">La carte</a></li>
+        <li><a href="histoire.html">Notre histoire</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://www.instagram.com/lavanilla_officiel/">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copy">© 2026 La Vanilla</p>
+</footer>
+<script>
+var b=document.querySelector('.burger'),n=document.getElementById('nav');
+b.addEventListener('click',function(){var o=n.classList.toggle('ouvert');b.setAttribute('aria-expanded',o);b.textContent=o?'Fermer':'Menu'});
+document.querySelectorAll('.onglets button').forEach(function(x){x.addEventListener('click',function(){
+document.querySelectorAll('.onglets button').forEach(function(y){y.classList.remove('on')});
+document.querySelectorAll('.panneau').forEach(function(y){y.classList.remove('on')});
+x.classList.add('on');document.getElementById(x.dataset.p).classList.add('on')})});
+</script>
+</body>
+</html>

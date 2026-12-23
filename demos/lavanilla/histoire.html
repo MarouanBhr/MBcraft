@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Notre histoire – La Vanilla Anderlecht</title>
+<link rel="icon" href="img/logo-brun.png">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="img/logo-brun.png" alt="La Vanilla"></a>
+    <button class="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="index.html">Accueil</a>
+      <a href="carte.html">La carte</a>
+      <a href="histoire.html" class="ici">Notre histoire</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="bandeau">
+  <img src="img/bandeau-histoire.webp" alt="">
+  <h1>Notre histoire</h1>
+</section>
+
+<section class="recit">
+  <div class="wrap">
+    <div class="famille">
+      <h3>Un café familial, entre père et fils</h3>
+      <p>Le père est pâtissier depuis plus de 20 ans. C’est grâce à lui que l’idée est née : ouvrir un café familial, entre père et fils.</p>
+    </div>
+    <p style="margin-top:36px">Des tartines fraîches et gourmandes, accompagnées de boissons colorées à la menthe et au citron vert, pour un moment convivial et plein de saveurs chez La Vanilla !</p>
+    <p>Une douceur irrésistible pour les amateurs de brunch.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap photos3">
+    <img src="img/histoire-1.webp" alt="Pancakes">
+    <img src="img/histoire-2.webp" alt="Trompe-l’œil">
+    <img src="img/histoire-3.webp" alt="Brunch salé">
+  </div>
+</section>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <img class="logo-pied" src="img/logo-creme.png" alt="La Vanilla">
+      <p style="margin-top:12px">Brunchs gourmands &amp; desserts</p>
+    </div>
+    <div>
+      <h3>Adresse</h3>
+      <p>Place du Repos 1<br>1070 Anderlecht</p>
+      <h3 style="margin-top:18px">Horaires</h3>
+      <p>Lundi au vendredi<br>7h30 - 23h00</p>
+    </div>
+    <div>
+      <h3>La Vanilla</h3>
+      <ul>
+        <li><a href="carte.html">La carte</a></li>
+        <li><a href="histoire.html">Notre histoire</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://www.instagram.com/lavanilla_officiel/">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copy">© 2026 La Vanilla</p>
+</footer>
+<script>
+var b=document.querySelector('.burger'),n=document.getElementById('nav');
+b.addEventListener('click',function(){var o=n.classList.toggle('ouvert');b.setAttribute('aria-expanded',o);b.textContent=o?'Fermer':'Menu'});
+document.querySelectorAll('.onglets button').forEach(function(x){x.addEventListener('click',function(){
+document.querySelectorAll('.onglets button').forEach(function(y){y.classList.remove('on')});
+document.querySelectorAll('.panneau').forEach(function(y){y.classList.remove('on')});
+x.classList.add('on');document.getElementById(x.dataset.p).classList.add('on')})});
+</script>
+</body>
+</html>
