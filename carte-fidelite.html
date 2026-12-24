@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr" class="t1">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carte de fidélité digitale pour commerces, 34,99 €/mois | MBCraft Studio</title>
+<meta name="description" content="Une carte de fidélité à vos couleurs, enregistrée dans le téléphone de vos clients (Apple Wallet, Google Wallet). Tampons ou points, messages illimités, installation incluse. 34,99 €/mois.">
+<link rel="canonical" href="https://mbcraft.be/carte-fidelite.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MBCraft Studio">
+<meta property="og:title" content="Carte de fidélité digitale | MBCraft Studio">
+<meta property="og:description" content="Une carte de fidélité à vos couleurs, dans le téléphone de vos clients. 34,99 €/mois, installation incluse.">
+<meta property="og:url" content="https://mbcraft.be/carte-fidelite.html">
+<meta property="og:image" content="https://mbcraft.be/img/partage-v2.jpg">
+<meta property="og:locale" content="fr_BE">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=30">
+<link rel="stylesheet" href="theme.css?v=15">
+<style>
+  #hero { min-height: 72vh; padding-top: 140px; padding-bottom: 80px; }
+  .breadcrumb { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(245,240,232,.55); margin-bottom: 26px; }
+  .breadcrumb a { color: #c9a84c; text-decoration: none; }
+  .fd-hero-price { margin: 6px 0 30px; color: #f5f0e8; font-size: 1.05rem; }
+  .fd-hero-price b { font-family: 'Playfair Display', serif; font-size: 2rem; color: #c9a84c; font-weight: 700; margin-right: 6px; }
+  .hero-cta { opacity: 1 !important; animation: none !important; }
+
+  .fd-sec { padding: 100px 60px; }
+  .fd-sec h2.fd-h { font-family: 'Playfair Display', serif; font-size: clamp(1.9rem, 3.6vw, 2.8rem); line-height: 1.15; color: var(--ink); margin: 14px 0 16px; font-weight: 700; }
+  .fd-sec h2.fd-h em { color: var(--acc); font-style: italic; }
+  .fd-lead { max-width: 720px; font-size: 1.05rem; line-height: 1.8; color: var(--ink2); margin: 0 0 50px; }
+
+  .fd-steps { display: grid; gap: 22px; }
+  .fd-step { background: #1f2329; border: 1px solid rgba(201,168,76,.22); display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: center; padding: 30px 40px; }
+  .fd-step img { display: block; width: 100%; max-width: 200px; height: auto; margin: 0 auto; border-radius: 26px; }
+  .fd-brand img { border-radius: 30px !important; }
+  .fd-step .fd-num { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 50%; background: #c9a84c; color: #1f2329; font-weight: 700; font-size: .85rem; margin-bottom: 14px; }
+  .fd-step h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: #f5f0e8; margin: 0 0 12px; }
+  .fd-step p { color: rgba(245,240,232,.78); font-size: 1rem; line-height: 1.75; margin: 0 0 10px; max-width: 620px; }
+  .fd-step .fd-ex { display: inline-block; margin-top: 6px; border-left: 3px solid #c9a84c; padding: 8px 14px; background: rgba(201,168,76,.08); color: #f5f0e8; font-size: .95rem; line-height: 1.6; }
+
+  .fd-brand { display: grid; grid-template-columns: 1fr 260px; gap: 60px; align-items: center; }
+  .fd-brand img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 20px 50px rgba(0,0,0,.15); }
+  .fd-plaq { grid-template-columns: 1fr 300px; }
+  .fd-plaq img { border-radius: 14px !important; margin: 0 auto; }
+  #avis.fd-sec { padding-top: 10px; }
+  .fd-brand p { font-size: 1.05rem; line-height: 1.8; color: var(--ink2); margin: 0 0 14px; }
+
+  .fd-price { background: #1f2329; border: 1px solid #c9a84c; box-shadow: 0 0 0 6px rgba(201,168,76,.08); padding: 50px; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+  .fd-price-amount { font-family: 'Playfair Display', serif; font-size: clamp(3rem, 6vw, 4.2rem); color: #c9a84c; font-weight: 700; line-height: 1; }
+  .fd-price-amount span { font-family: 'DM Sans', sans-serif; font-size: 1.1rem; color: #f5f0e8; font-weight: 400; margin-left: 6px; }
+  .fd-price-sub { color: rgba(245,240,232,.75); margin: 14px 0 26px; line-height: 1.7; }
+  .fd-list h3 { font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: #c9a84c; font-weight: 500; margin: 0 0 14px; }
+  .fd-list ul { list-style: none; margin: 0 0 28px; padding: 0; }
+  .fd-list li { position: relative; padding: 0 0 12px 30px; color: #f5f0e8; line-height: 1.55; font-size: .98rem; }
+  .fd-list li::before { content: ''; position: absolute; left: 0; top: 4px; width: 16px; height: 9px; border-left: 2px solid #c9a84c; border-bottom: 2px solid #c9a84c; transform: rotate(-45deg); }
+  .fd-list.fd-no li { color: rgba(245,240,232,.7); }
+  .fd-list.fd-no li::before { width: 14px; height: 2px; border: 0; background: rgba(245,240,232,.5); transform: none; top: 10px; }
+
+  .bx-cta { background: #1f2329; border: 1px solid #c9a84c; padding: 50px; text-align: center; color: #f5f0e8; margin-top: 60px; }
+  .bx-cta h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3.4vw, 2.6rem); margin-bottom: 14px; color: #f5f0e8; }
+  .bx-cta p { color: rgba(245,240,232,.75); margin-bottom: 28px; line-height: 1.7; }
+  .bx-cta .hero-cta { justify-content: center; }
+  .bx-cta .btn-outline, #hero .btn-outline { color: #f5f0e8; border-color: rgba(245,240,232,.4); }
+
+  @media (max-width: 900px) {
+    #hero { min-height: auto; padding-bottom: 60px !important; }
+    .fd-sec { padding: 70px 20px; }
+    .fd-step { grid-template-columns: 1fr; gap: 20px; padding: 26px 20px; }
+    .fd-step img { max-width: 170px; }
+    .fd-brand { grid-template-columns: 1fr; gap: 30px; }
+    .fd-brand img { max-width: 220px; }
+    .fd-price { grid-template-columns: 1fr; padding: 30px 22px; gap: 20px; }
+    .bx-cta { padding: 32px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">MB<span>Craft</span></a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul id="nav-menu">
+    <li><a href="index.html" data-i18n="nav-home">Accueil</a></li>
+    <li><a href="services.html" data-i18n="nav-services">Services</a></li>
+    <li><a href="portfolio.html" data-i18n="nav-portfolio">Portfolio</a></li>
+    <li><a href="histoire.html" data-i18n="nav-story">Histoire</a></li>
+    <li><a href="tarifs.html" data-i18n="nav-pricing">Tarifs</a></li>
+    <li><a href="carte-fidelite.html" data-i18n="nav-loyalty" class="nav-active" aria-current="page">Fidélité</a></li>
+    <li><a href="contact.html" data-i18n="nav-contact">Contact</a></li>
+    <li class="lang-switcher">
+      <a href="#" class="lang active" data-lang="fr">FR</a>
+      <a href="#" class="lang" data-lang="nl">NL</a>
+      <a href="#" class="lang" data-lang="en">EN</a>
+    </li>
+  </ul>
+</nav>
+
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="breadcrumb"><a href="index.html">Accueil</a> · Carte de fidélité digitale</div>
+    <div class="hero-badge">Carte de fidélité digitale</div>
+    <h1 class="hero-title">Vos clients reviennent.<br><em>Leur carte est dans leur téléphone.</em></h1>
+    <p class="hero-desc">Une carte de fidélité à votre logo et à vos couleurs, enregistrée directement dans le portefeuille du téléphone de vos clients. Plus de carte papier oubliée à la maison.</p>
+    <p class="fd-hero-price"><b>34,99 €</b>par mois, installation incluse</p>
+    <div class="hero-cta">
+      <a href="contact.html?type=fidelite" class="btn btn-primary">Demander ma carte</a>
+      <a href="https://wa.me/32495941706" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="fd-sec">
+  <div class="section-tag">Comment ça marche</div>
+  <h2 class="fd-h">Simple pour vos clients.<br><em>Simple pour vous.</em></h2>
+  <p class="fd-lead">Vos clients n'ont rien à télécharger. Vous, vous scannez leur carte avec votre téléphone ou votre caisse, en quelques secondes.</p>
+
+  <div class="fd-steps">
+    <div class="fd-step">
+      <img src="img/fidelite/qr.jpg" alt="Chevalet avec QR code posé sur une table" width="420" height="450" loading="lazy">
+      <div>
+        <span class="fd-num">1</span>
+        <h3>Le client scanne le QR code</h3>
+        <p>Un QR code est posé à la caisse et sur vos tables. Le client le scanne avec l'appareil photo de son téléphone.</p>
+      </div>
+    </div>
+    <div class="fd-step">
+      <img src="img/fidelite/ajout.jpg" alt="Carte de fidélité prête à être ajoutée au téléphone" width="360" height="720" loading="lazy">
+      <div>
+        <span class="fd-num">2</span>
+        <h3>La carte s'enregistre dans son téléphone</h3>
+        <p>Un clic, et la carte rejoint le portefeuille de son téléphone : Apple Wallet sur iPhone, Google Wallet sur Android. Pas d'application à installer, pas de compte à créer.</p>
+      </div>
+    </div>
+    <div class="fd-step">
+      <img src="img/fidelite/tampon.jpg" alt="Un tampon ajouté sur la carte" width="360" height="720" loading="lazy">
+      <div>
+        <span class="fd-num">3</span>
+        <h3>Vous scannez, le tampon s'ajoute</h3>
+        <p>Vous recevez une application pour scanner la carte du client, directement depuis votre téléphone ou votre caisse. Le tampon, ou les points, s'ajoutent tout de suite sur sa carte.</p>
+      </div>
+    </div>
+    <div class="fd-step">
+      <img src="img/fidelite/cadeau.jpg" alt="Carte pleine avec la récompense" width="360" height="720" loading="lazy">
+      <div>
+        <span class="fd-num">4</span>
+        <h3>Une récompense qui fait revenir</h3>
+        <p>Vous choisissez le système : des tampons ou des points. Et vous choisissez la récompense.</p>
+        <p class="fd-ex">Exemple : au 10<sup>e</sup> achat d'un produit, le 11<sup>e</sup> est à -50 %.</p>
+      </div>
+    </div>
+    <div class="fd-step">
+      <img src="img/fidelite/notif.jpg" alt="Message reçu sur l'écran du téléphone" width="360" height="720" loading="lazy">
+      <div>
+        <span class="fd-num">5</span>
+        <h3>Des messages à vos clients, sans limite</h3>
+        <p>Un nouveau produit, une offre de la semaine, un code promo : vous envoyez un message qui s'affiche sur le téléphone de vos clients. Autant de messages que vous voulez.</p>
+        <p class="fd-ex">Exemple : « Cette semaine, notre nouveau produit est arrivé. Code BIENVENUE : -10 %. »</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="fd-sec">
+  <div class="fd-brand">
+    <div>
+      <div class="section-tag">À votre image</div>
+      <h2 class="fd-h">Votre logo.<br><em>Vos couleurs.</em></h2>
+      <p>La carte est personnalisée pour votre commerce : votre logo, vos couleurs, votre récompense. Vos clients la reconnaissent au premier coup d'œil dans leur téléphone.</p>
+      <p>Nous la préparons et l'installons pour vous. Vous n'avez rien à configurer.</p>
+      <a class="aa-link" href="demos/carte-fidelite/index.html" target="_blank" rel="noopener">Voir la démo complète →</a>
+    </div>
+    <img src="img/fidelite/carte.jpg" alt="Carte de fidélité personnalisée dans un téléphone" width="360" height="720" loading="lazy">
+  </div>
+</section>
+
+<section id="tarifs" class="fd-sec">
+  <div class="section-tag">Prix</div>
+  <h2 class="fd-h">Un seul prix,<br><em>tout compris.</em></h2>
+  <div class="fd-price">
+    <div>
+      <div class="fd-price-amount">34,99 €<span>/ mois</span></div>
+      <p class="fd-price-sub">Installation incluse. Votre carte, votre application pour scanner et vos QR codes sont prêts sans frais de départ.</p>
+      <a href="contact.html?type=fidelite" class="btn btn-primary">Demander ma carte</a>
+    </div>
+    <div>
+      <div class="fd-list">
+        <h3>Inclus</h3>
+        <ul>
+          <li>Carte personnalisée avec votre logo et vos couleurs</li>
+          <li>Carte enregistrée dans Apple Wallet et Google Wallet</li>
+          <li>Tampons ou points, au choix</li>
+          <li>Application pour scanner, sur votre téléphone ou votre caisse</li>
+          <li>QR codes pour la caisse et les tables</li>
+          <li>Messages illimités à vos clients</li>
+          <li>Installation et mise en route</li>
+          <li>Aide gratuite en cas de problème avec l'application</li>
+        </ul>
+      </div>
+      <div class="fd-list fd-no">
+        <h3>Non inclus</h3>
+        <ul>
+          <li>Le téléphone, la tablette ou la caisse qui sert à scanner</li>
+          <li>Les récompenses et réductions offertes à vos clients : c'est vous qui les choisissez</li>
+          <li>Le site web, proposé à part</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section id="avis" class="fd-sec">
+  <div class="fd-brand fd-plaq">
+    <div>
+      <div class="section-tag">En plus de la carte</div>
+      <h2 class="fd-h">Plaquette avis Google<br><em>QR code + NFC.</em></h2>
+      <p>Vos clients contents oublient souvent de laisser un avis. Posée sur le comptoir ou sur la table, cette plaquette leur simplifie la vie : ils approchent leur téléphone ou scannent le code, et la page d'avis Google s'ouvre directement.</p>
+      <p>Plus d'avis, c'est plus de visibilité sur Google Maps.</p>
+      <p>À votre logo et à vos couleurs. Le même support peut aussi mener à votre Instagram, votre menu ou votre Wi-Fi.</p>
+      <a href="contact.html?type=plaquette" class="btn btn-primary">Demander ma plaquette</a>
+    </div>
+    <img src="img/plaquette-avis.jpg" alt="Plaquette avis Google avec QR code et NFC" width="520" height="732" loading="lazy">
+  </div>
+  <div class="bx-cta">
+    <h2>Envie de fidéliser vos clients ?</h2>
+    <p>Écrivez-nous : nous vous montrons la carte à vos couleurs avant de commencer.<br>
+      <a class="nw-link" href="mailto:contact@mbcraft.be">contact@mbcraft.be</a> · <a class="nw-link" href="tel:+32495941706">+32 4 95 94 17 06</a></p>
+    <div class="hero-cta">
+      <a href="contact.html?type=fidelite" class="btn btn-primary">Demander ma carte</a>
+      <a href="https://wa.me/32495941706" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 MBCraft — Création de sites web sur-mesure</p>
+  <div class="footer-social"><a href="https://www.instagram.com/mbcraft_studio/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@mbcraft_studio" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.3 2.8 2.2 4.6 5 4.8"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596680037982" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v3.5H8V21h3.5v-7.5h3L15 10h-3.5V7.8c0-.6.5-1.1 1.1-1.1H15z"/></svg></a><a href="https://wa.me/32495941706" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c0 3.3 2.9 6.4 6.3 6.4l1.1-1.4-1.9-1-1 .9c-1.1-.4-2.2-1.5-2.6-2.6l.9-1-1-1.9z"/></svg></a></div>
+  <div class="footer-links">
+    <a href="creation-site-web-bruxelles.html">Création site web Bruxelles</a>
+    <a href="site-web-restaurant-bruxelles.html">Site web restaurant</a>
+    <a href="histoire.html">Histoire</a>
+    <a href="carte-fidelite.html">Carte de fidélité</a>
+    <a href="https://g.page/r/CYML1tygZp8TEBM/review" target="_blank" rel="noopener">Laisser un avis</a>
+    <a href="mentions-legales.html">Mentions légales</a>
+    <a href="politique-confidentialite.html">Politique de confidentialité</a>
+  </div>
+</footer>
+
+<script src="script.js?v=34"></script>
+<script data-goatcounter="https://mbcraft.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
