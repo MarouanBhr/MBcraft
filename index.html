@@ -18,7 +18,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=30">
 <link rel="stylesheet" href="cinematic.css?v=10">
-<link rel="stylesheet" href="theme.css?v=3">
+<link rel="stylesheet" href="theme.css?v=8">
 <link rel="stylesheet" href="quiz.css?v=2">
 <script>
 (function(){var d=document.documentElement;if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('cine');}})();
@@ -37,6 +37,7 @@
     <li><a href="#services" data-i18n="nav-services">Services</a></li>
     <li><a href="#process" data-i18n="nav-method">Méthode</a></li>
     <li><a href="#portfolio" data-i18n="nav-portfolio">Portfolio</a></li>
+    <li><a href="histoire.html" data-i18n="nav-story">Histoire</a></li>
     <li><a href="#tarifs" data-i18n="nav-pricing">Tarifs</a></li>
     <li><a href="#contact" data-i18n="nav-contact">Contact</a></li>
     <li class="lang-switcher">
@@ -71,6 +72,48 @@
       <a class="mbq-skip" href="#services">Passer le quiz et voir le site ↓</a>
     </div>
     <div id="mbq" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="avant-apres">
+  <div class="ll-head">
+    <div class="section-tag" data-i18n="aa-tag">Ce que ça change</div>
+    <h2 class="ll-title" data-i18n="aa-title">Google vous fait trouver. <em>Votre site donne envie de venir.</em></h2>
+    <p class="ll-sub" data-i18n="aa-sub">Votre fiche Google reste indispensable. Le site prend le relais au moment où le client hésite encore.</p>
+  </div>
+  <div class="ll-case-name">Kämo Coffee &amp; Brunch <span>· Bruxelles</span></div>
+  <div class="ll-board">
+    <div class="ll-col ll-left">
+      <div class="ll-label" data-i18n="aa-left">Fiche Google seule</div>
+      <img class="ll-shot ll-gshot" src="img/avant-apres/kamo-google.jpg" alt="Vraie fiche Google de Kämo : le lien site web renvoie vers Instagram" width="560" height="942" loading="lazy">
+      <p class="ll-q-title" data-i18n="aa-qtitle">Le client se demande encore :</p>
+      <ul class="ll-q">
+        <li data-i18n="aa-q1">« Qu'est-ce qu'on y mange ? »</li>
+        <li data-i18n="aa-q2">« Combien ça coûte ? »</li>
+        <li data-i18n="aa-q3">« C'est quel genre d'endroit ? »</li>
+      </ul>
+    </div>
+    <div class="ll-col ll-mid">
+      <div class="ll-label ll-gold" data-i18n="aa-mid">Fiche Google + site (maquette)</div>
+      <img class="ll-shot ll-phone" src="img/avant-apres/kamo-site.jpg" alt="Maquette du site de Kämo sur téléphone" width="540" height="1080" loading="lazy">
+    </div>
+    <ol class="ll-col ll-points">
+      <li><strong data-i18n="aa-p1t">Votre image, vos couleurs</strong><span data-i18n="aa-p1">On sent l'ambiance avant même de pousser la porte.</span></li>
+      <li><strong data-i18n="aa-p2t">Menu et prix à jour</strong><span data-i18n="aa-p2">Votre vraie carte, pas une photo prise il y a deux ans.</span></li>
+      <li><strong data-i18n="aa-p3t">Venir en 1 clic</strong><span data-i18n="aa-p3">Itinéraire, horaires et contact toujours sous la main.</span></li>
+    </ol>
+  </div>
+  <div class="ll-mini">
+    <div class="ll-case-name">Gonza'z <span>· Gand</span></div>
+    <div class="ll-mini-row">
+      <figure><figcaption class="ll-label" data-i18n="aa-left">Fiche Google seule</figcaption><img class="ll-shot" src="img/avant-apres/gonzaz-google.jpg" alt="Vraie fiche Google de Gonza'z, sans site web" width="420" height="707" loading="lazy"></figure>
+      <figure><figcaption class="ll-label ll-gold" data-i18n="aa-mid">Fiche Google + site (maquette)</figcaption><img class="ll-shot" src="img/avant-apres/gonzaz-site.jpg" alt="Maquette du site de Gonza'z sur téléphone" width="420" height="700" loading="lazy"></figure>
+      <p class="ll-mini-text" data-i18n="aa-gonzaz">Aucun site sur sa fiche Google. La maquette ajoute la carte, les événements et le contact, en anglais pour les touristes.</p>
+    </div>
+  </div>
+  <div class="ll-foot">
+    <p data-i18n="aa-note">Vraies fiches Google. Les sites sont des maquettes que nous leur proposons.</p>
+    <a href="#quiz" class="btn btn-primary" data-i18n="aa-cta">Voir ce que ça donnerait pour moi</a>
   </div>
 </section>
 
@@ -123,6 +166,23 @@
   </div>
 </section>
 
+<section id="apropos">
+  <div class="section-header">
+    <div>
+      <div class="section-tag" data-i18n="about-tag">À propos</div>
+      <h2 class="section-title" data-i18n="about-title">Qui est derrière<br><em style="color:var(--or);font-style:italic;">MBCraft ?</em></h2>
+    </div>
+  </div>
+  <div class="about-layout">
+  <img class="about-photo" src="img/marouan.jpg" alt="Marouan, fondateur de MBCraft Studio" width="900" height="985" loading="lazy">
+  <div class="about-text">
+    <p data-i18n="about-p1">Je m'appelle Marouan, informaticien basé à Bruxelles et diplômé en développement web.</p>
+    <p data-i18n="about-p2">Autour de moi, beaucoup de commerçants n'avaient pas de vrai site, ou un site qui ne leur ressemblait pas. J'ai commencé par les aider, puis je me suis lancé en freelance.</p>
+    <a class="aa-link" href="histoire.html" data-i18n="about-more">Lire mon histoire →</a>
+  </div>
+  </div>
+</section>
+
 <section id="portfolio">
   <div class="section-header">
     <div>
@@ -139,6 +199,14 @@
     <a class="portfolio-item" href="demos/gymmaster/index.html" target="_blank" rel="noopener">
       <img src="img/projet-gymmaster.jpg" alt="GymMaster — application web de salle de sport" class="portfolio-img" style="object-position:center top" loading="lazy">
       <div class="portfolio-overlay"><div class="portfolio-type" data-i18n="pf5-type">Application web · Réservations &amp; panel admin</div><div class="portfolio-name">GymMaster</div></div>
+    </a>
+    <a class="portfolio-item" href="demos/kamo/index.html" target="_blank" rel="noopener">
+      <img src="img/projet-kamo.jpg" alt="Kämo Coffee &amp; Brunch, site vitrine" class="portfolio-img" style="object-position:center" loading="lazy">
+      <div class="portfolio-overlay"><div class="portfolio-type" data-i18n="pf6-type">Coffee &amp; brunch · Site vitrine</div><div class="portfolio-name">Kämo Coffee &amp; Brunch</div></div>
+    </a>
+    <a class="portfolio-item" href="demos/gonzaz/index.html" target="_blank" rel="noopener">
+      <img src="img/projet-gonzaz.jpg" alt="Gonza'z, bar à cocktails, café et tapas à Gand" class="portfolio-img" style="object-position:center" loading="lazy">
+      <div class="portfolio-overlay"><div class="portfolio-type" data-i18n="pf7-type">Bar latino · Site vitrine</div><div class="portfolio-name">Gonza'z</div></div>
     </a>
   </div>
 </section>
@@ -194,6 +262,29 @@
       <div class="service-card" style="padding:36px 30px;"><h3 class="service-name" style="font-size:1.1rem;" data-i18n="p6-name">Maintenance</h3><p class="service-desc" data-i18n="p6-desc">30 jours de support inclus après la mise en ligne, puis maintenance en option : mises à jour, corrections, petites modifications.</p></div>
     </div>
   </div>
+</section>
+
+<section id="avis">
+  <div class="section-header">
+    <div>
+      <div class="section-tag" data-i18n="avis-tag">Avis Google</div>
+      <h2 class="section-title" data-i18n="avis-title">Ce qu'en disent<br><em style="color:var(--or);font-style:italic;">nos clients</em></h2>
+    </div>
+    <p class="section-sub" data-i18n="avis-sub">Note de 5/5 sur Google.</p>
+  </div>
+  <div class="avis-grid">
+    <figure class="avis-card">
+      <div class="avis-stars" aria-label="5 sur 5">★★★★★</div>
+      <blockquote>« Ils m’ont soutenue dans le développement de mon site. Ravie d’avoir été en contact avec eux … »</blockquote>
+      <figcaption>you · <span data-i18n="avis-src">avis Google</span></figcaption>
+    </figure>
+    <figure class="avis-card">
+      <div class="avis-stars" aria-label="5 sur 5">★★★★★</div>
+      <blockquote>« je recommande !!!!!! »</blockquote>
+      <figcaption>Imane im · <span data-i18n="avis-src">avis Google</span></figcaption>
+    </figure>
+  </div>
+  <a class="review-btn avis-btn" href="https://g.page/r/CYML1tygZp8TEBM/review" target="_blank" rel="noopener"><span class="review-stars" aria-hidden="true">★★★★★</span> <span data-i18n="review-btn">Laisser un avis Google</span></a>
 </section>
 
 <section id="contact">
@@ -266,11 +357,12 @@
 </section>
 
 <footer>
-  <p data-i18n="footer-copy">© 2025 MBCraft — Création de sites web sur-mesure</p>
+  <p data-i18n="footer-copy">© 2026 MBCraft — Création de sites web sur-mesure</p>
   <div class="footer-social"><a href="https://www.instagram.com/mbcraft_studio/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@mbcraft_studio" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.3 2.8 2.2 4.6 5 4.8"/></svg></a><a href="https://www.facebook.com/profile.php?id=61596680037982" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v3.5H8V21h3.5v-7.5h3L15 10h-3.5V7.8c0-.6.5-1.1 1.1-1.1H15z"/></svg></a><a href="https://wa.me/32495941706" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c0 3.3 2.9 6.4 6.3 6.4l1.1-1.4-1.9-1-1 .9c-1.1-.4-2.2-1.5-2.6-2.6l.9-1-1-1.9z"/></svg></a></div>
   <div class="footer-links">
     <a href="creation-site-web-bruxelles.html">Création site web Bruxelles</a>
     <a href="site-web-restaurant-bruxelles.html">Site web restaurant</a>
+    <a href="histoire.html" data-i18n="nav-story">Histoire</a>
     <a href="https://g.page/r/CYML1tygZp8TEBM/review" target="_blank" rel="noopener" data-i18n="review-footer">Laisser un avis</a>
     <a href="mentions-legales.html" data-i18n="footer-legal">Mentions légales</a>
     <a href="politique-confidentialite.html" data-i18n="footer-privacy">Politique de confidentialité</a>
@@ -283,6 +375,6 @@
 <script src="script.js?v=30"></script>
 <script src="quiz.js?v=4"></script>
 <script src="cinematic.js?v=11"></script>
-<script data-goatcounter="https://mbcraft.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://mbcraft.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
