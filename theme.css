@@ -119,9 +119,11 @@ html.t1 #portfolio .portfolio-type { color: #c9a84c !important; }
 .aa-link { display: inline-block; margin-top: 20px; color: #c9a84c; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; border-bottom: 1px solid rgba(201,168,76,.5); padding-bottom: 2px; }
 .aa-link:hover { border-bottom-color: #c9a84c; }
 #apropos .aa-link { color: #a8832a; border-bottom-color: rgba(168,131,42,.5); }
-#apropos .about-layout { display: grid; grid-template-columns: 260px 1fr; gap: 50px; align-items: center; }
-#apropos .about-photo { display: block; width: 100%; height: auto; border: 1px solid #c9a84c; box-shadow: 0 0 0 6px rgba(201,168,76,.08); }
-@media (max-width: 900px) { #apropos .about-layout { grid-template-columns: 1fr; gap: 28px; } #apropos .about-photo { max-width: 220px; } }
+#apropos .about-layout { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 70px; align-items: center; }
+#apropos .about-facts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+#apropos .about-facts li { background: #1f2329; color: #f5f0e8; border: 1px solid rgba(201,168,76,.25); padding: 20px 22px; font-size: .98rem; line-height: 1.5; }
+#apropos .about-facts strong { display: block; color: #c9a84c; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 500; margin-bottom: 6px; }
+@media (max-width: 900px) { #apropos .about-layout { grid-template-columns: 1fr; gap: 28px; } #apropos .about-facts { grid-template-columns: 1fr; } }
 
 /* Ce que ça change : Kämo (vraie fiche Google + maquette) */
 #avant-apres { padding: 100px 60px; }

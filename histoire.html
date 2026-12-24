@@ -15,15 +15,14 @@
 <meta property="og:locale" content="fr_BE">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=30">
-<link rel="stylesheet" href="theme.css?v=15">
+<link rel="stylesheet" href="theme.css?v=16">
 <style>
   #hero { min-height: 70vh; padding-top: 140px; padding-bottom: 80px; }
   .breadcrumb { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(245,240,232,.55); margin-bottom: 26px; }
   .breadcrumb a { color: #c9a84c; text-decoration: none; }
-  .st-wrap { max-width: 760px; }
-  .st-layout { display: grid; grid-template-columns: 340px 1fr; gap: 60px; align-items: start; margin-bottom: 40px; }
-  .st-photo { margin: 0; position: sticky; top: 110px; }
-  .st-photo img { display: block; width: 100%; height: auto; border: 1px solid #c9a84c; box-shadow: 0 0 0 6px rgba(201,168,76,.08), 0 20px 50px rgba(0,0,0,.15); }
+  .st-wrap { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 80px; align-items: start; }
+  .st-side { position: sticky; top: 110px; }
+  .st-side .st-block { margin-bottom: 0; }
   .st-block { margin-bottom: 60px; }
   .st-block h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.6rem, 3vw, 2.2rem); color: var(--ink); margin: 0 0 18px; }
   .st-block p { font-size: 1.05rem; line-height: 1.85; color: var(--ink2); margin: 0 0 16px; }
@@ -38,8 +37,8 @@
   @media (max-width: 900px) {
     #hero { min-height: auto; padding-bottom: 60px !important; }
     .st-facts { grid-template-columns: 1fr; }
-    .st-layout { grid-template-columns: 1fr; gap: 36px; }
-    .st-photo { position: static; max-width: 300px; }
+    .st-wrap { grid-template-columns: 1fr; gap: 0; }
+    .st-side { position: static; margin-bottom: 50px; }
     .bx-cta { padding: 32px 20px; }
   }
 </style>
@@ -78,9 +77,8 @@
 </section>
 
 <section id="apropos">
-  <div class="st-layout">
-  <figure class="st-photo"><img src="img/marouan.jpg" alt="Marouan, fondateur de MBCraft Studio" width="900" height="985"></figure>
   <div class="st-wrap">
+  <div class="st-main">
     <div class="st-block">
       <h2>Comment tout a commencé</h2>
       <p>Dans mon entourage, beaucoup de gens ont un commerce. Et beaucoup d'entre eux n'avaient pas de site web professionnel : parfois une page Instagram, parfois rien du tout.</p>
@@ -91,6 +89,8 @@
       <p>J'ai fait mes études dans le développement web, et j'aime toujours autant ce métier. Je suis quelqu'un de créatif : partir d'une page blanche et arriver à un site qui ressemble vraiment au commerce, c'est ce qui me plaît le plus.</p>
       <p>C'est aussi un métier qui se fait à distance : nous pouvons avancer ensemble par téléphone, WhatsApp ou e-mail.</p>
     </div>
+  </div>
+  <aside class="st-side">
     <div class="st-block">
       <h2>En pratique</h2>
       <ul class="st-facts">
@@ -100,7 +100,7 @@
         <li><strong>Réponse</strong>Sous 24 h, par e-mail, téléphone ou WhatsApp</li>
       </ul>
     </div>
-  </div>
+  </aside>
   </div>
 
   <div class="bx-cta">
@@ -129,7 +129,7 @@
   </div>
 </footer>
 
-<script src="script.js?v=34"></script>
+<script src="script.js?v=35"></script>
 <script data-goatcounter="https://mbcraft.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
