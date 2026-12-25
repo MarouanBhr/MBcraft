@@ -2,7 +2,7 @@
 Theme Name: Dolce Pizz'
 Author: MBCraft
 Description: Thème du site Dolce Pizz'.
-Version: 1.5
+Version: 1.6
 Text Domain: dolcepizz
 */
 
@@ -165,8 +165,8 @@ footer .bas{border-top:1px solid #333;margin-top:40px;padding-top:20px;font-size
   .cartes,.ingredients{grid-template-columns:1fr}
   .signatures,.menu,.duo{padding:56px 0}
   .entete-prix span,.ligne .prix{width:66px}
-  .appel{display:block;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--rouge);color:var(--blanc);text-align:center;font-weight:700;padding:15px;text-decoration:none}
-  body{padding-bottom:52px}
+  .appel{display:flex;align-items:center;justify-content:center;position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;width:58px;height:58px;border-radius:50%;background:var(--rouge);color:var(--blanc)}
+  .appel svg{width:26px;height:26px;fill:currentColor}
 }
 
 /* barre d'administration WordPress */
