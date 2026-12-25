@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>O NET SOLUTIONS | Plomberie, chauffage, électricité à Bruxelles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#06121f;--cyan:#4dcfff;--blue:#0b5f97;--line:#06121f;--muted:#4a5868;--bg:#f3f6f9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:18px/1.55 "Outfit",system-ui,sans-serif;color:var(--ink);background:#fff}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.d{font-family:"Anton",Impact,sans-serif;font-weight:400;letter-spacing:.005em;line-height:1.02;margin:0}
+h2.d{font-size:clamp(2.6rem,6vw,4.4rem)}
+.btn{display:flex;align-items:center;justify-content:center;padding:20px 26px;font-weight:600;font-size:1.1rem}
+.btn-cyan{background:var(--cyan);color:var(--ink)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
+.phone{font-family:"Anton",sans-serif;font-size:2rem;letter-spacing:.01em;padding:16px 26px}
+
+.hero{position:relative;color:#fff;background:var(--ink);min-height:min(100vh,860px);display:flex;flex-direction:column}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,18,31,.94) 0%,rgba(6,18,31,.8) 45%,rgba(6,18,31,.15) 100%),linear-gradient(180deg,rgba(6,18,31,.5) 0%,transparent 25%)}
+@media (max-width:900px){.hero::after{background:linear-gradient(180deg,rgba(6,18,31,.45) 0%,rgba(6,18,31,.15) 25%,rgba(6,18,31,.9) 55%,var(--ink) 75%)}}
+.hero>*{position:relative;z-index:2}
+.hero>img{z-index:0}
+.hero::after{z-index:1}
+.nav{display:flex;align-items:center;justify-content:space-between;padding-top:30px;width:100%}
+.brand{font-family:"Anton",sans-serif;font-size:2.1rem;letter-spacing:.01em}
+.links{display:flex;gap:30px;font-size:1.05rem;font-weight:500}
+.hero-body{margin-top:auto;padding-bottom:56px;width:100%}
+.hero-body>*{max-width:760px}
+.kicker{color:var(--cyan);font-weight:600;font-size:1.05rem;margin:0 0 14px}
+.hero h1{font-size:clamp(3.4rem,8vw,6rem)}
+.hero p.lead{font-size:1.25rem;margin:24px 0 30px;max-width:600px;color:#e4edf6}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:640px}
+
+.score{background:var(--cyan)}
+.score .wrap{display:flex;align-items:center;gap:26px;padding-top:26px;padding-bottom:26px}
+.score .big{font-family:"Anton",sans-serif;font-size:7rem;line-height:.95}
+.score p{margin:0;font-weight:600;font-size:1.2rem;max-width:300px}
+.score .agr{margin-left:auto;display:grid;grid-template-columns:1fr 1fr;gap:6px 30px;font-weight:600;font-size:.95rem}
+
+section{padding:100px 0}
+
+.serv{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.serv h2{margin-bottom:34px}
+.serv .pic{width:100%;aspect-ratio:4/5;object-fit:cover;position:sticky;top:30px}
+.row{padding:24px 0;border-bottom:3px solid var(--line)}
+.row h3{font-size:2.6rem}
+.row .sub{margin:6px 0 0;font-size:1.1rem;color:var(--muted)}
+.row ul{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.row li{background:var(--bg);padding:6px 12px;font-size:.95rem;font-weight:500}
+.serv .btn{margin-top:30px}
+
+.boss{background:var(--ink);color:#dbe6f1}
+.boss .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.boss h2{color:#fff}
+.boss img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.boss p{font-size:1.2rem;margin:22px 0 0}
+.points{margin-top:30px;border-top:1px solid rgba(255,255,255,.2)}
+.points div{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.2);font-weight:600;color:#fff;font-size:1.1rem}
+.points div::before{content:"";display:inline-block;width:10px;height:10px;background:var(--cyan);margin-right:14px}
+
+.tarifs h2{max-width:700px}
+.tarifs .intro{color:var(--muted);font-size:1.15rem;margin:16px 0 40px}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);border-top:3px solid var(--line)}
+.price{padding:28px 28px 28px 0;border-bottom:3px solid var(--line)}
+.price+.price{padding-left:28px;border-left:1px solid #d5dde6}
+.price .lbl{font-weight:600}
+.price .amt{font-family:"Anton",sans-serif;font-size:3rem;line-height:1.1;margin:10px 0}
+.price p{margin:0;color:var(--muted);font-size:1rem}
+.tarifs .note{margin-top:26px;font-weight:600}
+
+.remote{background:var(--blue);color:#fff}
+.remote .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:end}
+.remote p{font-size:1.25rem;margin:22px 0 0;color:#e3eef8}
+.remote .amt{display:flex;align-items:baseline;gap:16px}
+.remote .amt b{font-family:"Anton",sans-serif;font-weight:400;font-size:7rem;line-height:1}
+.remote .amt span{font-size:1.4rem;font-weight:600}
+.remote .btn{margin-top:22px}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.split .txt{color:var(--muted);font-size:1.15rem;margin:16px 0 0}
+.zones{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.zones span{border:2px solid var(--line);padding:6px 14px;font-weight:600;font-size:.98rem}
+.direct{margin-top:40px}
+.direct a{display:block;font-family:"Anton",sans-serif;font-size:2.4rem;line-height:1.2}
+.direct a.mail{font-family:"Outfit",sans-serif;font-weight:600;font-size:1.15rem}
+form{background:var(--bg);padding:36px}
+form h3{font-size:2.4rem;margin-bottom:10px}
+label{display:block;font-weight:600;margin:18px 0 6px;font-size:1rem}
+input,textarea{width:100%;padding:15px;border:2px solid #c9d3de;background:#fff;font:inherit;border-radius:0}
+input:focus,textarea:focus{outline:none;border-color:var(--ink)}
+textarea{min-height:130px;resize:vertical}
+form .btn{width:100%;margin-top:24px;border:0;cursor:pointer;font-family:inherit}
+
+footer{background:var(--ink);color:#9fb2c6;padding:50px 0 110px;font-size:1rem}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer .brand{color:#fff;display:block;margin-bottom:8px}
+
+.demo{background:#fff;color:#06121f;text-align:center;font-size:.95rem;font-weight:500;padding:10px 16px}
+.callbar{display:none}
+
+@media (max-width:900px){
+  body{font-size:17px}
+  .wrap{padding:0 22px}
+  .links{display:none}
+  .nav{padding-top:22px}
+  .brand{font-size:1.8rem}
+  .hero{min-height:92vh}
+  .hero-body{padding-bottom:36px}
+  .cta{grid-template-columns:1fr}
+  .score .wrap{flex-wrap:wrap;gap:18px}
+  .score .big{font-size:6rem}
+  .score .agr{margin-left:0;grid-template-columns:1fr;border-top:2px solid var(--ink);padding-top:16px;width:100%}
+  section{padding:70px 0}
+  .serv,.boss .wrap,.remote .wrap,.split{grid-template-columns:1fr;gap:36px}
+  .serv .pic{position:static;aspect-ratio:4/3;margin:0 -22px;width:calc(100% + 44px);max-width:none}
+  .row h3{font-size:2.3rem}
+  .prices{grid-template-columns:1fr}
+  .price,.price+.price{padding:24px 0;border-left:0}
+  .remote .amt b{font-size:6rem}
+  form{padding:26px 22px;margin:0 -22px}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30}
+  .callbar .btn{padding:18px}
+}
+</style>
+</head>
+<body>
+<div class="demo">Proposition de site pour O NET Solutions, par MBCraft</div>
+
+<header class="hero">
+  <img src="img/chaudiere-ballon.webp" alt="Chaudière et ballon installés par O NET SOLUTIONS">
+  <div class="wrap nav">
+    <a class="brand" href="#">O NET</a>
+    <nav class="links"><a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#patron">À propos</a><a href="#contact">Contact</a></nav>
+  </div>
+  <div class="wrap hero-body">
+    <p class="kicker">Plomberie • Chauffage • Électricité</p>
+    <h1 class="d">Le patron présent sur le terrain</h1>
+    <p class="lead">Un seul interlocuteur, du diagnostic jusqu’à la réalisation, pour faciliter la communication et assurer un travail suivi.</p>
+    <div class="cta">
+      <a class="btn btn-cyan phone" href="tel:+32484152771">0484 152 771</a>
+      <a class="btn btn-ghost" href="#contact">Obtenir un devis gratuit</a>
+    </div>
+  </div>
+</header>
+
+<div class="score"><div class="wrap">
+  <div class="big">5,0</div>
+  <p>/5 sur Google – 153 avis</p>
+  <div class="agr">
+    <span>Technicien chaudière PEB agréé GI</span>
+    <span>Technicien agréé gaz-mazout</span>
+    <span>Liste officielle de Bruxelles Environnement</span>
+    <span>Maintenance rapide et fiable 24/7</span>
+  </div>
+</div></div>
+
+<section id="services"><div class="wrap serv">
+  <img class="pic" src="img/entretien-chaudiere.webp" alt="Entretien de chaudière">
+  <div>
+    <h2 class="d">Plomberie, chauffage, électricité</h2>
+    <div class="row">
+      <h3 class="d">Chauffagiste</h3>
+      <p class="sub">Technicien agréé gaz-mazout • Toutes marques</p>
+      <ul><li>Entretien de chaudière</li><li>Dépannage toutes marques</li><li>Remplacement de chaudière</li><li>Désembouage du chauffage</li></ul>
+    </div>
+    <div class="row">
+      <h3 class="d">Plombier</h3>
+      <p class="sub">Dépannage • Réparation • Débouchage • Installation</p>
+      <ul><li>Fuites</li><li>WC</li><li>Robinetterie</li><li>Débouchage</li><li>Chauffe-eau &amp; ballons</li><li>Détection de fuite</li></ul>
+    </div>
+    <div class="row">
+      <h3 class="d">Électricien</h3>
+      <p class="sub">Dépannage • Modification • Mise en conformité</p>
+      <ul><li>Dépannage électrique</li><li>Tableaux électriques</li><li>Prises &amp; éclairage</li><li>Mise en conformité</li></ul>
+    </div>
+    <a class="btn btn-dark" href="#contact">Obtenir un devis gratuit</a>
+  </div>
+</div></section>
+
+<section class="boss" id="patron"><div class="wrap">
+  <img src="img/carte-electronique.webp" alt="Diagnostic d'une carte électronique de chaudière">
+  <div>
+    <h2 class="d">Chez O NET SOLUTIONS</h2>
+    <p>Le patron est directement impliqué dans les interventions et le suivi des travaux.</p>
+    <div class="points">
+      <div>Personnel qualifié</div><div>Devis gratuit</div><div>Flexibilité rapidité</div>
+      <div>Transparence</div><div>Votre conseiller</div><div>Suivi après chantier</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="tarifs" id="tarifs"><div class="wrap">
+  <h2 class="d">Des tarifs clairs, avant d’intervenir</h2>
+  <p class="intro">Chez O NET SOLUTIONS, nous privilégions la transparence.</p>
+  <div class="prices">
+    <div class="price"><div class="lbl">Déplacement Bruxelles</div><div class="amt">50 à 70 €</div><p>HTVA. Selon la zone, la distance et le temps de trajet.</p></div>
+    <div class="price"><div class="lbl">Diagnostic &amp; dépannage</div><div class="amt">150 à 220 €</div><p>HTVA, hors frais de déplacement. Selon la nature de la panne, la difficulté et le temps nécessaire.</p></div>
+    <div class="price"><div class="lbl">Heure supplémentaire en régie</div><div class="amt">95 € / h</div><p>HTVA. Facturée après information du client.</p></div>
+  </div>
+  <p class="note">Aucun supplément n’est engagé sans vous en informer au préalable.</p>
+</div></section>
+
+<section class="remote"><div class="wrap">
+  <div>
+    <h2 class="d">Assistance &amp; diagnostic à distance</h2>
+    <p>Envoyez vos photos ou vidéos sur WhatsApp et échangez avec un professionnel pour analyser votre problème et vous orienter vers la solution adaptée.</p>
+  </div>
+  <div>
+    <div class="amt"><b>59 €</b><span>30 min</span></div>
+    <a class="btn btn-white" href="https://wa.me/32484152771">Payer et réserver une assistance</a>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap split">
+  <div>
+    <h2 class="d">Zone d’intervention</h2>
+    <p class="txt">Bruxelles capital et sa périphérie :</p>
+    <div class="zones">
+      <span>Laeken</span><span>Jette</span><span>Schaerbeek</span><span>Evere</span><span>Koekelberg</span><span>Berchem-Sainte-Agathe</span><span>Neder-Over-Heembeek</span><span>Auderghem</span><span>Vilvoorde</span><span>Grimbergen</span><span>Wemmel</span><span>Meise</span>
+    </div>
+    <div class="direct">
+      <a href="tel:+32484152771">0484 152 771</a>
+      <a class="mail" href="mailto:onetsolutionsinfo@gmail.com">onetsolutionsinfo@gmail.com</a>
+    </div>
+  </div>
+  <form onsubmit="event.preventDefault()">
+    <h3 class="d">Obtenir un devis gratuit</h3>
+    <label>Nom Prénom *</label><input required>
+    <label>Email *</label><input type="email" required>
+    <label>Téléphone *</label><input type="tel" required>
+    <label>Details *</label><textarea required></textarea>
+    <button class="btn btn-dark" type="submit">Envoyer</button>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div><span class="brand">O NET SOLUTIONS</span>O NET SOLUTIONS SRL<br>TVA : BE 1002 709 982</div>
+  <div>0484 152 771<br>onetsolutionsinfo@gmail.com<br>Bruxelles capital et sa périphérie</div>
+</div></footer>
+
+<div class="callbar">
+  <a class="btn btn-cyan" href="tel:+32484152771">Appeler</a>
+  <a class="btn btn-dark" href="https://wa.me/32484152771">WhatsApp</a>
+</div>
+
+</body>
+</html>
