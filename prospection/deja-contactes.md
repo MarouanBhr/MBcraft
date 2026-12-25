@@ -5,3 +5,6 @@
 | Toilettage Hollywoof & Co | Rue Maurice Van Rolleghem 64b, 1090 Jette | 2026-12-26 | https://mbcraft.be/demos/p/hollywoof-co/ |
 | Nouvel'hair-coiff | Chaussée de Waterloo 282, 1060 Saint-Gilles | 2026-12-26 | https://mbcraft.be/demos/p/nouvel-hair-coiff/ |
 | Barber R.S | Chaussée de Haecht 614, 1030 Schaerbeek | 2026-12-26 | https://mbcraft.be/demos/p/barber-rs/ |
+| Razal Esthetic | Avenue Charles Quint 107, 1083 Ganshoren | 2026-12-26 | https://mbcraft.be/demos/p/razal-esthetic/ |
+| Alessandro Deep Hair | Rue du Trône 178, 1050 Ixelles | 2026-12-26 | https://mbcraft.be/demos/p/alessandro-deep-hair/ |
+| La Maison Du Barbier | Rue de Ribaucourt 177, 1080 Molenbeek-Saint-Jean | 2026-12-26 | https://mbcraft.be/demos/p/la-maison-du-barbier/ |
