@@ -1,0 +1,175 @@
+/*
+Theme Name: Dolce Pizz'
+Author: MBCraft
+Description: Thème du site Dolce Pizz'.
+Version: 1.5
+Text Domain: dolcepizz
+*/
+
+:root{
+  --noir:#141414;
+  --noir-2:#1f1f1f;
+  --blanc:#ffffff;
+  --fond:#f7f5f2;
+  --rouge:#d62828;
+  --rouge-fonce:#b31f1f;
+  --orange:#f28c00;
+  --gris:#5f5a55;
+  --trait:#e4dfd9;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--noir);background:var(--blanc);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:"Oswald",Impact,sans-serif;font-weight:600;line-height:1.15}
+h2{font-size:clamp(1.9rem,3.5vw,2.6rem);margin-bottom:28px}
+.btn{display:inline-block;background:var(--rouge);color:var(--blanc);text-decoration:none;font-weight:700;padding:13px 24px;border-radius:4px}
+.btn:hover{background:var(--rouge-fonce)}
+
+/* ---------- en-tête ---------- */
+.top{background:var(--noir);color:var(--blanc);position:sticky;top:0;z-index:20}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:78px}
+.top .logo img{height:64px;width:auto}
+.top nav{display:flex;gap:28px;font-weight:600}
+.top nav a{text-decoration:none;opacity:.9}
+.top nav a:hover{opacity:1;color:var(--orange)}
+@media (min-width:901px){.top nav .burger-seul{display:none}}
+.burger{display:none;width:44px;height:44px;padding:10px;background:none;border:0;color:inherit;cursor:pointer}
+.burger span{display:block;height:3px;border-radius:2px;background:currentColor;transition:transform .2s,opacity .2s}
+.burger span + span{margin-top:7px}
+.ouvert .burger span:nth-child(1){transform:translateY(10px) rotate(45deg)}
+.ouvert .burger span:nth-child(2){opacity:0}
+.ouvert .burger span:nth-child(3){transform:translateY(-10px) rotate(-45deg)}
+.bandes{display:flex;height:4px}
+.bandes span{flex:1}
+.bandes span:nth-child(1){background:var(--rouge)}
+.bandes span:nth-child(2){background:var(--orange)}
+.bandes span:nth-child(3){background:var(--blanc)}
+
+/* ---------- grande photo ---------- */
+.hero{background:var(--noir);color:var(--blanc)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:48px;align-items:center;padding:56px 0 64px}
+.hero .types{color:#cfcac4;font-size:1.05rem;margin-bottom:14px}
+.hero h1{font-size:clamp(2.4rem,5vw,3.8rem);margin-bottom:22px}
+.hero .modes{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.hero .modes span{border:1px solid #4a4a4a;padding:6px 12px;border-radius:4px;font-weight:600}
+.hero .modes .halal{border-color:var(--orange);color:var(--orange)}
+.hero .adresse{margin-top:18px;color:#cfcac4}
+.hero img{width:100%;border-radius:6px}
+/* encart menu etudiant */
+.pub-etudiant{display:flex;align-items:center;gap:14px;width:fit-content;max-width:100%;margin-top:22px;padding:10px 16px 10px 12px;border:1px dashed var(--orange);border-radius:6px;text-decoration:none;line-height:1.3;transition:background .2s}
+.pub-etudiant::before{content:"\1F393";font-size:1.7rem;line-height:1}
+.pub-etudiant::after{content:"\2193";color:var(--orange);font-size:1.4rem;font-weight:700;margin-left:6px;transition:transform .2s}
+.pub-etudiant b{display:block;color:var(--orange)}
+.pub-etudiant span span{display:block;font-size:.93rem}
+.pub-etudiant:hover{background:rgba(255,255,255,.08)}
+.pub-etudiant:hover::after{transform:translateY(4px)}
+#menu-etudiant{scroll-margin-top:120px}
+@media (max-width:900px){#menu-etudiant{scroll-margin-top:90px}#menu-etudiant img{height:220px;object-fit:cover;object-position:center 80%}}
+
+/* ---------- signatures ---------- */
+.signatures{padding:80px 0;background:var(--fond)}
+.cartes{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.carte{background:var(--blanc);border:1px solid var(--trait);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.carte img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.carte .txt{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.carte h3{font-size:1.35rem;margin-bottom:6px}
+.carte p{color:var(--gris);flex:1}
+.tailles{display:flex;gap:18px;margin-top:14px;font-weight:700}
+.tailles b{color:var(--rouge)}
+
+/* ---------- la carte (onglets) ---------- */
+.menu{padding:80px 0}
+.onglets{display:flex;flex-wrap:wrap;gap:6px 26px;border-bottom:1px solid var(--trait);margin-bottom:36px}
+.onglets button{background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;padding:10px 0;font:600 1.02rem "Source Sans 3",sans-serif;color:var(--gris);cursor:pointer}
+.onglets button:hover{color:var(--noir)}
+.onglets button[aria-selected="true"]{color:var(--noir);border-bottom-color:var(--orange)}
+.panneau{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:start}
+.panneau[hidden]{display:none}
+.panneau > img{width:100%;border-radius:6px;position:sticky;top:110px}
+.panneau h3{font-size:1.6rem;margin-bottom:18px}
+.entete-prix{display:flex;justify-content:flex-end;gap:0;font-weight:700;color:var(--gris);font-size:.95rem;margin-bottom:6px}
+.entete-prix span{width:84px;text-align:right}
+.plat{padding:12px 0;border-bottom:1px solid var(--trait)}
+.plat:last-child{border-bottom:0}
+.ligne{display:flex;align-items:baseline;gap:12px}
+.ligne .nom{font-weight:700;font-size:1.08rem;flex:1}
+.ligne .prix{min-width:84px;text-align:right;font-weight:700;color:var(--rouge);white-space:nowrap}
+.plat p{color:var(--gris);font-size:.97rem;margin-top:2px}
+.vege{color:#3d8b37;font-weight:600;font-size:.9rem;margin-left:6px}
+.nouveau{color:var(--orange);font-weight:700;font-size:.85rem;margin-left:8px}
+.bloc + .bloc{margin-top:44px}
+.etape{margin-bottom:26px}
+.etape h4{font-size:1.12rem;margin-bottom:10px}
+.etape h4 span{display:inline-block;width:28px;height:28px;line-height:28px;text-align:center;background:var(--rouge);color:var(--blanc);border-radius:50%;margin-right:8px;font-size:.95rem}
+.ingredients{display:grid;grid-template-columns:1fr 1fr;gap:4px 36px}
+.ingredients div{display:flex;justify-content:space-between;border-bottom:1px solid var(--trait);padding:5px 0}
+.ingredients div span:last-child{font-weight:700;color:var(--rouge)}
+.choix{display:flex;gap:16px;flex-wrap:wrap}
+.choix div{border:1px solid var(--trait);border-radius:6px;padding:12px 18px;min-width:150px}
+.choix div small{display:block;color:var(--gris)}
+.choix div b{display:block;font-size:1.4rem;color:var(--rouge)}
+.note{color:var(--gris);font-size:.95rem;margin-top:14px}
+
+/* ---------- photo + texte ---------- */
+.duo{padding:80px 0;background:var(--fond)}
+.duo .rang{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.duo .rang + .rang{margin-top:72px}
+.duo .rang:nth-child(even) img{order:2}
+.duo img{width:100%;border-radius:6px}
+.duo h2{margin-bottom:16px}
+.duo .offre{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--trait);font-weight:700}
+.duo .offre span:last-child{color:var(--rouge)}
+
+/* ---------- commander ---------- */
+.commander{background:var(--noir);color:var(--blanc);padding:72px 0;text-align:center}
+.commander h2{margin-bottom:12px}
+.commander .tel{font-family:"Oswald",sans-serif;font-size:clamp(2rem,5vw,3rem);color:var(--blanc);text-decoration:none;display:inline-block;margin:6px 0 14px}
+.commander .tel:hover{color:var(--orange)}
+.commander p{color:#cfcac4}
+
+/* ---------- pied de page ---------- */
+footer{background:var(--noir-2);color:#cfcac4;padding:56px 0 28px}
+footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+footer h3{color:var(--blanc);font-size:1.15rem;margin-bottom:12px}
+footer img{height:60px;width:auto;margin-bottom:10px}
+footer ul{list-style:none}
+footer li{margin-bottom:6px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--blanc)}
+footer .bas{border-top:1px solid #333;margin-top:40px;padding-top:20px;font-size:.9rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* ---------- bouton mobile ---------- */
+.appel{display:none}
+
+@media (max-width:900px){
+  .top nav{display:none}
+  .burger{display:block}
+  .top.ouvert nav{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;background:var(--noir);padding:6px 20px 14px;box-shadow:0 12px 20px rgba(0,0,0,.35)}
+  .top nav a{padding:14px 0;border-bottom:1px solid rgba(128,128,128,.35);font-size:1.1rem}
+  .top nav a:last-child{border-bottom:0}
+  .hero .wrap,.panneau,.duo .rang{grid-template-columns:1fr;gap:32px}
+  .hero img{order:-1}
+  .panneau > img{position:static;order:-1}
+  .duo .rang:nth-child(even) img{order:0}
+  .cartes{grid-template-columns:1fr 1fr}
+  footer .cols{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .top .wrap{height:66px}
+  .top .logo img{height:46px}
+  .top .btn{display:none}
+  .cartes,.ingredients{grid-template-columns:1fr}
+  .signatures,.menu,.duo{padding:56px 0}
+  .entete-prix span,.ligne .prix{width:66px}
+  .appel{display:block;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--rouge);color:var(--blanc);text-align:center;font-weight:700;padding:15px;text-decoration:none}
+  body{padding-bottom:52px}
+}
+
+/* barre d'administration WordPress */
+.admin-bar .top{top:32px}
+@media (max-width:782px){.admin-bar .top{top:46px}}
+@media (max-width:600px){.admin-bar .top{top:0}}
