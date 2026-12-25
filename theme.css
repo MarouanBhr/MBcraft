@@ -100,7 +100,7 @@ html.t1 #portfolio .portfolio-type { color: #c9a84c !important; }
 
 /* Avis clients (Google) */
 #avis { padding: 100px 60px; }
-#avis .avis-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 960px; }
+#avis .avis-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 1240px; }
 #avis .avis-card { margin: 0; background: #1f2329; border: 1px solid rgba(201,168,76,.2); padding: 34px 32px; }
 #avis .avis-stars { color: #c9a84c; letter-spacing: 3px; font-size: 1rem; margin-bottom: 16px; }
 #avis blockquote { margin: 0 0 20px; font-family: 'Playfair Display', serif; font-size: 1.2rem; line-height: 1.55; color: #f5f0e8; }
@@ -232,3 +232,21 @@ html[class*="t"] .more-wrap .btn-outline:hover { border-color: var(--acc) !impor
 /* Case nouveautés du formulaire */
 .form-optin { display: flex; gap: 12px; align-items: flex-start; margin: 4px 0 22px; font-size: .88rem; line-height: 1.55; color: rgba(245,240,232,.8); cursor: pointer; text-transform: none; letter-spacing: 0; }
 .form-optin input { flex: none; width: 18px; height: 18px; margin-top: 2px; accent-color: #c9a84c; cursor: pointer; }
+
+/* Portfolio : un projet par ligne sur téléphone */
+@media (max-width: 600px) {
+  .portfolio-grid { grid-template-columns: 1fr !important; gap: 14px; }
+  .portfolio-item { aspect-ratio: 16 / 10; height: auto !important; }
+}
+
+/* Avis : centrés ; sur téléphone, côte à côte en glissant */
+#avis .avis-grid { margin-left: auto; margin-right: auto; }
+#avis .avis-btn { display: flex; width: max-content; margin: 30px auto 0; }
+@media (max-width: 900px) {
+  #avis .avis-grid { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 20px 6px; margin: 0 -20px; scrollbar-width: none; }
+  #avis .avis-grid::-webkit-scrollbar { display: none; }
+  #avis .avis-card { flex: 0 0 72%; scroll-snap-align: center; padding: 22px 18px; }
+  #avis .avis-stars { font-size: .85rem; margin-bottom: 10px; }
+  #avis blockquote { font-size: .95rem; line-height: 1.5; margin-bottom: 14px; }
+  #avis figcaption { font-size: .68rem; }
+}
