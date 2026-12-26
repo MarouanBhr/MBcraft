@@ -11,4 +11,10 @@ Règle de Marouan, obligatoire pour chaque démo, nouvelle ou refaite.
 5. **Exemple à suivre :** `demos/kamo/` pour la clarté et l'organisation. Chaque commerce garde ses couleurs et ses photos.
 6. **Ne rien inventer :** si les prix ou l'histoire sont introuvables, garder la partie et écrire clairement que c'est à compléter par le commerce.
 
-Avant la mise en ligne : regarder la page entière en 390 px et en 1366 px, et tester tous les liens.
+7. **Le téléphone d'abord (très important) :** la plupart des gens regardent sur mobile. Créer la démo pour le téléphone en premier, puis l'adapter à l'ordinateur.
+
+Avant la mise en ligne, contrôler **deux fois** sur téléphone, puis une fois sur ordinateur (1366 px) :
+
+- **1er contrôle, tailles 360, 390 et 430 px :** rien ne dépasse ni n'est coupé, texte de 16 px minimum (15 px pour les petites mentions), photos nettes, boutons faciles à toucher (44 px de haut minimum), nom, photo et bouton principal visibles sans défiler.
+- **2e contrôle, après les corrections :** tout refaire depuis le début, regarder la page entière et toucher chaque lien et chaque bouton.
+- Refaire le 2e contrôle sur l'adresse en ligne.
