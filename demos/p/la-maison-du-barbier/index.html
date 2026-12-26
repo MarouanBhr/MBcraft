@@ -1,56 +1,19 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>La Maison Du Barbier, barbershop à Molenbeek</title>
-<style>
-@font-face{font-family:T;src:url(titre.woff2);font-display:swap}
-@font-face{font-family:B;src:url(texte.woff2);font-weight:200 900;font-display:swap}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font:17px/1.5 B,sans-serif;overflow-x:hidden}
-a{color:inherit}img{display:block;width:100%;object-fit:cover}ul{list-style:none}
-h1,h2,.d{font-family:T,serif;font-weight:400;line-height:1.05;text-wrap:balance}
-:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-:root{--n:#0c0f10;--o:#ffb51f;--v:#4b2a9b}
-body{background:var(--n);color:#fff;padding-bottom:84px}
-.hero{position:relative;height:calc(100svh - 84px);min-height:600px;max-height:820px;display:flex;flex-direction:column;justify-content:flex-end;padding:0 22px 26px;overflow:hidden}
-.hero img{position:absolute;inset:0;height:74%;object-position:30% 50%}
-.hero:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(#0c0f1000,var(--n) 52%)}
-.hero>*:not(img){position:relative;z-index:1}
-.lg{position:absolute!important;top:20px;left:22px;font:400 19px T}
-h1{font-size:clamp(47px,13.4vw,118px);line-height:1}
-.n{margin:16px 0 20px;font-weight:600}.n b{color:var(--o)}
-.btn{display:flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;background:var(--o);color:var(--n);font-weight:800;text-decoration:none;border-radius:4px}
-h2{font-size:clamp(40px,11vw,80px)}
-.p{padding:60px 22px 66px}
-.bd{margin-top:28px;border:2px solid var(--o);outline:2px solid var(--o);outline-offset:5px;padding:26px 20px}
-.bd li{display:flex;align-items:baseline;gap:10px;padding:13px 0;font-size:19px;font-weight:600}
-.bd li i{flex:1;border-bottom:2px dotted #ffffff44}.bd li b{font:400 31px T;color:var(--o);white-space:nowrap}
-.fp{margin:0 0 14px;background:var(--v);padding:24px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px}
-.fp strong{font:400 34px/1 T;display:block;margin-bottom:8px}.fp b{font:400 56px/1 T;color:var(--o);white-space:nowrap}
-.w{position:relative}.w img{height:430px;object-position:35% 50%}
-.w h2{position:absolute;left:22px;right:22px;bottom:26px;text-shadow:0 2px 22px #000}
-.b2{display:grid;grid-template-columns:1fr 1fr}.b2 img{height:270px}.b2 .tx{grid-column:1/-1;background:var(--o);color:var(--n);padding:44px 22px 48px}
-.nm{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:18px;font-weight:800;font-size:21px}
-.av{background:var(--v);padding:62px 22px 66px}.big{font-size:clamp(104px,32vw,220px);line-height:.9;color:var(--o)}
-.av blockquote{font-size:23px;line-height:1.3;font-weight:600;margin-top:28px;padding-top:24px;border-top:2px solid #ffffff40}.av cite{display:block;font-style:normal;font-size:15px;font-weight:500;margin-top:8px;color:#dcd0ff}
-.v img{height:300px}.v .tx{padding:40px 22px 46px}.v p{margin:18px 0 0;font-size:19px}.v p b{display:block;font:400 32px T;color:var(--o)}.v .btn{margin-top:28px}
-.ig{display:inline-block;margin-top:20px;font-weight:700;text-underline-offset:5px}
-footer{padding:20px 22px;font-size:13px;color:#aeb4b6;border-top:1px solid #ffffff1f}
-.bar{position:fixed;z-index:9;inset:auto 0 0;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:var(--n);display:grid;grid-template-columns:auto 1fr;gap:10px}.bar .s{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff;padding:0 22px}
-@media(min-width:820px){body{padding:0}.bar{display:none}.hero{height:94vh;max-height:none;padding:0 70px 70px;align-items:flex-start}.hero img{height:100%;width:62%;left:auto;right:0}.hero:after{inset:0;background:linear-gradient(90deg,var(--n) 40%,#0c0f1000 70%)}.lg{left:70px;top:34px;font-size:26px}h1{max-width:6.2em;font-size:92px}
-.p{display:grid;grid-template-columns:1fr 1.5fr;gap:70px;padding:110px 70px}.bd{margin:0;padding:36px 34px}.w img{height:680px;object-position:50% 40%}.w h2{left:70px;bottom:60px;font-size:96px}
-.b2{grid-template-columns:1fr 1fr 1fr}.b2 img{height:560px}.b2 .tx{grid-column:auto;display:flex;flex-direction:column;justify-content:center;padding:44px}.b2 h2{font-size:56px}
-.av{padding:100px 70px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:50px;align-items:end}.v{display:grid;grid-template-columns:1.3fr 1fr}.v img{height:100%}.v .tx{padding:80px 70px}.v .btn{display:inline-flex;margin-right:24px}}
-</style></head><body>
-<header class="hero"><img src="tondeuse.jpg" alt="Un barbier trace un contour à la tondeuse dorée"><span class="lg">La Maison Du Barbier</span><h1>Messieurs, soyez les bienvenus</h1><p class="n"><b>4,9 sur 5</b>, 69 avis Planity</p><a class="btn" href="https://www.planity.com/fr-BE/la-maison-du-barbier-1080-molenbeek-saint-jean">Prendre rendez-vous</a></header>
-<section class="p"><h2>Tarifs</h2><div class="bd"><div class="fp"><div><strong>Full Pack</strong>Coupe, barbe, soin visage</div><b>45 €</b></div><ul><li>Coupe + barbe<i></i><b>25 €</b></li><li>Coupe dégradé<i></i><b>20 €</b></li><li>Barbe<i></i><b>15 €</b></li><li>Coupe enfant<i></i><b>15 €</b></li><li>Soin visage<i></i><b>25 €</b></li></ul></div></section>
-<section class="w"><img src="soin.jpg" alt="Soin du visage à la vapeur" loading="lazy"><h2>Laissez-vous tenter par un soin du visage</h2></section>
-<section class="b2"><img src="rasoir.jpg" alt="Tracé de barbe au rasoir" loading="lazy"><img src="baskets.jpg" alt="Le mur de briques et sa collection de baskets" loading="lazy"><div class="tx"><h2>Une barbe lisse et toute douce</h2><p class="nm"><span>Kams</span><span>Ayoub</span><span>Zaid</span></p></div></section>
-<section class="av"><div><p class="d big">4,9</p><p>69 clients ont donné leur avis sur Planity</p></div><blockquote>« On y bénéficie d'une coupe de qualité et même d'un petit café ! »<cite>Nick, avis Google</cite></blockquote><blockquote>« Toujours pris à l'heure, très satisfait de la coiffure. »<cite>BruxellesVision, avis Google</cite></blockquote></section>
-<section class="v"><img src="vitrine.jpg" alt="La devanture de La Maison Du Barbier" loading="lazy"><div class="tx"><h2>Rue de Ribaucourt 177</h2><p>1080 Molenbeek-Saint-Jean</p><p><b>11:00 - 20:00</b>Mardi au dimanche, fermé le lundi</p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=La+Maison+Du+Barbier%2C+Rue+de+Ribaucourt+177%2C+1080+Molenbeek">Itinéraire</a><a class="ig" href="https://www.instagram.com/lamaisondubarbier_bx/">@lamaisondubarbier_bx</a></div></section>
-<footer>Proposition de site par MBCraft, <a href="https://mbcraft.be">mbcraft.be</a></footer>
-<nav class="bar" aria-label="Contact rapide"><a class="btn s" href="https://wa.me/32475308185">WhatsApp</a><a class="btn" href="https://www.planity.com/fr-BE/la-maison-du-barbier-1080-molenbeek-saint-jean">Réserver</a></nav>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>La Maison Du Barbier, barbershop à Molenbeek</title><link rel="stylesheet" href="style.css?v=3"></head><body>
+<header><div class="w"><a class="logo" href="#accueil">La Maison Du Barbier</a><nav aria-label="Menu"><a href="#accueil">Accueil</a><a href="#tarifs">Tarifs</a><a href="#histoire">Histoire</a><a href="#contact">Contact</a></nav></div></header>
+<main><section id="accueil" class="z"><div class="w hero"><div><h1>Messieurs, soyez les bienvenus</h1><p>Coupe, barbe et soin du visage à Molenbeek.</p><div class="bt"><a class="b" href="https://www.planity.com/fr-BE/la-maison-du-barbier-1080-molenbeek-saint-jean">Prendre rendez-vous</a><a class="b o" href="#tarifs">Voir les tarifs</a></div></div><div class="im"><img src="vitrine.jpg?v=3" alt="La devanture de La Maison Du Barbier"></div></div>
+<div class="w"><div class="f"><div><b>4,9 / 5</b><span>sur Planity, 69 avis</span></div><div><b>4,5 / 5</b><span>sur Google, 53 avis</span></div><div><b>6 jours sur 7</b><span>fermé le lundi</span></div></div></div></section>
+<section><div class="w"><h2>Au salon</h2><p class="i">La coupe, le contour et le soin.</p><div class="g"><img src="tondeuse.jpg?v=3" alt="Contour à la tondeuse dorée" loading="lazy"><img src="soin.jpg?v=3" alt="Soin du visage à la vapeur" loading="lazy"><img src="rasoir.jpg?v=3" alt="Tracé de barbe au rasoir" loading="lazy"></div></div></section>
+<section id="tarifs" class="p"><div class="w"><h2>Tarifs</h2><p class="i">La durée est indiquée pour chaque prestation.</p><div class="fp"><div><h3>Full Pack</h3>Coupe, barbe et soin visage, 1h</div><b>45 €</b></div><div class="l"><ul><li><span>Coupe et barbe<small>45 min</small></span><b>25 €</b></li><li><span>Coupe dégradé<small>30 min</small></span><b>20 €</b></li><li><span>Barbe<small>30 min</small></span><b>15 €</b></li></ul><ul><li><span>Coupe enfant<small>30 min</small></span><b>15 €</b></li><li><span>Soin visage<small>20 min</small></span><b>25 €</b></li></ul></div><a class="b" href="https://www.planity.com/fr-BE/la-maison-du-barbier-1080-molenbeek-saint-jean">Réserver</a></div></section>
+<section id="histoire"><div class="w two"><img src="baskets.jpg?v=3" alt="Le mur de briques et sa collection de baskets" loading="lazy"><div class="tx"><h2>Histoire</h2><p class="i">Kams, Ayoub et Zaid vous reçoivent rue de Ribaucourt, entre les murs de briques et la collection de baskets. Vous pouvez venir sans rendez-vous, mais réserver évite l'attente.</p><p class="say">Des barbiers qualifiés, aimables et à l'écoute.</p><div class="n"><h3>Votre histoire ici</h3><p>L'ouverture du salon, l'équipe, les baskets : quelques phrases de vous prendront place ici.</p></div></div></div></section>
+<section class="p"><div class="w"><h2>Ce que disent les clients</h2><p class="i">4,5 sur 5 sur Google, 53 avis.</p><div class="q"><blockquote>« On y bénéficie d'une coupe de qualité et même d'un petit café ! »<cite>Nick, avis Google</cite></blockquote><blockquote>« Toujours pris à l'heure, très satisfait de la coiffure. »<cite>BruxellesVision, avis Google</cite></blockquote></div></div></section>
+
+<section id="contact"><div class="w"><h2>Contact</h2><p class="i">Réservez en ligne ou appelez le salon.</p><div class="c"><div><h3>Téléphone</h3><a class="big" href="tel:+32475308185">0475 30 81 85</a></div><div><h3>WhatsApp</h3><p>Une question ? Écrivez au salon.</p><a class="b o" href="https://wa.me/32475308185">Écrire sur WhatsApp</a></div><div><h3>Adresse</h3><p>Rue de Ribaucourt 177<br>1080 Molenbeek-Saint-Jean</p><a class="b o" href="https://www.google.com/maps/search/?api=1&amp;query=La+Maison+Du+Barbier%2C+Rue+de+Ribaucourt+177%2C+1080+Molenbeek">Itinéraire</a></div><div><h3>Horaires</h3><p class="h"><span>Mardi au dimanche</span><span>11h à 20h</span></p><p class="h"><span>Lundi</span><span>Fermé</span></p></div></div></div></section></main>
+<footer><div class="w"><p><strong>La Maison Du Barbier</strong>Barbershop à Molenbeek · <a href="https://www.instagram.com/lamaisondubarbier_bx/">Instagram</a></p><small>Proposition de site par MBCraft, <a href="https://mbcraft.be">mbcraft.be</a></small></div></footer>
+<script>
+const L=[...document.querySelectorAll('nav a')],S=L.map(a=>document.querySelector(a.hash));
+function m(){let k=0;S.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.35)k=i});if(innerHeight+scrollY>=document.body.scrollHeight-4)k=3;L.forEach((a,i)=>i==k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}
+addEventListener('scroll',m,{passive:true});m()
+</script>
 </body></html>

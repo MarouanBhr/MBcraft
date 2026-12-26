@@ -1,53 +1,19 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Barber R.S, barbier à Schaerbeek</title>
-<style>
-@font-face{font-family:T;src:url(titre.woff2);font-display:swap}
-@font-face{font-family:B;src:url(texte.woff2);font-weight:200 900;font-display:swap}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font:17px/1.5 B,sans-serif;overflow-x:hidden}
-a{color:inherit}img{display:block;width:100%;object-fit:cover}ul{list-style:none}
-h1,h2,.d{font-family:T,serif;font-weight:400;line-height:1.05;text-wrap:balance}
-:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-:root{--b:#22303f;--w:#c08a55;--r:#d5322b;--g:#f3f1ec}
-body{background:var(--g);color:var(--b);padding-bottom:78px}
-.pole{height:18px;background:repeating-linear-gradient(115deg,#fff 0 22px,var(--r) 22px 44px,#fff 44px 66px,#2456b8 66px 88px);background-size:97px 100%;animation:p 5s linear infinite}
-@keyframes p{to{background-position:97px 0}}
-.hero{background:var(--b);color:#fff}
-.hero img{height:43svh;min-height:310px;max-height:440px;object-position:72% 50%}
-.hero .t{padding:26px 20px 34px}
-h1{font-size:clamp(56px,16.6vw,150px);line-height:.92;letter-spacing:-.01em}
-.n{margin:16px 0 20px;font-size:18px;font-weight:650}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;background:var(--r);color:#fff;font-weight:750;text-decoration:none;border-radius:10px;white-space:nowrap}
-h2{font-size:clamp(38px,10.6vw,76px)}
-.sv{padding:58px 20px 64px}.sv ul{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.sv li{background:#fff;border-radius:14px;min-height:132px;padding:16px;display:flex;align-items:flex-end;font:400 23px/1.05 T}
-.sv li:first-child{grid-column:1/-1;min-height:190px;font-size:42px;color:#fff;background:repeating-linear-gradient(90deg,var(--w) 0 17px,#2a1d13 17px 22px);position:relative}
-.sv li:first-child span{background:var(--b);padding:12px 16px;border-radius:8px}
-.sv li:nth-child(2){background:var(--b);color:#fff}.sv li:nth-child(5){background:var(--r);color:#fff}
-.f{position:relative}.f img{height:460px;object-position:18% 50%}.f h2{position:absolute;left:0;right:12%;bottom:0;background:var(--g);padding:24px 20px 4px;border-radius:0 22px 0 0}
-.av{padding:30px 20px 66px}.av .big{font-size:clamp(100px,31vw,220px);line-height:.95;color:var(--r)}.av>p:nth-child(2){font-weight:650;margin-top:22px}
-.av div{display:grid;gap:10px;margin-top:26px}.av blockquote{background:#fff;border-radius:14px;padding:22px 20px;font-size:21px;line-height:1.3;font-weight:650}.av blockquote:first-child{font:400 40px/1.05 T;background:var(--w);color:#1d130b;padding:30px 20px}.av cite{display:block;margin-top:12px;font:500 15px B}
-.l{background:var(--b);color:#fff}.l img{height:310px}.l .t{padding:36px 20px 44px}.l ul{margin:20px 0 28px}.l li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #ffffff30;font-size:19px}.l li b{font-weight:750}
-footer{padding:20px;font-size:13px;background:var(--b);color:#c4ccd4;border-top:1px solid #ffffff22}
-.bar{position:fixed;z-index:9;inset:auto 0 0;display:grid;grid-template-columns:1fr 1.3fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--g)}.bar .o{background:var(--b)}
-@media(min-width:820px){body{padding:0}.bar{display:none}.hero{display:grid;grid-template-columns:1fr 1.25fr;min-height:86vh}.hero img{order:2;height:100%;max-height:none}.hero .t{padding:60px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}h1{font-size:9.4vw}
-.sv{padding:100px 60px}.sv ul{grid-template-columns:repeat(4,1fr);gap:16px}.sv li{min-height:210px;font-size:32px;padding:24px}.sv li:first-child{min-height:270px;font-size:78px}
-.f img{height:680px;object-position:50% 50%}.f h2{right:auto;padding:36px 60px 0;font-size:84px}.av{padding:60px 60px 100px}.av div{grid-template-columns:repeat(3,1fr);gap:16px}
-.l{display:grid;grid-template-columns:1.3fr 1fr}.l img{height:100%}.l .t{padding:80px 60px}}
-@media(prefers-reduced-motion:reduce){.pole{animation:none}}
-</style></head><body>
-<header class="hero"><img src="salon.jpg" alt="Le salon Barber R.S, ses fauteuils et son mur en bois"><div class="t"><h1>Barber R.S</h1><p class="n">Schaerbeek. 4,9 sur 5, 38 avis Google</p><a class="btn" href="tel:+32485336417">Appeler 0485 33 64 17</a></div></header>
-<div class="pole" aria-hidden="true"></div>
-<section class="sv"><h2>Au salon</h2><ul><li><span>Coupe dégradé</span></li><li>Coupe + barbe</li><li>Barbe tondeuse</li><li>Coupe enfant</li><li>Rasage barbe</li></ul></section>
-<section class="f"><img src="fauteuils.jpg" alt="Deux fauteuils de barbier devant les miroirs" loading="lazy"><h2>Ouvert 6 jours sur 7</h2></section>
-<section class="av"><p class="d big">4,9</p><p>38 avis Google</p><div><blockquote>« Top, très pro! »<cite>Colin</cite></blockquote><blockquote>« Super coiffeur !! Connais parfaitement son métier. »<cite>Aurel</cite></blockquote><blockquote>« Le rapport qualité-prix est excellent. »<cite>Sébastien</cite></blockquote></div></section>
-<div class="pole" aria-hidden="true"></div>
-<section class="l"><img src="vitrine.jpg" alt="La vitrine bleue de Barber R.S" loading="lazy"><div class="t"><h2>Chaussée de Haecht 614</h2><ul><li>Mercredi au lundi<b>10:00 - 19:00</b></li><li>Mardi<b>Fermé</b></li></ul><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Barber+R.S+Chauss%C3%A9e+de+Haecht+614+1030+Schaerbeek">Itinéraire</a></div></section>
-<footer>Proposition de site par MBCraft, <a href="https://mbcraft.be">mbcraft.be</a></footer>
-<nav class="bar" aria-label="Contact rapide"><a class="btn o" href="https://wa.me/32485336417">WhatsApp</a><a class="btn" href="tel:+32485336417">Appeler</a></nav>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Barber R.S, barbier à Schaerbeek</title><link rel="stylesheet" href="style.css?v=3"></head><body>
+<header><div class="w"><a class="logo" href="#accueil">Barber R.S</a><nav aria-label="Menu"><a href="#accueil">Accueil</a><a href="#tarifs">Tarifs</a><a href="#histoire">Histoire</a><a href="#contact">Contact</a></nav></div></header>
+<main><section id="accueil" class="z"><div class="w hero"><div><h1>Barber R.S</h1><p>Votre barbier à Schaerbeek, noté 4,9 sur 5.</p><div class="bt"><a class="b" href="tel:+32485336417">Appeler le 0485 33 64 17</a><a class="b o" href="#tarifs">Voir les tarifs</a></div></div><div class="im"><img src="salon.jpg?v=3" alt="Le salon Barber R.S, ses fauteuils et son mur en bois"></div></div>
+<div class="w"><div class="f"><div><b>4,9 / 5</b><span>sur Google, 38 avis</span></div><div><b>6 jours sur 7</b><span>fermé le mardi</span></div><div><b>10h à 19h</b><span>le week-end aussi</span></div></div></div></section>
+<section style="padding:0;height:60px"></section>
+<section id="tarifs" class="p"><div class="w"><h2>Tarifs</h2><p class="i">Appelez le salon pour connaître les prix du moment.</p><div class="l"><ul><li><span>Coupe dégradé</span><b>Prix à venir</b></li><li><span>Coupe et barbe</span><b>Prix à venir</b></li><li><span>Coupe enfant</span><b>Prix à venir</b></li></ul><ul><li><span>Barbe tondeuse</span><b>Prix à venir</b></li><li><span>Rasage barbe</span><b>Prix à venir</b></li></ul></div><div class="n"><h3>À compléter</h3><p>Donnez vos prix, ils s'afficheront ici. Vos clients les verront avant de venir.</p></div></div></section>
+<section id="histoire"><div class="w two"><img src="fauteuils.jpg?v=3" alt="Deux fauteuils de barbier devant les miroirs" loading="lazy"><div class="tx"><h2>Histoire</h2><p class="i">Un salon chaleureux chaussée de Haecht : murs en bois, fauteuils capitonnés et grands miroirs.</p><div class="n"><h3>Votre histoire ici</h3><p>Vos débuts, le sens de « R.S », ce que vous aimez dans le métier : quelques phrases de vous et votre portrait prendront place ici.</p></div></div></div></section>
+<section class="p"><div class="w"><h2>Ce que disent les clients</h2><p class="i">4,9 sur 5 sur Google, 38 avis.</p><div class="q"><blockquote>« Top, très pro! »<cite>Colin, avis Google</cite></blockquote><blockquote>« Super coiffeur !! Connais parfaitement son métier. »<cite>Aurel, avis Google</cite></blockquote><blockquote>« Le rapport qualité-prix est excellent. »<cite>Sébastien, avis Google</cite></blockquote></div></div></section>
+<section><div class="w two"><div><h2>Le salon bleu de la chaussée de Haecht</h2><p class="i">Au numéro 614, reconnaissable à sa façade bleue et à son enseigne de barbier.</p></div><img src="vitrine.jpg?v=3" alt="La façade bleue de Barber R.S" loading="lazy"></div></section>
+<section id="contact"><div class="w"><h2>Contact</h2><p class="i">Appelez, écrivez ou passez au salon.</p><div class="c"><div><h3>Téléphone</h3><a class="big" href="tel:+32485336417">0485 33 64 17</a></div><div><h3>WhatsApp</h3><p>Une question ? Écrivez au salon.</p><a class="b o" href="https://wa.me/32485336417">Écrire sur WhatsApp</a></div><div><h3>Adresse</h3><p>Chaussée de Haecht 614<br>1030 Schaerbeek</p><a class="b o" href="https://www.google.com/maps/search/?api=1&amp;query=Barber+R.S+Chauss%C3%A9e+de+Haecht+614+1030+Schaerbeek">Itinéraire</a></div><div><h3>Horaires</h3><p class="h"><span>Mercredi au lundi</span><span>10h à 19h</span></p><p class="h"><span>Mardi</span><span>Fermé</span></p></div></div></div></section></main>
+<footer><div class="w"><p><strong>Barber R.S</strong>Barbier à Schaerbeek</p><small>Proposition de site par MBCraft, <a href="https://mbcraft.be">mbcraft.be</a></small></div></footer>
+<script>
+const L=[...document.querySelectorAll('nav a')],S=L.map(a=>document.querySelector(a.hash));
+function m(){let k=0;S.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.35)k=i});if(innerHeight+scrollY>=document.body.scrollHeight-4)k=3;L.forEach((a,i)=>i==k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}
+addEventListener('scroll',m,{passive:true});m()
+</script>
 </body></html>

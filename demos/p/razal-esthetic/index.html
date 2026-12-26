@@ -1,114 +1,19 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Razal Esthetic, institut de beauté à Ganshoren</title>
-<style>
-@font-face{font-family:Tenor;src:url(tenor.woff2);font-display:swap}
-@font-face{font-family:Figtree;src:url(figtree.woff2);font-weight:300 900;font-display:swap}
-:root{--noir:#17131a;--sable:#e7d9c4;--baie:#8e2145;--rose:#f3c9cf;--clair:#fffaf5}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--clair);color:var(--noir);font:17px/1.5 Figtree,sans-serif;padding-bottom:76px}
-a{color:inherit}img{display:block;width:100%}
-h1,h2,.d{font-family:Tenor,serif;font-weight:400;line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
-h2{font-size:clamp(38px,9.5vw,68px)}
-.w{max-width:1120px;margin:auto;padding:0 22px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:99px;background:var(--baie);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
-:focus-visible{outline:3px solid var(--baie);outline-offset:3px}
-
-.hero{background:var(--sable);position:relative;overflow:hidden}
-.top{position:absolute;z-index:2;inset:0 0 auto;display:flex;justify-content:flex-end;padding:20px 22px}
-.logo{font:400 21px Tenor;letter-spacing:.16em}
-.hero .ph{height:49svh;min-height:340px;max-height:600px}
-.hero .ph img{height:100%;object-fit:cover;object-position:42% 60%}
-.hero .tx{background:var(--noir);color:#fff;padding:24px 22px 30px}
-h1{font-size:clamp(54px,15.5vw,112px)}
-h1 span{display:block}h1 span:nth-child(2){color:var(--rose)}
-.note{display:flex;align-items:center;gap:10px;margin:14px 0 20px;font-weight:600}
-.st{color:#f2b84b;letter-spacing:2px;font-size:19px}
-
-.pr{padding:68px 0 74px}
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:26px 0 18px}
-.tabs button{min-height:50px;border:0;border-radius:14px;background:#f1e6d6;color:var(--noir);font:700 15px Figtree;cursor:pointer}
-.tabs button[aria-selected=true]{background:var(--noir);color:#fff}
-.pan{display:grid;gap:10px}.pan[hidden]{display:none}
-.c{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 22px;border-radius:20px;background:#fff;box-shadow:0 1px 0 #17131a14,0 10px 30px -18px #17131a55}
-.c b{display:block;font-size:19px;line-height:1.25}.c small{font-size:15px;color:#6a5f64}
-.c i{font:400 34px Tenor;white-space:nowrap}
-.c.top1{background:var(--baie);color:#fff;padding:28px 22px}.c.top1 b{font-size:24px}.c.top1 small{color:#fbdfe4}.c.top1 i{font-size:46px}
-.more{display:block;margin-top:20px;font-weight:700;text-underline-offset:5px}
-
-.moi{background:var(--noir);color:#fff}
-.moi .tx{padding:56px 22px 62px}
-.moi h2 em{font-style:normal;color:var(--rose)}
-.moi .ph img{aspect-ratio:1/1;object-fit:cover;object-position:60% 40%}
-
-.av{background:var(--rose);padding:68px 0 74px}
-.big{font-size:clamp(100px,32vw,210px);line-height:.85}
-.av .st{color:var(--baie);font-size:26px}
-.q{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:30px -22px 0;padding:0 22px 8px;scrollbar-width:none}
-.q blockquote{flex:0 0 82%;scroll-snap-align:center;background:#fff;border-radius:20px;padding:26px 24px;font-size:21px;line-height:1.35;font-weight:600}
-.q cite{display:block;margin-top:16px;font-style:normal;font-size:15px;font-weight:500;color:#6a5f64}
-
-.lieu .ph img{aspect-ratio:4/3;object-fit:cover}
-.lieu .tx{padding:48px 22px 60px}
-.h{display:flex;flex-wrap:wrap;gap:26px 48px;margin:26px 0 30px}
-.h b{display:block;font:400 27px/1.2 Tenor}.h span{color:#6a5f64}
-footer{padding:22px;text-align:center;font-size:13px;color:#6a5f64;border-top:1px solid #17131a1a}
-.bar{position:fixed;z-index:5;inset:auto 0 0;display:grid;grid-template-columns:1fr 1.35fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fffaf5f2}
-.bar .btn{padding:0 12px}.bar .o{background:#fff;color:var(--noir);box-shadow:inset 0 0 0 1.5px var(--noir)}
-
-@media(min-width:820px){
-body{padding-bottom:0}.bar{display:none}
-.hero{display:grid;grid-template-columns:1fr 1.15fr;min-height:92vh}
-.hero .ph{order:2;height:auto;max-height:none}.hero .ph img{position:absolute;width:53.5%;height:100%}
-.hero .tx{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:60px}
-.top{right:auto;justify-content:flex-start;padding:34px 60px;color:#fff}
-.pan{grid-template-columns:1fr 1fr}.c.top1{grid-column:1/-1;padding:36px 34px}.tabs{max-width:560px}
-.moi,.lieu{display:grid;grid-template-columns:1fr 1fr;align-items:center}
-.moi .tx,.lieu .tx{padding:60px}.moi .ph,.lieu .ph,.moi .ph img,.lieu .ph img{height:100%}
-.lieu .ph{order:2}.q{display:grid;grid-template-columns:repeat(3,1fr);margin:40px 0 0;padding:0}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
-</head>
-<body>
-<header class="hero">
-<div class="top"><span class="logo">RAZAL</span></div>
-<div class="ph"><img src="soin.jpg" alt="Razal réalise une prestation sur les sourcils d'une cliente"></div>
-<div class="tx"><h1><span>Brows.</span><span>Lips.</span><span>Face.</span></h1>
-<p class="note"><span class="st" aria-hidden="true">★★★★★</span> 5/5, 53 avis Salonkee</p>
-<a class="btn" href="https://salonkee.be/salon/razal-esthetic-academy">Prendre rendez-vous</a></div>
-</header>
-
-<section class="pr"><div class="w">
-<h2>Prestations</h2>
-<div class="tabs" role="tablist"><button role="tab" aria-selected="true" aria-controls="p0">Brows</button><button role="tab" aria-selected="false" aria-controls="p1">Lips</button><button role="tab" aria-selected="false" aria-controls="p2">Visage</button><button role="tab" aria-selected="false" aria-controls="p3">Dents</button></div>
-<div class="pan" id="p0" role="tabpanel"><div class="c top1"><div><b>Le Poil Subtil</b><small>Poil à poil hyper naturel</small></div><i>250 €</i></div><div class="c"><div><b>PowderBrow</b><small>Effet crayon à sourcils</small></div><i>250 €</i></div><div class="c"><div><b>ComboBrow</b><small>Poil à poil et PowderBrow</small></div><i>250 €</i></div></div>
-<div class="pan" id="p1" role="tabpanel" hidden><div class="c top1"><div><b>CandyLips</b></div><i>250 €</i></div><div class="c"><div><b>Retouche</b><small>Après 4 semaines</small></div><i>100 €</i></div><div class="c"><div><b>Retouche annuelle</b></div><i>150 €</i></div></div>
-<div class="pan" id="p2" role="tabpanel" hidden><div class="c top1"><div><b>Soin Signature</b><small>Sur mesure</small></div><i>150 €</i></div><div class="c"><div><b>Glass Skin</b><small>Hydrafacial</small></div><i>120 €</i></div><div class="c"><div><b>Glass Skin</b><small>Microneedling</small></div><i>150 €</i></div></div>
-<div class="pan" id="p3" role="tabpanel" hidden><div class="c top1"><div><b>Extra-White</b><small>Blanchiment dentaire</small></div><i>150 €</i></div><div class="c"><div><b>White</b><small>Blanchiment dentaire</small></div><i>100 €</i></div></div>
-<a class="more" href="https://salonkee.be/salon/razal-esthetic-academy">Toutes les prestations</a>
-</div></section>
-
-<section class="moi"><div class="ph"><img src="diplomes.jpg" alt="Mur de diplômes et certificats de l'institut" loading="lazy"></div>
-<div class="tx"><h2>Réalisé uniquement par moi, <em>et par personne d'autre</em></h2></div></section>
-
-<section class="av"><div class="w"><p class="d big">5/5</p><p class="note"><span class="st" aria-hidden="true">★★★★★</span> 53 avis vérifiés sur Salonkee</p>
-<div class="q"><blockquote>« Soin exceptionnel ! J’ai l’impression d’avoir nouveau visage. »<cite>Nathalie</cite></blockquote><blockquote>« Rapide, efficace, adorable, je recommande les yeux fermés ! »<cite>Manon</cite></blockquote><blockquote>« Je me suis sentie en confiance du début à la fin. »<cite>Beyza</cite></blockquote></div></div></section>
-
-<section class="lieu"><div class="ph"><img src="institut.jpg" alt="Le fauteuil et les miroirs de l'institut Razal" loading="lazy"></div>
-<div class="tx"><h2>Un institut réservé aux femmes</h2>
-<div class="h"><div><b>10:00 - 20:00</b><span>Lundi au dimanche, sur rendez-vous</span></div><div><b>Avenue Charles Quint 107</b><span>1083 Ganshoren</span></div></div>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Razal+Esthetic%2C+Avenue+Charles+Quint+107%2C+1083+Ganshoren">Itinéraire</a>
-<a class="more" href="https://www.instagram.com/razal_esthetic/">@razal_esthetic sur Instagram</a></div></section>
-<footer>Proposition de site par MBCraft, <a href="https://mbcraft.be">mbcraft.be</a></footer>
-<nav class="bar" aria-label="Contact rapide"><a class="btn o" href="https://wa.me/32465546242">WhatsApp</a><a class="btn" href="https://salonkee.be/salon/razal-esthetic-academy">Rendez-vous</a></nav>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Razal Esthetic, institut pour femmes à Ganshoren</title><link rel="stylesheet" href="style.css?v=3"></head><body>
+<header><div class="w"><a class="logo" href="#accueil">Razal Esthetic</a><nav aria-label="Menu"><a href="#accueil">Accueil</a><a href="#tarifs">Tarifs</a><a href="#histoire">Histoire</a><a href="#contact">Contact</a></nav></div></header>
+<main><section id="accueil" class="z"><div class="w hero"><div><h1>Brows, lips et soins du visage</h1><p>Un institut réservé aux femmes, à Ganshoren, sur rendez-vous.</p><div class="bt"><a class="b" href="https://salonkee.be/salon/razal-esthetic-academy">Prendre rendez-vous</a><a class="b o" href="#tarifs">Voir les tarifs</a></div></div><div class="im"><img src="soin.jpg?v=3" alt="Razal travaille les sourcils d'une cliente"></div></div>
+<div class="w"><div class="f"><div><b>5 / 5</b><span>sur Salonkee, 53 avis</span></div><div><b>100 %</b><span>réalisé par Razal</span></div><div><b>7 jours sur 7</b><span>de 10h à 20h</span></div></div></div></section>
+<section style="padding:0;height:60px"></section>
+<section id="tarifs" class="p"><div class="w"><h2>Tarifs</h2><p class="i">Les prestations principales de l'institut.</p><div class="l"><div><h3>Brows</h3><ul><li><span>Le Poil Subtil<small>Poil à poil hyper naturel</small></span><b>250 €</b></li><li><span>PowderBrow<small>Effet crayon à sourcils</small></span><b>250 €</b></li><li><span>ComboBrow<small>Poil à poil et PowderBrow</small></span><b>250 €</b></li><li><span>Retouche annuelle</span><b>150 €</b></li></ul></div><div><h3>Lips</h3><ul><li><span>CandyLips</span><b>250 €</b></li><li><span>Retouche<small>Après 4 semaines</small></span><b>100 €</b></li><li><span>Retouche annuelle</span><b>150 €</b></li></ul></div><div><h3>Visage</h3><ul><li><span>Soin Signature<small>Sur mesure</small></span><b>150 €</b></li><li><span>Glass Skin Hydrafacial</span><b>120 €</b></li><li><span>Glass Skin Microneedling</span><b>150 €</b></li></ul></div><div><h3>Dents</h3><ul><li><span>Blanchiment Extra-White</span><b>150 €</b></li><li><span>Blanchiment White</span><b>100 €</b></li></ul></div></div><a class="b o" href="https://salonkee.be/salon/razal-esthetic-academy">Toutes les prestations</a></div></section>
+<section id="histoire"><div class="w two"><img src="diplomes.jpg?v=3" alt="Le mur de diplômes et certificats de l'institut" loading="lazy"><div class="tx"><h2>Histoire</h2><p class="i">Après plusieurs années d'expérience dans son institut, Razal a fait un choix : la qualité plutôt que la quantité. Ses diplômes et certificats sont affichés au mur.</p><p class="say">« Toutes les prestations sont réalisées uniquement par moi, et par personne d'autre. »</p></div></div></section>
+<section class="p"><div class="w"><h2>Ce que disent les clients</h2><p class="i">5 sur 5 sur Salonkee, 53 avis vérifiés.</p><div class="q"><blockquote>« Soin exceptionnel ! J’ai l’impression d’avoir nouveau visage. »<cite>Nathalie, avis Salonkee</cite></blockquote><blockquote>« Rapide, efficace, adorable, je recommande les yeux fermés ! »<cite>Manon, avis Salonkee</cite></blockquote><blockquote>« Je me suis sentie en confiance du début à la fin. »<cite>Beyza, avis Salonkee</cite></blockquote></div></div></section>
+<section><div class="w two"><div><h2>L'institut</h2><p class="i">Un espace calme, dédié uniquement aux femmes. Razal travaille seule et prend le temps avec chaque cliente.</p></div><img src="institut.jpg?v=3" alt="Le fauteuil Razal et les miroirs dorés de l'institut" loading="lazy"></div></section>
+<section id="contact"><div class="w"><h2>Contact</h2><p class="i">Uniquement sur rendez-vous.</p><div class="c"><div><h3>Téléphone</h3><a class="big" href="tel:+32465546242">0465 54 62 42</a></div><div><h3>WhatsApp</h3><p>Une question ? Écrivez au salon.</p><a class="b o" href="https://wa.me/32465546242">Écrire sur WhatsApp</a></div><div><h3>Adresse</h3><p>Avenue Charles Quint 107<br>1083 Ganshoren</p><a class="b o" href="https://www.google.com/maps/search/?api=1&amp;query=Razal+Esthetic%2C+Avenue+Charles+Quint+107%2C+1083+Ganshoren">Itinéraire</a></div><div><h3>Horaires</h3><p class="h"><span>Lundi au dimanche</span><span>10h à 20h</span></p></div></div></div></section></main>
+<footer><div class="w"><p><strong>Razal Esthetic</strong>Institut à Ganshoren · <a href="https://www.instagram.com/razal_esthetic/">Instagram</a></p><small>Proposition de site par MBCraft, <a href="https://mbcraft.be">mbcraft.be</a></small></div></footer>
 <script>
-const t=[...document.querySelectorAll('[role=tab]')];
-t.forEach(b=>b.onclick=()=>t.forEach(x=>{const on=x===b;x.setAttribute('aria-selected',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on}));
+const L=[...document.querySelectorAll('nav a')],S=L.map(a=>document.querySelector(a.hash));
+function m(){let k=0;S.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.35)k=i});if(innerHeight+scrollY>=document.body.scrollHeight-4)k=3;L.forEach((a,i)=>i==k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}
+addEventListener('scroll',m,{passive:true});m()
 </script>
 </body></html>
