@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow"><meta name="description" content="De la graine à la tasse, en 9 étapes."><meta property="og:title" content="Comment naît votre café | Démo MBCraft"><meta property="og:description" content="De la graine à la tasse, en 9 étapes."><meta property="og:image" content="https://mbcraft.be/demos/p/cafe-colombia/img/apercu.jpg"><meta property="og:url" content="https://mbcraft.be/demos/p/cafe-colombia/"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23fbbc4d'/%3E%3Cellipse cx='16' cy='16' rx='7' ry='10' fill='%234a1d26'/%3E%3C/svg%3E">
+<title>De la graine à la tasse</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600&family=Playfair+Display:wght@700&display=swap">
+<style>
+:root{color-scheme:light;--sun:#fbbc4d;--aub:#2c1015;--red:#b30b0b;--cream:#fdf1e0;--ser:"Playfair Display",Georgia,serif}
+*{box-sizing:border-box;min-width:0}html{background:var(--aub)}
+body{margin:0;background:var(--aub);color:var(--cream);font:18px/1.45 Cabin,"Trebuchet MS",sans-serif;overflow-x:clip}
+h1,h2,p{margin:0}h1,h2{font-family:var(--ser);font-weight:700;line-height:1.04;letter-spacing:-.015em;text-wrap:balance}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:99px;background:var(--red);color:#fff;text-decoration:none;font-weight:600}.btn.y{background:var(--sun);color:var(--aub)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.mb{font:700 1.08em var(--ser);white-space:nowrap}.mb i{font-style:normal;color:#e0bf6a}
+#by{border-top:1px solid #fdf1e033}#by .w{padding-block:34px 44px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}#by .mb{font-size:32px}#by p{flex:1 1 260px;font-size:17px}
+#acts{height:900vh;height:900svh;position:relative}#stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--aub)}
+#ph{position:absolute;inset:0}#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+#sh{position:absolute;inset:0;background:linear-gradient(#1a080bb0,#1a080b00 16%,#1a080b00 46%,#1a080bcc 70%,#1a080bf5)}
+#top{position:absolute;inset:0 0 auto;padding:14px 18px;display:flex;align-items:baseline;gap:10px}#top b{font:700 20px var(--ser)}#top small{font-size:15px;opacity:.9}
+#dots{position:absolute;left:18px;right:18px;top:52px;display:flex;gap:5px;opacity:0}#dots i{flex:1;height:4px;border-radius:4px;background:#fff5;overflow:hidden}#dots i::after{content:"";display:block;height:100%;background:var(--sun);transform:scaleX(var(--v,0));transform-origin:0 0}
+.tx{position:absolute;left:20px;right:20px;bottom:max(5vh,30px);opacity:0;visibility:hidden}.tx:first-of-type{opacity:1;visibility:visible}
+.tx .n{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--sun);color:var(--aub);font:700 27px/1 var(--ser);margin-bottom:14px}
+.tx h1{font-size:clamp(46px,13.4vw,92px)}.tx h2{font-size:clamp(36px,10vw,68px)}.tx p{margin-top:12px;font-size:19px;max-width:34ch}.tx .btn{margin-top:18px}
+.bs{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.tx .bs .btn{margin:0}.mo{min-height:48px;padding:0 20px;border:1.5px solid #fdf1e0aa;border-radius:99px;font-weight:600;background:#1a080b66}
+.cap{position:absolute;left:20px;right:20px;bottom:15vh;text-align:center;font:700 clamp(28px,7.6vw,44px)/1.1 var(--ser);opacity:0;text-wrap:balance;text-shadow:0 2px 18px #1a080b}
+#go{display:flex;align-items:center;gap:10px;margin-top:18px;font-weight:600;color:var(--sun)}#go svg{animation:b 1.5s infinite}@keyframes b{50%{transform:translateY(6px)}}
+@media(min-width:900px) and (min-aspect-ratio:1/1){#ph{left:46%}#sh{background:linear-gradient(90deg,var(--aub) 46%,#2c101500 62%)}.tx{left:6vw;right:auto;width:36vw;bottom:auto;top:50%;transform:translateY(-50%)}.cap{left:6vw;right:auto;width:36vw;text-align:left;bottom:auto;top:46%;font-size:48px}.tx p{font-size:22px}#dots{right:auto;width:36vw;left:6vw;top:90px}#top{padding:24px 6vw}.tx h1{font-size:clamp(56px,6.6vw,104px)}.tx h2{font-size:clamp(44px,5vw,78px)}}
+</style>
+<section id="acts"><div id="stage"><div id="ph"><canvas id="gl" aria-label="Une pousse devient fleur, cerise, grain de café puis tasse"></canvas></div><div id="sh"></div>
+<div id="top"><b>Café Colombia</b><small>Démo par <span class="mb">MB<i>Craft</i></span></small></div><div id="dots"></div>
+<div class="tx"><h1>Comment naît votre café</h1><p>De la graine à la tasse, en 9 étapes.</p><div id="go"><svg width="20" height="24" viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v19M2 13l8 8 8-8"/></svg>Faites défiler</div></div>
+</div></section>
+<style>
+.w{max-width:1160px;margin:auto;padding:64px 20px}
+#re{background:var(--cream);color:var(--aub)}#re h2,#duo h2,#at h2{font-size:clamp(34px,5.4vw,60px)}
+#rl{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:26px -20px 0;padding:0 20px 12px;scroll-padding:20px}#rl button{align-self:flex-start;flex:0 0 150px;scroll-snap-align:start;text-align:left;padding:0;font-weight:600;font-size:16px;line-height:1.25}#rl span{display:block;height:200px;border-radius:14px;overflow:hidden;margin-bottom:8px}#rl img{width:100%;height:100%;object-fit:cover;display:block}
+#duo{background:var(--sun);color:var(--aub)}#duo p{margin-top:16px;max-width:54ch}
+#at{position:relative;min-height:80vh;display:flex;align-items:flex-end}#at>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}#at::after{content:"";position:absolute;inset:0;background:linear-gradient(#2c101500 10%,#2c1015e6 62%,#2c1015)}#at .w{position:relative;z-index:1;width:100%}#at p{margin-top:12px;max-width:44ch}.r{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+footer .w{padding-top:36px;display:flex;flex-wrap:wrap;gap:20px 56px;font-size:17px}footer small{flex-basis:100%;font-size:15px;line-height:1.5;opacity:.85;max-width:80ch}
+</style>
+<style>
+#sheet{border:0;padding:0;margin:auto auto 0;width:min(560px,100vw);max-width:none;max-height:88vh;background:var(--cream);color:var(--aub);border-radius:22px 22px 0 0;overscroll-behavior:contain}#sheet[open]{animation:up .35s cubic-bezier(.2,.8,.2,1)}@keyframes up{from{transform:translateY(60%);opacity:0}}#sheet::backdrop{background:#1a080bb0}
+#sheet img{width:100%;height:170px;object-fit:cover;display:block}#sheet div{padding:20px 22px max(24px,env(safe-area-inset-bottom,0px))}#sheet h2{font-size:31px}#sl{list-style:none;margin:14px 0 18px;padding:0}#sl li{padding:12px 0;border-top:1px solid #2c10152e}#sl b{display:block;font:700 23px/1.15 var(--ser);color:var(--red);margin-bottom:3px}#sheet .btn{width:100%;justify-content:center;cursor:pointer}
+@media(min-width:900px){#sheet{margin:auto;border-radius:22px}}
+</style><dialog id="sheet" aria-labelledby="st"><img id="si" alt=""><div><h2 id="st"></h2><ul id="sl"></ul><button class="btn" data-x>Fermer</button></div></dialog>
+<section id="re"><div class="w"><h2>Tout le trajet en un coup d'œil</h2><div id="rl"></div></div></section>
+<section id="duo"><div class="w"><h2>Derrière le comptoir, Daniela et Salahddine</h2><p>Elle est d'origine colombienne, lui d'origine marocaine. Ils se sont rencontrés en Belgique et se sont formés à la torréfaction après plusieurs voyages en Colombie. Leur salon de dégustation a ouvert à Schaerbeek le 26 janvier 2021.</p><p>Ils torréfient sur place, de léger à moyen, pour garder le goût propre à chaque café.</p></div></section>
+<section id="at"><img id="ai" alt="Grains de café torréfiés dans un bac de refroidissement"><div class="w"><h2>Venez le torréfier vous-même</h2><p>En atelier, vous passez du grain vert à la tasse, dans le coffee shop.</p><div class="r"><a class="btn y" href="https://cafecolombia.be/ateliers/">Voir les ateliers</a><a class="btn" href="https://cafecolombia.be/categorie-produit/cafe/">Acheter du café</a></div></div></section>
+<footer><div class="w"><p><b>Schaerbeek</b><br>89 avenue Maréchal Foch, 1030</p><p><b>Uccle</b><br>1184 chaussée de Waterloo, 1180</p><p><b>Contact</b><br>info@cafecolombia.be<br>+32 2 688 36 79</p><small>Démo créée par MBCraft. Ce n'est pas une page officielle de Café Colombia, qui ne l'a pas commandée. Les informations sur la maison viennent de cafecolombia.be. Durées et températures : repères généraux. Photos d'illustration Unsplash, prises ailleurs que chez Café Colombia et ses producteurs : LIVESTART STIVEN, Lawrence Aritao, PROJETO CAFÉ GATO-MOURISCO, Dang Cong, Faris Ristiansyah, Delightin Dee, Sara Hobbs, Mariliz López, Wolfgang Hasselmann, wisnu dwi wibowo, Khanh Do, Nathan Dumlao, Bozhin Karaivanov.</small></div><div id="by"><div class="w"><span class="mb">MB<i>Craft</i></span><p>Page imaginée et réalisée par MBCraft, création de sites web en Belgique.</p><a class="btn y" href="https://mbcraft.be">Voir mbcraft.be</a><a class="btn" href="https://wa.me/32495941706">M'écrire sur WhatsApp</a></div></div></footer>
+<script>
+{
+const I={"h": "img/h.jpg", "1": "img/1.jpg", "2": "img/2.jpg", "3": "img/3.jpg", "4": "img/4.jpg", "5": "img/5.jpg", "6": "img/6.jpg", "7": "img/7.jpg", "8": "img/8.jpg", "9": "img/9.jpg", "t": "img/t.jpg", "bh": "img/bh.jpg", "b1": "img/b1.jpg", "b2": "img/b2.jpg", "b3": "img/b3.jpg", "b4": "img/b4.jpg", "b5": "img/b5.jpg", "b6": "img/b6.jpg", "b7": "img/b7.jpg", "b8": "img/b8.jpg", "b9": "img/b9.jpg", "o1": "img/o1.webp", "o2": "img/o2.webp", "o3": "img/o3.webp", "o4": "img/o4.webp", "o5": "img/o5.webp", "o6": "img/o6.webp", "o7": "img/o7.webp", "o8": "img/o8.webp", "o9": "img/o9.webp"};
+// photo, titre, phrase, point à garder visible [x,y], objet [image, x, y, taille, angle] dans la photo, phrase de la transformation qui suit
+const S=[['h','','',[.36,.24],['4',320,243,107,0],'La cerise s\'ouvre et la graine germe'],
+['1','On plante une graine','Elle germe et sort de terre après environ deux mois.',[.5,.46],['1',500,891,394,0],'La pousse devient un arbre, et l\'arbre fleurit'],
+['2','L\'arbre grandit et fleurit','Il faut 3 à 4 ans avant la première récolte.',[.55,.55],['2',559,1160,580,0],'Chaque fleur laisse place à un fruit'],
+['3','Les fleurs deviennent des cerises','Vertes, puis rouges. Chaque cerise cache deux grains de café.',[.44,.47],['3',430,929,580,0],'On choisit la plus mûre'],
+['4','On cueille à la main','Une par une, seulement quand elles sont bien rouges.',[.5,.44],['4',322,657,194,0],'Sous la peau rouge, deux grains'],
+['5','On retire la peau','La machine sort les grains de la cerise. On les fait ensuite tremper 12 à 48 heures, puis on les rince.',[.42,.27],['5',430,350,64,.6],'Le soleil sèche et dore le grain'],
+['6','On les sèche au soleil','Étalés en couche fine, on les remue souvent pour qu\'ils sèchent partout.',[.62,.62],['6',620,850,74,.9],'La coque tombe, le grain est vert'],
+['7','Le café est encore vert','Trié et mis en sacs, il voyage ainsi jusqu\'en Belgique. Il ne sent pas encore le café.',[.53,.47],['7',531,921,278,.1],'Le feu le brunit et libère son parfum'],
+['8','On le torréfie à Schaerbeek','Autour de 200 °C, il brunit, éclate et prend tout son goût.',[.5,.42],['8',640,700,52,.5],'Moulu, infusé, il est prêt'],
+['9','Il ne reste qu\'à le boire','Préparé avec soin, dans votre tasse.',[.5,.49],['9',507,729,471,0],'']];
+const MO=[0,
+[['6 à 12 mois','en pépinière, à l\'ombre, avant d\'être plantée au champ.'],['Avec sa coque','La graine est semée dans sa parche, une fine enveloppe qui la protège.'],['De l\'altitude','L\'arabica aime les montagnes : les nuits fraîches le font mûrir lentement.']],
+[['Quelques jours','La floraison est très courte. Elle suit souvent les premières pluies.'],['Comme du jasmin','C\'est l\'odeur des fleurs de caféier.'],['8 à 9 mois','entre la fleur et la cerise mûre.']],
+[['2 grains','par cerise, serrés face contre face.'],['Un seul, parfois','On l\'appelle le caracoli : il est tout rond.'],['Un vrai fruit','La pulpe est fine et sucrée.']],
+[['4 ou 5 passages','sur le même arbre, car les cerises ne mûrissent pas toutes ensemble.'],['Environ 8 kg','de cerises pour 1 kg de café torréfié.'],['À la main','C\'est la meilleure façon de ne prendre que les fruits mûrs.']],
+[['Le jour même','On dépulpe vite, avant que le fruit ne fermente tout seul.'],['12 à 48 heures','de fermentation pour enlever la couche sucrée autour du grain.'],['D\'autres méthodes','Séché entier (naturel), le café est plus fruité. En cuve fermée (anaérobie), il devient très expressif.']],
+[['De 50 à 11 %','C\'est l\'eau que le grain doit perdre, sans aller trop vite.'],['Jusqu\'à 4 semaines','selon la météo, quand la cerise sèche entière.'],['Remué souvent','pour sécher partout et éviter la moisissure.']],
+[['La parche','On retire cette coque juste avant le départ.'],['Trié','par taille, puis on écarte les grains abîmés.'],['Stable','Le café vert se garde des mois. Une fois torréfié, il perd vite son parfum.']],
+[['10 à 15 minutes','dans le tambour chaud, sans jamais arrêter de remuer.'],['Le « crack »','Vers 200 °C, le grain éclate comme du pop-corn.'],['Léger à moyen','C\'est la torréfaction choisie par Café Colombia, pour garder le goût de l\'origine.']],
+[['Juste avant','Moulez au dernier moment : le parfum s\'envole vite.'],['90 à 96 °C','L\'eau doit être très chaude, mais pas bouillante.'],['60 g par litre','Un bon départ pour un café filtre.']]];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],N=S.length-1,acts=$('#acts'),stage=$('#stage'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,cl=x=>Math.min(1,Math.max(0,x)),sm=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},mix=(a,b,t)=>a+(b-a)*t;
+$('#dots').innerHTML='<i></i>'.repeat(N);$('#ai').src=I.t;
+stage.insertAdjacentHTML('beforeend',S.slice(1).map((s,i)=>`<div class="tx"><span class="n">${i+1}</span><h2>${s[1]}</h2><p>${s[2]}</p><div class="bs">${i==N-1?'<a class="btn" href="https://cafecolombia.be/categorie-produit/cafe/">Choisir mon café</a>':''}<button class="mo" data-m="${i+1}">En savoir plus</button></div></div>`).join('')+S.slice(0,N).map(s=>`<div class="cap">${s[5]}</div>`).join(''));
+$('#rl').innerHTML=S.slice(1).map((s,i)=>`<button data-i="${i+1}"><span><img src="${I[s[0]]}" alt="" style="object-position:${s[3][0]*100}% ${s[3][1]*100}%"></span>${i+1}. ${s[1]}</button>`).join('');
+const step=()=>(acts.offsetHeight-stage.offsetHeight)/(N+.2);
+$('#rl').onclick=e=>{const b=e.target.closest('button');if(b)scrollTo({top:step()*(+b.dataset.i+.08),behavior:'auto'})};
+const sh=$('#sheet');stage.addEventListener('click',e=>{const b=e.target.closest('.mo');if(!b)return;const i=+b.dataset.m;$('#si').src=I[S[i][0]];$('#si').style.objectPosition=S[i][3][0]*100+'% '+S[i][3][1]*100+'%';$('#st').textContent=S[i][1];$('#sl').innerHTML=MO[i].map(m=>`<li><b>${m[0]}</b>${m[1]}</li>`).join('');sh.showModal();sh.scrollTop=0});sh.addEventListener('click',e=>{if(e.target==sh||e.target.closest('[data-x]'))sh.close()});
+const TX=$$('.tx'),CP=$$('.cap'),DT=$$('#dots i');
+
+/* WebGL : photos en fond, objet détouré par-dessus */
+const cv=$('#gl'),gl=cv.getContext('webgl',{antialias:false,alpha:false});
+if(!gl){$('#ph').innerHTML=`<img src="${I.h}" alt="" style="width:100%;height:100%;object-fit:cover">`}
+const VS='attribute vec2 p;varying vec2 v;uniform vec4 q;uniform vec2 r,R;void main(){v=p*.5+.5;v.y=1.-v.y;vec2 d=vec2(p.x,-p.y)*q.zw;d=vec2(d.x*r.x-d.y*r.y,d.x*r.y+d.y*r.x)+q.xy;gl_Position=vec4(d.x/R.x*2.-1.,1.-d.y/R.y*2.,0.,1.);}';
+const HF='precision highp float;varying vec2 v;';
+const F1=HF+'uniform sampler2D a,ab,b,bb;uniform vec4 ma,mb;uniform vec2 R;uniform float x,ka,kb,dk;void main(){vec2 s=v*R;vec2 u=(s-ma.xy)/ma.zw,w=(s-mb.xy)/mb.zw;vec3 A=mix(texture2D(a,u).rgb,texture2D(ab,u).rgb,ka),B=mix(texture2D(b,w).rgb,texture2D(bb,w).rgb,kb);vec3 c=mix(A,B,x);float g=distance(v,vec2(.5,.42));gl_FragColor=vec4(c*(1.-dk*smoothstep(.1,.75,g)-dk*.25),1.);}';
+const NS='float h(vec2 p){return fract(sin(dot(p,vec2(41.3,289.1)))*43758.5);}float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}';
+// fondu organique entre deux objets (séchage, torréfaction)
+const F2=HF+'uniform sampler2D a,b;uniform float m,al,bias,sh,ti;'+NS+'void main(){float f=n(v*3.2)*.55+n(v*9.)*.2+(v.y)*.25;float k=smoothstep(f-.02,f+.38,m*1.4-.02);vec4 A=texture2D(a,v,bias),B=texture2D(b,v,bias),c=mix(A,B,k);float g=dot(c.rgb,vec3(.4,.45,.15));float w=ti*4.*k*(1.-k);c.rgb=mix(c.rgb,g*vec3(1.25,.74,.3),w*.8);if(sh>0.)c+=vec4(0,0,0,mix(texture2D(a,v-vec2(0.,.045),4.5).a,texture2D(b,v-vec2(0.,.045),4.5).a,k)*.5*sh)*(1.-c.a);gl_FragColor=c*al;}';
+// un objet seul : moitié (hs), ouverture en rond (rv), morceau (u0), onde (rp)
+const F3=HF+'uniform sampler2D a;uniform vec4 u0;uniform float hs,rv,al,bias,sh,rp,pt;'+NS+'void main(){vec2 u=u0.xy+v*u0.zw;if(rp>0.){vec2 d=u-.5;float l=length(d);u+=d/max(l,.001)*sin(l*60.-rp*26.)*.012*(1.-rp)*smoothstep(.45,.1,l);}vec4 c=texture2D(a,u,bias);if(sh>0.)c+=vec4(0,0,0,texture2D(a,u-vec2(0.,.045),4.5).a*.5*sh)*(1.-c.a);if(hs!=0.){float e=(u.x-.5-(n(vec2(u.y*9.,3.))-.5)*.09-(n(vec2(u.y*30.,7.))-.5)*.02)*hs;c.rgb=mix(c.rgb,vec3(.98,.80,.62)*c.a,(1.-smoothstep(.0,.034,e))*.85);c.rgb*=1.-.35*(1.-smoothstep(.034,.09,e));c*=smoothstep(-.004,.004,e);}if(rv<1.){float d=distance(u,vec2(.53,.47))+(n(u*9.)-.5)*.12;c*=1.-smoothstep(rv*.75-.06,rv*.75,d);}if(pt>0.)c*=1.-smoothstep(.30,.5,length(v-.5));gl_FragColor=c*al;}';
+const F4=HF+'uniform float al,sd;'+NS+'void main(){float d=length(v-.5)*2.;float s=n(v*3.+sd)*.6+n(v*7.-sd)*.4;gl_FragColor=vec4(vec3(.93,.88,.82),1.)*smoothstep(1.,.1,d)*s*al;}';
+const prog=f=>{const P=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,VS],[gl.FRAGMENT_SHADER,f]]){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.log(gl.getShaderInfoLog(o));gl.attachShader(P,o)}gl.bindAttribLocation(P,0,'p');gl.linkProgram(P);const U={};for(let i=0;i<gl.getProgramParameter(P,gl.ACTIVE_UNIFORMS);i++){const n=gl.getActiveUniform(P,i).name;U[n]=gl.getUniformLocation(P,n)}return[P,U]};
+const TT={},SZ={};let P1,P2,P3,P4,cw,ch,dpr;
+const load=(k,src,mip)=>new Promise(r=>{const m=new Image();m.onerror=()=>r();m.onload=()=>{if(!gl||gl.isContextLost())return r();SZ[k]=[m.naturalWidth,m.naturalHeight];let s=m;if(mip){s=document.createElement('canvas');s.width=s.height=1024;s.getContext('2d').drawImage(m,0,0,1024,1024)}const t=TT[k]=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,!!mip);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,s);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);if(mip)gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,mip?gl.LINEAR_MIPMAP_LINEAR:gl.LINEAR);last=-9;r()};m.src=src});
+const fit=()=>{const w=cv.clientWidth,h=cv.clientHeight;if(w==cw&&h==ch)return;cw=w;ch=h;dpr=Math.min(devicePixelRatio||1,2);cv.width=w*dpr;cv.height=h*dpr;last=-9};
+// place la photo i à l'écran, zoomée autour de son objet
+function place(i,z){const[W,H]=SZ[S[i][0]]||[1000,1500],f=S[i][3],o=S[i][4],s=Math.max(cw/W,ch/H),x=Math.min(0,Math.max(cw-W*s,cw*.5-f[0]*W*s)),y=Math.min(0,Math.max(ch-H*s,ch*.38-f[1]*H*s)),ax=x+o[1]*s,ay=y+o[2]*s;return{m:[ax-(ax-x)*z,ay-(ay-y)*z,W*s*z,H*s*z],ax,ay,sz:o[3]*s*z}}
+const B=Array.from({length:13},(_,i)=>{const r=k=>{const v=Math.sin(i*k+k)*43758.5;return v-Math.floor(v)};return[r(12.9),r(78.2),r(37.7),r(93.1)]});
+const tex=(u,t,l)=>{gl.activeTexture(gl.TEXTURE0+u);gl.bindTexture(gl.TEXTURE_2D,t);gl.uniform1i(l,u)};
+const quad=(U,x,y,w,h,rot)=>{gl.uniform2f(U.R,cw,ch);gl.uniform4f(U.q,x,y,w/2,h/2);gl.uniform2f(U.r,Math.cos(rot),Math.sin(rot))};
+function obj(a,b,x,y,s,rot,m,al,bias,sh,ti=0){const[P,U]=P2;gl.useProgram(P);tex(0,TT['o'+a],U.a);tex(1,TT['o'+b],U.b);quad(U,x,y,s,s,rot);gl.uniform1f(U.m,m);gl.uniform1f(U.al,al);gl.uniform1f(U.bias,bias);gl.uniform1f(U.sh,sh);gl.uniform1f(U.ti,ti);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}
+function one(a,x,y,s,rot,o={}){const[P,U]=P3,k=o.al??1;if(k<=0||s<=0)return;gl.useProgram(P);tex(0,TT['o'+a],U.a);const u=o.u||[0,0,1,1];quad(U,x,y,s*u[2],s*u[3],rot);gl.uniform4f(U.u0,...u);gl.uniform1f(U.hs,o.hs||0);gl.uniform1f(U.rv,o.rv??1);gl.uniform1f(U.al,k);gl.uniform1f(U.bias,o.bias||0);gl.uniform1f(U.sh,o.sh||0);gl.uniform1f(U.rp,o.rp||0);gl.uniform1f(U.pt,o.pt||0);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}
+const lerp=(a,b,x,t)=>mix(a,b,sm(t[0],t[1],x));
+// la peau (a) s'ouvre en deux et tombe, b sort du milieu
+function split(a,b,x,y,s,rot,m,sh,two,thin){const o=sm(.02,.55,m),f=sm(.4,1,m),z=mix(thin?.93:.5,1,sm(.05,.6,m));
+ if(two){const q=sm(.12,.6,m);one(b,x+s*.3*q,y+s*.12*q+s*.5*f*f,s*z*.8,rot+.7*q,{al:1-sm(.62,.95,m),sh:.5*q})}
+ one(b,x-(two?s*.05*Math.sin(m*3.14):0),y,s*z,rot-(two?.12*Math.sin(m*3.14):0),{sh});
+ for(const h of[-1,1])one(a,x+h*s*(.36*o+.12*f),y+s*(.05*o+.95*f*f)-s*.03*Math.sin(o*3.14),s*(1+.06*o),rot+h*(.42*o+.7*f),{hs:h,al:1-sm(.72,1,m),sh:o*.5})}
+function draw(c){const i=Math.min(N-1,Math.floor(c)),d=c-i,u=cl((d-.3)/.7),j=i+1,k=S[i][0],l=S[j][0];if(!TT[k]||!TT['b'+k]){last=-9;return}const nx=TT[l]&&TT['b'+l],end=c>=N;
+ const A=place(i,1+.08*d+1.5*Math.pow(u,1.7)),Z=place(j,end?1+.08*(c-N):1+1.3*Math.pow(1-u,2));
+ gl.viewport(0,0,cv.width,cv.height);gl.disable(gl.BLEND);let[P,U]=P1;gl.useProgram(P);gl.uniform2f(U.R,cw,ch);gl.uniform4f(U.q,cw/2,ch/2,cw/2,ch/2);gl.uniform2f(U.r,1,0);tex(0,TT[k],U.a);tex(1,TT['b'+k],U.ab);tex(2,TT[nx?l:k],U.b);tex(3,TT['b'+(nx?l:k)],U.bb);gl.uniform4f(U.ma,...A.m);gl.uniform4f(U.mb,...(nx?Z.m:A.m));gl.uniform1f(U.x,end?1:sm(.36,.64,u));gl.uniform1f(U.ka,sm(.02,.34,u));gl.uniform1f(U.kb,end?0:1-sm(.66,.98,u));gl.uniform1f(U.dk,end?0:.75*sm(.05,.35,u)*(1-sm(.68,.98,u)));gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+ if(u<=0||end||!TT['o'+S[i][4][0]]||!TT['o'+S[j][4][0]])return;
+ [P,U]=P2;gl.useProgram(P);gl.uniform2f(U.R,cw,ch);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
+ const oa=S[i][4],ob=S[j][4],m=sm(.34,.66,u),up=sm(0,.36,u),dn=sm(.64,1,u),C=Math.min(cw*.86,ch*.5),cx=cw/2,cy=ch*.42;
+ // la foule : mêmes objets, flous, qui montent autour
+ const fl=(back)=>{if(i<3)return;const fa=sm(.12,.32,u)*(1-sm(.66,.86,u));if(!fa)return;B.forEach((b,n)=>{if((b[2]<.62)!=back)return;const s=C*mix(.13,.42,b[2]),x=cw*(b[0]*1.25-.12),y=ch*(b[1]*1.1+.75-u*(1.0+b[2]*.9));if(Math.hypot(x-cx,y-cy)<C*.42&&b[2]>=.62)return;obj(oa[0]=='3'?'4':oa[0],ob[0]=='9'?'8':ob[0],x,y,s,b[3]*6+u*(b[0]-.5)*5,sm(.3+b[3]*.1,.6+b[3]*.1,u),fa*(back?.92:.85),Math.abs(b[2]-.4)*5.5,0)})};
+ fl(true);
+ let x=mix(mix(A.ax,cx,up),Z.ax,dn),y=mix(mix(A.ay,cy,up)-Math.sin(up*Math.PI)*ch*.03,Z.ay,dn),s=mix(mix(A.sz,C,up),Z.sz,dn)*(1+.05*Math.sin(m*Math.PI)),rot=mix(mix(oa[4],0,up),ob[4],dn)+Math.sin(u*Math.PI*2)*.22*(i>2?1:.35);
+ const al=sm(0,.05,u)*(1-sm(.93,1,u)),SH=up*(1-dn),p=oa[0],q=ob[0];
+ if(m<=0)one(p,x,y,s,rot,{al,sh:SH});else if(m>=1)one(q,x,y,s,rot,{al,sh:i==8?0:SH});
+ else if(i==0)split(p,q,x,y,s,rot,m,SH);
+ else if(i==1){const e=sm(.15,.95,m);one(p,x,y+s*.22*m,s*(1-.45*m),rot,{al:1-sm(.35,.8,m),sh:SH*(1-m)});one(q,x,y-s*.06*Math.sin(e*3.14),s*(.35+.65*e+.06*Math.sin(e*3.14)),rot-.7*(1-e),{rv:sm(.1,.85,m)*1.05,sh:SH*e})}
+ else if(i==2){one(q,x,y,s*(.62+.38*sm(.1,.9,m)),rot-.25*(1-m),{rv:sm(.08,.75,m)*1.05,sh:SH*m});one(p,x,y,s,rot,{al:1-sm(.2,.42,m)});const G=11;for(let a=0;a<G;a++)for(let b=1;b<G;b++){const k=a*13+b*7,hh=z=>{const v=Math.sin(k*12.9898+z*78.233)*43758.5;return v-Math.floor(v)},r1=hh(1),r2=hh(2),r3=hh(3),t=cl((m-r1*.45)/.55),w=1.7/G;if(t<=0)continue;const cx0=(a+.5)/G-.5,cy0=(b+.5)/G-.5;one(p,x+s*(cx0+(r2-.35)*.9*t+.05*Math.sin(t*7+k)),y+s*(cy0-.12*Math.sin(t*2.2)+1.05*t*t*(.6+r3)),s*(1-.25*t),(r2-.5)*7*t,{u:[(a+.5)/G-w/2,(b+.5)/G-w/2,w,w],pt:1,al:sm(0,.06,t)*(1-sm(.7,1,t))})}}
+ else if(i==3){one(p,x+s*.1*m,y-s*.02*m,s*(1+1.1*m),rot,{al:1-sm(.3,.75,m),bias:m*4});const e=sm(.05,.95,m);one(q,x-s*.12*(1-e),y+s*.03*(1-e),s*mix(.15,1,e),rot+(1-e)*.6,{al:sm(.02,.2,m),sh:SH})}
+ else if(i==4)split(p,q,x,y,s,rot,m,SH,true);
+ else if(i==6)split(p,q,x,y,s,rot,m,SH,false,true);
+ else if(i==8){one(q,x,y,s*mix(.55,1,sm(.05,.6,m)),0,{al:sm(.03,.35,m),rp:m>.55?(m-.55)/.45:0});const e=sm(.1,.62,m);one(p,x,y-s*.3*Math.sin(Math.min(1,e*1.15)*2.6)*(1-e*.5),s*mix(1,.13,e),rot+e*2.2,{al:1-sm(.56,.66,m),sh:SH*(1-e)})}
+ else{const j2=i==7?Math.sin(m*70)*.006*Math.exp(-(((m-.6)/.12)**2))*s:0;obj(p,q,x+j2,y,s*(i==7?1+.05*m:1-.03*Math.sin(m*3.14)),rot,m,1,0,SH,i==7?1:0)}
+ if(i==7&&m>0&&u<.92){const[P,U]=P4;gl.useProgram(P);for(let n=0;n<7;n++){const t=(m*1.3+n/7)%1;quad(U,x+s*(.35*(B[n][0]-.5)+.12*Math.sin(t*4+n)),y-s*(.05+.75*t),s*(.35+.6*t),s*(.35+.6*t),n);gl.uniform1f(U.sd,n*3.1+m*2);gl.uniform1f(U.al,.5*Math.sin(t*3.14)*sm(.1,.4,m)*(1-sm(.7,.92,u)));gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}}
+ fl(false)}
+let c=null,last=-9,lt=0,touch=false,ly=0,dir=1,idle=0;
+addEventListener('touchstart',()=>{touch=true;idle=1e9},{passive:true});for(const e of['touchend','touchcancel'])addEventListener(e,()=>{touch=false;idle=performance.now()},{passive:true});addEventListener('wheel',()=>idle=performance.now(),{passive:true});
+function frame(now=0){requestAnimationFrame(frame);const y=scrollY,dt=Math.min(.05,(now-lt)/1000||.016);lt=now;if(Math.abs(y-ly)>.5){dir=y>ly?1:-1;ly=y;if(!touch)idle=now}
+ if(y<=acts.offsetHeight){const g=Math.min(N+.2,y/step()),d=g-(c??g),ad=Math.abs(d);if(c===null||calm||ad>2.6)c=g;else{const v=Math.min(ad*4,ad>1.2?ad*1.1:.52);c+=Math.sign(d)*Math.min(ad,v*dt)}
+ // si on s'arrête au milieu d'une transformation, elle se termine toute seule
+ const q=Math.floor(g),f=g-q;if(!calm&&!touch&&idle&&now-idle>170&&q<N&&f>.2&&f<.985){idle=0;scrollTo({top:step()*(dir>0?q+1.05:q+.1),behavior:'smooth'})}
+ if(gl&&!lost){fit();feed(Math.min(N,Math.floor(c)))}else if(lost)window.__bk();
+ if(c!==last){last=c;if(gl&&!lost)draw(c);
+  TX.forEach((t,i)=>{const o=(i?sm(i-.07,i+.02,c):1)*(i<N?1-sm(i+.24,i+.36,c):1);t.style.opacity=o;t.style.visibility=o>.02?'visible':'hidden'});
+  CP.forEach((t,i)=>{const o=sm(i+.42,i+.52,c)*(1-sm(i+.78,i+.88,c));t.style.opacity=o;t.style.transform=`translateY(${(1-sm(i+.42,i+.55,c))*18}px)`});
+  $('#dots').style.opacity=sm(.5,.8,c);DT.forEach((d,i)=>d.style.setProperty('--v',sm(i+.3,i+1,c)))}}}
+let busy=false,lost=false;
+const need=i=>{const w=new Set();for(let n=Math.max(0,i-1);n<=Math.min(N,i+2);n++){w.add(S[n][0]);w.add('b'+S[n][0]);w.add('o'+S[n][4][0]);if(n>=2&&n<=4)w.add('o4');if(n>=7)w.add('o8')}return w};
+// garde en mémoire seulement les photos proches de l'étape en cours
+async function feed(i){if(busy||lost)return;const w=need(i);for(const k in TT)if(!w.has(k)){gl.deleteTexture(TT[k]);delete TT[k]}const q=[];for(let n of[i,i+1,i-1,i+2])if(S[n])for(const k of[S[n][0],'b'+S[n][0],'o'+S[n][4][0]])if(!TT[k]&&!q.includes(k))q.push(k);for(const k of w)if(!TT[k]&&!q.includes(k))q.push(k);if(!q.length)return;busy=true;try{await load(q[0],I[q[0]],q[0][0]=='o')}finally{busy=false}}
+function boot(){P1=prog(F1);P2=prog(F2);P3=prog(F3);P4=prog(F4);const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0)}
+if(gl){boot();
+ // photo simple en secours tant que la carte graphique n'est pas revenue
+ const bk=new Image();bk.alt='';bk.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none';$('#ph').append(bk);
+ cv.addEventListener('webglcontextlost',e=>{e.preventDefault();lost=true;for(const k in TT)delete TT[k];cv.style.display='none';bk.style.display='block';window.__bk=()=>{const k=S[Math.round(Math.min(N,c||0))][0];if(bk.dataset.k!=k){bk.dataset.k=k;bk.src=I[k]}};window.__bk()});
+ cv.addEventListener('webglcontextrestored',()=>{boot();lost=false;cv.style.display='block';bk.style.display='none';cw=0;last=-9})}
+frame();
+}
+</script></body></html>
