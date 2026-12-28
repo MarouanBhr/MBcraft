@@ -86,7 +86,7 @@ const TX=$$('.tx'),CP=$$('.cap'),DT=$$('#dots i');
 
 /* WebGL : photos en fond, objet détouré par-dessus */
 const cv=$('#gl'),gl=cv.getContext('webgl',{antialias:false,alpha:false});
-if(!gl){$('#ph').innerHTML=`<img src="${I.h}" alt="" style="width:100%;height:100%;object-fit:cover">`}
+let still=null;if(!gl){const st='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s';$('#ph').innerHTML=S.map((s,i)=>`<img alt="" style="${st};opacity:${i?0:1};object-position:${s[3][0]*100}% ${s[3][1]*100}%">`).join('');const im=$$('#ph img');still=c=>{const k=Math.min(N,Math.max(0,Math.floor(c+.42)));im.forEach((e,i)=>{if(Math.abs(i-k)<2&&!e.src)e.src=I[S[i][0]];e.style.opacity=i==k?1:0})}}
 const VS='attribute vec2 p;varying vec2 v;uniform vec4 q;uniform vec2 r,R;void main(){v=p*.5+.5;v.y=1.-v.y;vec2 d=vec2(p.x,-p.y)*q.zw;d=vec2(d.x*r.x-d.y*r.y,d.x*r.y+d.y*r.x)+q.xy;gl_Position=vec4(d.x/R.x*2.-1.,1.-d.y/R.y*2.,0.,1.);}';
 const HF='precision highp float;varying vec2 v;';
 const F1=HF+'uniform sampler2D a,ab,b,bb;uniform vec4 ma,mb;uniform vec2 R;uniform float x,ka,kb,dk;void main(){vec2 s=v*R;vec2 u=(s-ma.xy)/ma.zw,w=(s-mb.xy)/mb.zw;vec3 A=mix(texture2D(a,u).rgb,texture2D(ab,u).rgb,ka),B=mix(texture2D(b,w).rgb,texture2D(bb,w).rgb,kb);vec3 c=mix(A,B,x);float g=distance(v,vec2(.5,.42));gl_FragColor=vec4(c*(1.-dk*smoothstep(.1,.75,g)-dk*.25),1.);}';
@@ -142,7 +142,7 @@ function frame(now=0){requestAnimationFrame(frame);const y=scrollY,dt=Math.min(.
  // si on s'arrête au milieu d'une transformation, elle se termine toute seule
  const q=Math.floor(g),f=g-q;if(!calm&&!touch&&idle&&now-idle>170&&q<N&&f>.2&&f<.985){idle=0;scrollTo({top:step()*(dir>0?q+1.05:q+.1),behavior:'smooth'})}
  if(gl&&!lost){fit();feed(Math.min(N,Math.floor(c)))}else if(lost)window.__bk();
- if(c!==last){last=c;if(gl&&!lost)draw(c);
+ if(c!==last){last=c;if(gl&&!lost)draw(c);if(still)still(c);
   TX.forEach((t,i)=>{const o=(i?sm(i-.07,i+.02,c):1)*(i<N?1-sm(i+.24,i+.36,c):1);t.style.opacity=o;t.style.visibility=o>.02?'visible':'hidden'});
   CP.forEach((t,i)=>{const o=sm(i+.42,i+.52,c)*(1-sm(i+.78,i+.88,c));t.style.opacity=o;t.style.transform=`translateY(${(1-sm(i+.42,i+.55,c))*18}px)`});
   $('#dots').style.opacity=sm(.5,.8,c);DT.forEach((d,i)=>d.style.setProperty('--v',sm(i+.3,i+1,c)))}}}
