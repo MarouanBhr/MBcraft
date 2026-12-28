@@ -8,3 +8,6 @@
 | Razal Esthetic | Avenue Charles Quint 107, 1083 Ganshoren | 2026-12-26 | https://mbcraft.be/demos/p/razal-esthetic/ |
 | Alessandro Deep Hair | Rue du Trône 178, 1050 Ixelles | 2026-12-26 | https://mbcraft.be/demos/p/alessandro-deep-hair/ |
 | La Maison Du Barbier | Rue de Ribaucourt 177, 1080 Molenbeek-Saint-Jean | 2026-12-26 | https://mbcraft.be/demos/p/la-maison-du-barbier/ |
+| Beauté Féerique by Zeliha | Avenue de Busleyden 18, 1020 Laeken | 2026-12-28 | https://mbcraft.be/demos/p/beaute-feerique-by-zeliha/ |
+| Hair Styling | Square Edmond Machtens 18, 1080 Molenbeek-Saint-Jean | 2026-12-28 | https://mbcraft.be/demos/p/hair-styling/ |
+| Maison Louisa | Chaussée de Helmet 301, 1030 Schaerbeek | 2026-12-28 | https://mbcraft.be/demos/p/maison-louisa/ |
