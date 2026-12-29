@@ -11,3 +11,6 @@
 | Beauté Féerique by Zeliha | Avenue de Busleyden 18, 1020 Laeken | 2026-12-28 | https://mbcraft.be/demos/p/beaute-feerique-by-zeliha/ |
 | Hair Styling | Square Edmond Machtens 18, 1080 Molenbeek-Saint-Jean | 2026-12-28 | https://mbcraft.be/demos/p/hair-styling/ |
 | Maison Louisa | Chaussée de Helmet 301, 1030 Schaerbeek | 2026-12-28 | https://mbcraft.be/demos/p/maison-louisa/ |
+| Jeff's Coffee | Place Saint-Pierre 28, 1040 Etterbeek | 2026-12-29 | https://mbcraft.be/demos/p/jeffs-coffee/ |
+| La Fermette | Avenue de Jette 282, 1090 Jette | 2026-12-29 | https://mbcraft.be/demos/p/la-fermette/ |
+| Fleurs Noulette | Avenue du Soldat Britannique 8, 1070 Anderlecht | 2026-12-29 | https://mbcraft.be/demos/p/fleurs-noulette/ |
