@@ -14,3 +14,6 @@
 | Jeff's Coffee | Place Saint-Pierre 28, 1040 Etterbeek | 2026-12-29 | https://mbcraft.be/demos/p/jeffs-coffee/ |
 | La Fermette | Avenue de Jette 282, 1090 Jette | 2026-12-29 | https://mbcraft.be/demos/p/la-fermette/ |
 | Fleurs Noulette | Avenue du Soldat Britannique 8, 1070 Anderlecht | 2026-12-29 | https://mbcraft.be/demos/p/fleurs-noulette/ |
+| Ele's Work | Chaussée d'Alsemberg 802, 1180 Uccle | 2026-12-30 | https://mbcraft.be/demos/p/eles-work/ |
+| Jusqu'au bout des ongles | Rue des Carmélites 103, 1180 Uccle | 2026-12-30 | https://mbcraft.be/demos/p/jusquau-bout-des-ongles/ |
+| Racines by Linda | Avenue Brugmann 307, 1180 Uccle | 2026-12-30 | https://mbcraft.be/demos/p/racines-by-linda/ |
