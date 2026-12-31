@@ -17,3 +17,6 @@
 | Ele's Work | Chaussée d'Alsemberg 802, 1180 Uccle | 2026-12-30 | https://mbcraft.be/demos/p/eles-work/ |
 | Jusqu'au bout des ongles | Rue des Carmélites 103, 1180 Uccle | 2026-12-30 | https://mbcraft.be/demos/p/jusquau-bout-des-ongles/ |
 | Racines by Linda | Avenue Brugmann 307, 1180 Uccle | 2026-12-30 | https://mbcraft.be/demos/p/racines-by-linda/ |
+| ND coiffure | 343 chaussée d'Alsemberg, 1190 Forest | 2026-12-31 | https://mbcraft.be/demos/p/nd-coiffure/ |
+| Le goût du safran | Rue des Alliés 180A, 1190 Forest | 2026-12-31 | https://mbcraft.be/demos/p/le-gout-du-safran/ |
+| Chez Dino | Avenue Gustave Latinis 39, 1030 Schaerbeek | 2026-12-31 | https://mbcraft.be/demos/p/chez-dino/ |
