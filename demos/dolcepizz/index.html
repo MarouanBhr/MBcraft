@@ -38,7 +38,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 
 <link rel='stylesheet' id='dolcepizz-fonts-css' href='https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&#038;family=Source+Sans+3:wght@400;600;700&#038;display=swap' media='all' />
-<link rel='stylesheet' id='dolcepizz-css' href='/demos/dolcepizz/wp-content/themes/dolcepizz/style.css?ver=1.6' media='all' />
+<link rel='stylesheet' id='dolcepizz-css' href='/demos/dolcepizz/wp-content/themes/dolcepizz/style.css?ver=1.7' media='all' />
 <meta name="generator" content="WordPress 7.2" />
 <link rel="canonical" href="/demos/dolcepizz/" />
 </head>
@@ -136,12 +136,14 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <section class="menu" id="carte">
   <div class="wrap">
     <h2>La carte</h2>
+    <p class="indice">Choisissez une catégorie :</p>
     <div class="onglets" role="tablist">
       <button role="tab" aria-selected="true" aria-controls="p-classiques">Pizzas classiques</button>
       <button role="tab" aria-selected="false" aria-controls="p-creme">Pizzas à base de crème fraîche</button>
+      <button role="tab" aria-selected="false" aria-controls="p-signatures">Pizzas signatures</button>
       <button role="tab" aria-selected="false" aria-controls="p-realisez">Réalisez votre pizza</button>
       <button role="tab" aria-selected="false" aria-controls="p-pates">Pâtes &amp; lasagnes</button>
-      <button role="tab" aria-selected="false" aria-controls="p-salades">Salades</button>
+      <button role="tab" aria-selected="false" aria-controls="p-salades">Entrée &amp; salades</button>
       <button role="tab" aria-selected="false" aria-controls="p-tenders">Tenders &amp; Wings</button>
       <button role="tab" aria-selected="false" aria-controls="p-desserts">Desserts</button>
       <button role="tab" aria-selected="false" aria-controls="p-boissons">Boissons &amp; milkshakes</button>
@@ -161,8 +163,25 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
         <div class="plat"><div class="ligne"><span class="nom">Orientale</span><span class="prix">9.00€</span><span class="prix">11.00€</span></div><p>Sauce tomate, mozzarella, merguez, poivrons, oignons, olives</p></div>
         <div class="plat"><div class="ligne"><span class="nom">Chorizo (Halal)</span><span class="prix">9.00€</span><span class="prix">11.00€</span></div><p>Sauce tomate, mozzarella, chorizo halal, oignons, olives</p></div>
         <div class="plat"><div class="ligne"><span class="nom">Thon</span><span class="prix">9.00€</span><span class="prix">11.00€</span></div><p>Sauce tomate, mozzarella, thon, oignons, olives</p></div>
+        <div class="plat"><div class="ligne"><span class="nom">Scampis</span><span class="prix">9.50€</span><span class="prix">12.50€</span></div><p>Sauce tomate, champignon, oignons, olives</p></div>
+        <div class="plat"><div class="ligne"><span class="nom">Fruits de mer</span><span class="prix">9.50€</span><span class="prix">12.50€</span></div><p>Sauce tomate, champignon, oignons, olives</p></div>
       </div>
       <img decoding="async" src="/demos/dolcepizz/wp-content/uploads/2026/12/dolce-hero.webp" alt="Pizza margherita" loading="lazy">
+    </div>
+
+    <!-- Pizzas signatures -->
+    <div class="panneau" id="p-signatures" role="tabpanel" hidden>
+      <div>
+        <h3>Nos Pizzas Signatures</h3>
+        <div class="entete-prix"><span>petite</span><span>grande</span></div>
+        <div class="plat"><div class="ligne"><span class="nom">La Burrata Royale</span><span class="prix">10€</span><span class="prix">12€</span></div><p>Sauce tomate, mozzarella, tomates cerises, burrata, pesto basilic, roquette, parmesan</p></div>
+        <div class="plat"><div class="ligne"><span class="nom">La Crispy Chicken</span><span class="prix">10€</span><span class="prix">12€</span></div><p>Base crème, mozzarella, cheddar, tenders croustillants, oignons rouges, sauce maison</p></div>
+        <div class="plat"><div class="ligne"><span class="nom">La Pistacchio</span><span class="prix">10€</span><span class="prix">12€</span></div><p>Base crème, mozzarella, mortadelle de volaille halal, burrata, crème de pistache, éclats de pistache</p></div>
+        <div class="plat"><div class="ligne"><span class="nom">La Korean BBQ</span><span class="prix">10€</span><span class="prix">12€</span></div><p>Poulet mariné, sauce barbecue coréenne, mozzarella, oignons nouveaux, sésame</p></div>
+        <div class="plat"><div class="ligne"><span class="nom">La Smash Pizza</span><span class="prix">10€</span><span class="prix">12€</span></div><p>Viande hachée halal, cheddar, mozzarella, cornichons, oignons, sauce burger maison</p></div>
+        <div class="plat"><div class="ligne"><span class="nom">La Hot Honey</span><span class="prix">10€</span><span class="prix">12€</span></div><p>Pepperoni halal, mozzarella, jalapeños, filet de miel pimenté maison</p></div>
+      </div>
+      <img decoding="async" src="/demos/dolcepizz/wp-content/uploads/2026/12/dolce-burrata.webp" alt="La Burrata Royale" loading="lazy">
     </div>
 
     <!-- Pizzas crème fraîche -->
@@ -253,10 +272,16 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     <!-- Salades -->
     <div class="panneau" id="p-salades" role="tabpanel">
       <div>
-        <h3>Nos Salades</h3>
-        <div class="plat"><div class="ligne"><span class="nom">Niçoise</span><span class="prix">7.50€</span></div></div>
-        <div class="plat"><div class="ligne"><span class="nom">Poulet</span><span class="prix">8.00€</span></div></div>
-        <div class="plat"><div class="ligne"><span class="nom">Scampis</span><span class="prix">8.50€</span></div></div>
+        <div class="bloc">
+          <h3>Entrée</h3>
+          <div class="plat"><div class="ligne"><span class="nom">Pain à l’ail</span><span class="prix">5.00€</span></div></div>
+        </div>
+        <div class="bloc">
+          <h3>Nos Salades</h3>
+          <div class="plat"><div class="ligne"><span class="nom">Niçoise</span><span class="prix">7.50€</span></div></div>
+          <div class="plat"><div class="ligne"><span class="nom">Poulet</span><span class="prix">8.00€</span></div></div>
+          <div class="plat"><div class="ligne"><span class="nom">Scampis</span><span class="prix">8.50€</span></div></div>
+        </div>
       </div>
       <img decoding="async" src="/demos/dolcepizz/wp-content/uploads/2026/12/dolce-salade.webp" alt="Salade" loading="lazy">
     </div>
@@ -285,7 +310,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
         <h3>Nos Desserts Maison by MYFA</h3>
         <div class="plat"><div class="ligne"><span class="nom">Nos Tiramisus</span><span class="prix">3.00€ / 3.50€</span></div><p>Classique · Spéculoos · Pistache · Bueno</p></div>
         <div class="plat"><div class="ligne"><span class="nom">Nos Cheesecakes</span><span class="prix">3.50€</span></div><p>Fruits rouges · Spéculoos · Pistache</p></div>
-        <div class="plat"><div class="ligne"><span class="nom">Le Dolce Cookie Melt</span><span class="prix">3.50€</span></div><p>Cookie tiède, cœur fondant · Chocolat ou Pistache</p></div>
+        <div class="plat"><div class="ligne"><span class="nom">Mousse au Chocolat</span><span class="prix">3.50€</span></div><p>Chocolat</p></div>
       </div>
       <img decoding="async" src="/demos/dolcepizz/wp-content/uploads/2026/12/dolce-tiramisu.webp" alt="Tiramisu maison" loading="lazy">
     </div>
@@ -379,7 +404,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
       </div>
     </div>
     <div class="bas">
-      <span>© 2026 Dolce Pizz'</span>
+      <span>© 2027 Dolce Pizz'</span>
       <span>Site réalisé par <a href="https://mbcraft.be/">MBCraft</a></span>
     </div>
   </div>
@@ -390,7 +415,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/demos/dolcepizz/*"},{"not":{"href_matches":["/demos/dolcepizz/wp-*.php","/demos/dolcepizz/wp-admin/*","/demos/dolcepizz/wp-content/uploads/*","/demos/dolcepizz/wp-content/*","/demos/dolcepizz/wp-content/plugins/*","/demos/dolcepizz/wp-content/themes/dolcepizz/*","/demos/dolcepizz/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-<script id="dolcepizz-onglets-js" src="/demos/dolcepizz/wp-content/themes/dolcepizz/onglets.js?ver=1.6"></script>
+<script id="dolcepizz-onglets-js" src="/demos/dolcepizz/wp-content/themes/dolcepizz/onglets.js?ver=1.7"></script>
 <script id="wp-emoji-settings" type="application/json">
 {"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"/demos/dolcepizz/wp-includes/js/wp-emoji-release.min.js?ver=7.2"}}
 </script>

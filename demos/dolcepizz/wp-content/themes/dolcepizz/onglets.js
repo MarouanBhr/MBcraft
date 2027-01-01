@@ -6,7 +6,7 @@ function ouvrir(id){
     document.getElementById(t.getAttribute('aria-controls')).hidden=!actif;
   });
 }
-tabs.forEach(t=>t.addEventListener('click',()=>ouvrir(t.getAttribute('aria-controls'))));
+tabs.forEach(t=>t.addEventListener('click',()=>{const id=t.getAttribute('aria-controls');ouvrir(id);if(window.innerWidth<=900){document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'});}}));
 document.querySelectorAll('[data-onglet]').forEach(a=>a.addEventListener('click',()=>ouvrir(a.dataset.onglet)));
 if(tabs.length){ouvrir('p-classiques');}
 

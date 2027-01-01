@@ -2,7 +2,7 @@
 Theme Name: Dolce Pizz'
 Author: MBCraft
 Description: Thème du site Dolce Pizz'.
-Version: 1.6
+Version: 1.7
 Text Domain: dolcepizz
 */
 
@@ -167,6 +167,27 @@ footer .bas{border-top:1px solid #333;margin-top:40px;padding-top:20px;font-size
   .entete-prix span,.ligne .prix{width:66px}
   .appel{display:flex;align-items:center;justify-content:center;position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;width:58px;height:58px;border-radius:50%;background:var(--rouge);color:var(--blanc)}
   .appel svg{width:26px;height:26px;fill:currentColor}
+}
+
+
+/* ---------- telephone : signatures 2 par ligne, categories en boutons ---------- */
+.indice{display:none}
+@media (max-width:900px){
+  .onglets{display:grid;grid-template-columns:1fr 1fr;gap:8px;border-bottom:0;margin-bottom:28px}
+  .onglets button{border:1px solid var(--trait);border-radius:6px;margin:0;padding:10px 8px;min-height:48px;text-align:center;font-size:.98rem;line-height:1.2;color:var(--noir);background:var(--blanc)}
+  .onglets button[aria-selected="true"]{background:var(--rouge);border-color:var(--rouge);color:var(--blanc)}
+  .onglets button:last-child:nth-child(odd){grid-column:1/-1}
+  .indice{display:block;font-weight:600;color:var(--gris);margin:-6px 0 12px}
+  .panneau > img{height:180px;object-fit:cover}
+  .panneau{scroll-margin-top:84px}
+}
+@media (max-width:600px){
+  .cartes{grid-template-columns:1fr 1fr;gap:12px}
+  .carte img{aspect-ratio:1/1}
+  .carte .txt{padding:10px 10px 12px}
+  .carte h3{font-size:1.05rem;line-height:1.2;margin-bottom:4px}
+  .carte p{font-size:.86rem;line-height:1.35}
+  .tailles{flex-direction:column;gap:2px;margin-top:8px;font-size:.92rem}
 }
 
 /* barre d'administration WordPress */
