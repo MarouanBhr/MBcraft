@@ -20,3 +20,6 @@
 | ND coiffure | 343 chaussée d'Alsemberg, 1190 Forest | 2026-12-31 | https://mbcraft.be/demos/p/nd-coiffure/ |
 | Le goût du safran | Rue des Alliés 180A, 1190 Forest | 2026-12-31 | https://mbcraft.be/demos/p/le-gout-du-safran/ |
 | Chez Dino | Avenue Gustave Latinis 39, 1030 Schaerbeek | 2026-12-31 | https://mbcraft.be/demos/p/chez-dino/ |
+| Les Saveurs de la Mer | Rue Ropsy Chaudron 12-24, 1070 Anderlecht | 2027-01-01 | https://mbcraft.be/demos/p/les-saveurs-de-la-mer/ |
+| Couture 91 | Rue Henri Chomé 55, 1030 Schaerbeek | 2027-01-01 | https://mbcraft.be/demos/p/couture-91/ |
+| Bike'n You | Avenue Louis Gribaumont 54, 1200 Woluwe-Saint-Lambert | 2027-01-01 | https://mbcraft.be/demos/p/bike-n-you/ |
