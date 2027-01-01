@@ -317,3 +317,30 @@ html[class*="t"] .more-wrap .btn-outline:hover { border-color: var(--acc) !impor
   #avant-apres .ll-mini-live { text-align: center; }
   #avant-apres .ll-mini-live .ll-label { text-align: left; }
 }
+
+/* Sans la fiche Google : le téléphone et les explications côte à côte */
+#avant-apres .ll-board { grid-template-columns: 320px minmax(0, 1fr); gap: 60px; align-items: center; }
+#avant-apres .ll-points { grid-column: auto; padding-top: 0; display: block; }
+#avant-apres .ll-points strong { font-size: 1.1rem; }
+#avant-apres .ll-points span { font-size: 1rem; }
+#avant-apres .ll-mini-row { grid-template-columns: 320px minmax(0, 1fr); gap: 60px; }
+#avant-apres .ll-mini-text { grid-column: auto; font-size: 1.05rem; }
+@media (max-width: 700px) {
+  #avant-apres .ll-board, #avant-apres .ll-mini-row { grid-template-columns: 1fr; gap: 24px; }
+  #avant-apres .ll-points strong, #avant-apres .ll-points span, #avant-apres .ll-mini-text { font-size: 16px; }
+}
+/* Ordinateur : Kämo et Gonza'z côte à côte */
+@media (min-width: 1000px) {
+  #avant-apres { display: grid; grid-template-columns: 1fr 1fr; column-gap: 30px; align-items: start; }
+  #avant-apres > .ll-head, #avant-apres > .ll-foot { grid-column: 1 / -1; }
+  #avant-apres > .ll-case-name { grid-column: 1; grid-row: 2; }
+  #avant-apres > .ll-board { grid-column: 1; grid-row: 3; height: 100%; box-sizing: border-box; }
+  #avant-apres > .ll-mini { grid-column: 2; grid-row: 2 / span 2; margin-top: 0; display: flex; flex-direction: column; }
+  #avant-apres > .ll-mini .ll-mini-row { flex: 1; }
+  #avant-apres .ll-board, #avant-apres .ll-mini-row { grid-template-columns: 1fr; gap: 26px; align-items: start; padding: 36px 40px; }
+  #avant-apres .ll-mid, #avant-apres .ll-mini-live { text-align: center; }
+  #avant-apres .ll-mid .ll-label, #avant-apres .ll-mini-live .ll-label { text-align: left; }
+  #avant-apres .ll-live { margin: 0 auto; }
+}
+@media (min-width: 1000px) { #avant-apres > .ll-mini { align-self: stretch; } #avant-apres > .ll-board { align-self: stretch; } }
+@media (min-width: 1000px) { #avant-apres .ll-mini-row { align-content: start; } }
