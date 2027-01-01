@@ -293,3 +293,27 @@ html[class*="t"] .more-wrap .btn-outline:hover { border-color: var(--acc) !impor
 .pk-pill-tag { flex: none; }
 .pk-pill-txt { min-width: 0; }
 @media (max-width: 600px) { .pk-pill { margin-bottom: 18px; padding-right: 12px; } }
+
+/* Maquettes vivantes : le vrai site dans un téléphone, à faire défiler */
+#avant-apres .ll-live { width: 100%; max-width: 300px; aspect-ratio: 9 / 19; border: 8px solid #0d0f12; border-radius: 34px; overflow: hidden; background: #fff; box-shadow: 0 20px 50px rgba(0,0,0,.35); box-sizing: border-box; }
+#avant-apres .ll-live-screen { position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: 26px; }
+#avant-apres .ll-frame { position: absolute; top: 0; left: 0; width: 390px; height: 100%; border: 0; transform-origin: 0 0; background: #fff; }
+#avant-apres .ll-open { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 10px; color: #c9a84c; font-size: 15px; text-decoration: none; border-bottom: 1px solid rgba(201,168,76,.4); }
+#avant-apres .ll-open:hover { color: #f5f0e8; }
+#avant-apres .ll-mini-row { grid-template-columns: 180px 260px 1fr; }
+@media (max-width: 1000px) { #avant-apres .ll-mini-row { grid-template-columns: 1fr 1fr; } #avant-apres .ll-mini-text { grid-column: 1 / -1; } }
+@media (max-width: 700px) {
+  #avant-apres .ll-board { grid-template-columns: 1fr; }
+  #avant-apres .ll-left { display: block; }
+  #avant-apres .ll-left .ll-label { margin-bottom: 10px; }
+  #avant-apres .ll-gshot, #avant-apres .ll-mid, #avant-apres .ll-points { grid-column: auto; grid-row: auto; }
+  #avant-apres .ll-gshot { max-width: 240px; }
+  #avant-apres .ll-live { max-width: 280px; margin: 0 auto; }
+  #avant-apres .ll-mid { text-align: center; }
+  #avant-apres .ll-mid .ll-label { text-align: left; }
+  #avant-apres .ll-label { font-size: 15px; }
+  #avant-apres .ll-mini-row { grid-template-columns: 1fr; }
+  #avant-apres .ll-mini-row .ll-shot { max-width: 240px; }
+  #avant-apres .ll-mini-live { text-align: center; }
+  #avant-apres .ll-mini-live .ll-label { text-align: left; }
+}
