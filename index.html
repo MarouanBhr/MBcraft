@@ -19,8 +19,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=30">
 <link rel="stylesheet" href="cinematic.css?v=10">
-<link rel="stylesheet" href="theme.css?v=22">
-<link rel="stylesheet" href="quiz.css?v=2">
+<link rel="stylesheet" href="theme.css?v=23">
+<link rel="stylesheet" href="quiz.css?v=3">
 <script>
 (function(){var d=document.documentElement;if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('cine');}})();
 </script>
@@ -54,6 +54,7 @@
   <div class="hero-bg"></div>
   <div class="hero-number">WEB</div>
   <div class="hero-content">
+    <a class="pk-pill" href="#pack"><span class="pk-pill-tag" data-i18n="pk-tag">Promo</span> <span class="pk-pill-txt"><span data-i18n="pk-pill">Site + fiche Google + 2 plaquettes avis : 499 €</span> <span aria-hidden="true">→</span></span></a>
     <div class="hero-badge" data-i18n="hero-badge">Studio · Création web</div>
     <h1 class="hero-title" data-i18n="hero-title">Des sites qui<br><em>attirent</em><br>des clients.</h1>
     <p class="hero-desc" data-i18n="hero-desc">Nous créons des sites web sur-mesure — vitrines, boutiques en ligne, portfolios — pensés pour convertir vos visiteurs en clients.</p>
@@ -65,12 +66,33 @@
   <a href="#services" class="scroll-hint"><span data-i18n="hero-discover">Découvrir</span><span class="arrow" aria-hidden="true">↓</span></a>
 </section>
 
+<section class="pack-promo" id="pack" aria-label="Pack Visibilité">
+  <div class="pk-box">
+    <div class="pk-main">
+      <div class="pk-tag"><span data-i18n="pk-tag">Promo</span> · <span data-i18n="pk-save">Économisez 77 €</span></div>
+      <h2 class="pk-title" data-i18n="pk-title">Pack Visibilité : être trouvé, bien noté et choisi</h2>
+      <ul class="pk-list">
+        <li data-i18n="pk-i1">Un site vitrine jusqu'à 5 pages</li>
+        <li data-i18n="pk-i2">Votre fiche Google créée ou remise au propre</li>
+        <li data-i18n="pk-i3">2 plaquettes avis Google (QR + NFC) à votre logo et vos couleurs, pour le comptoir et les tables</li>
+      </ul>
+    </div>
+    <div class="pk-side">
+      <div class="pk-old"><span data-i18n="pr-elsewhere">Au lieu de</span> <s>576 €</s></div>
+      <div class="pk-price">499 €</div>
+      <div class="pk-note" data-i18n="pk-note">Payé une seule fois, sans abonnement</div>
+      <a href="contact.html?type=pack" class="btn btn-primary pk-btn" data-i18n="pk-btn">Je veux ce pack</a>
+    </div>
+  </div>
+</section>
+
 <section id="quiz" aria-label="Quiz">
   <div class="mbq-in">
     <div class="mbq-intro">
       <div class="mbq-tag">Quiz · 30 secondes</div>
       <h2 class="mbq-title">Quel site vous faut-il ?</h2>
       <p class="mbq-lead">Quatre questions, 30 secondes : vous savez quelle formule vous convient et à partir de combien. Ensuite, on vous recontacte gratuitement.</p>
+      <a class="mbq-pack" href="#pack"><b>Promo</b> <span>Pack site + fiche Google + 2 plaquettes avis : 499 € au lieu de 576 €</span></a>
       <a class="mbq-skip" href="#services">Passer le quiz et voir le site ↓</a>
     </div>
     <div id="mbq" aria-live="polite"></div>
@@ -303,8 +325,8 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="script.js?v=40"></script>
-<script src="quiz.js?v=4"></script>
+<script src="script.js?v=42"></script>
+<script src="quiz.js?v=5"></script>
 <script src="cinematic.js?v=11"></script>
 <script data-goatcounter="https://mbcraft.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

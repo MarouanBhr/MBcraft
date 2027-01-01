@@ -73,3 +73,8 @@ body.mbq-pop-on { overflow: hidden; }
   .mbq-pop-box .mbq-lead { margin-bottom: 10px; font-size: .9rem; }
   .mbq-pop-box .mbq-title { font-size: 1.9rem; margin-bottom: 10px; }
 }
+
+/* Promo du pack dans le quiz */
+.mbq-pack { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; padding: 8px 14px 8px 8px; min-height: 44px; box-sizing: border-box; border: 1px solid rgba(201,168,76,.55); background: rgba(201,168,76,.12); border-radius: 12px; color: #f5f0e8; text-decoration: none; font-size: 15px; line-height: 1.4; }
+.mbq-pack:hover { background: rgba(201,168,76,.22); }
+.mbq-pack b { flex: none; background: #c9a84c; color: #1f2329; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; border-radius: 30px; }

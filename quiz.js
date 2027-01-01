@@ -9,6 +9,7 @@
       tag: 'Quiz · 30 secondes', title: 'Quel site vous faut-il ?',
       intro: 'Quatre questions, 30 secondes : vous savez quelle formule vous convient et à partir de combien. Ensuite, on vous recontacte gratuitement.',
       skip: 'Passer le quiz et voir le site ↓',
+      pack: ['Promo', 'Pack site + fiche Google + 2 plaquettes avis : 499 € au lieu de 576 €'],
       qn: (i, n) => `Question ${i} sur ${n}`, back: '← Retour', result: 'Votre résultat', advice: 'On vous conseille la formule', from: 'dès',
       note: 'Maintenance en option : 15 €/mois. Nom de domaine et hébergement non inclus.',
       shop: k => `La vente en ligne demande la formule Boutique (dès 790 €). Avec votre budget, on peut commencer par la formule ${k} et ajouter la boutique plus tard. Parlons-en.`,
@@ -33,6 +34,7 @@
       tag: 'Quiz · 30 seconden', title: 'Welke website heeft u nodig?',
       intro: 'Vier vragen, 30 seconden: u weet welke formule bij u past en vanaf welke prijs. Daarna nemen we gratis contact met u op.',
       skip: 'Quiz overslaan en de site bekijken ↓',
+      pack: ['Promo', 'Pakket website + Google-profiel + 2 reviewbordjes: 499 € in plaats van 576 €'],
       qn: (i, n) => `Vraag ${i} van ${n}`, back: '← Terug', result: 'Uw resultaat', advice: 'Wij raden u de formule aan', from: 'vanaf',
       note: 'Onderhoud optioneel: €15/maand. Domeinnaam en hosting niet inbegrepen.',
       shop: k => `Online verkopen vraagt de formule Webshop (vanaf €790). Met uw budget kunnen we starten met de formule ${k} en de webshop later toevoegen. Laten we erover praten.`,
@@ -57,6 +59,7 @@
       tag: 'Quiz · 30 seconds', title: 'Which website do you need?',
       intro: 'Four questions, 30 seconds: you’ll know which package suits you and from what price. Then we’ll get back to you, free of charge.',
       skip: 'Skip the quiz and see the site ↓',
+      pack: ['Special offer', 'Website + Google profile + 2 review plaques: €499 instead of €576'],
       qn: (i, n) => `Question ${i} of ${n}`, back: '← Back', result: 'Your result', advice: 'We recommend the package', from: 'from',
       note: 'Optional maintenance: €15/month. Domain name and hosting not included.',
       shop: k => `Selling online needs the Shop package (from €790). With your budget, we can start with the ${k} package and add the shop later. Let’s talk.`,
@@ -102,6 +105,8 @@
     box.querySelector('.mbq-title').innerHTML = L.title.replace(/(\S+(?:\u00a0\S+)?)$/, '<span style="white-space:nowrap">$1</span>');
     box.querySelector('.mbq-lead').textContent = L.intro;
     box.querySelector('.mbq-skip').textContent = L.skip;
+    const pk = box.querySelector('.mbq-pack');
+    if (pk && L.pack) { pk.querySelector('b').textContent = L.pack[0]; pk.querySelector('span').textContent = L.pack[1]; }
   }
 
   function draw() {
@@ -201,6 +206,13 @@
   if (!seen && !location.hash) setTimeout(openPop, 900);
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closePop(); });
 
+  const packLink = document.querySelector('#quiz .mbq-pack');
+  if (packLink) packLink.addEventListener('click', e => {
+    e.preventDefault();
+    closePop();
+    const p = document.getElementById('pack');
+    if (p) p.scrollIntoView({ behavior: 'smooth' });
+  });
   document.querySelector('#quiz .mbq-skip').addEventListener('click', e => {
     e.preventDefault();
     if (pop) { closePop(); return; }
